@@ -65,9 +65,13 @@ export default defineConfig({
     ],
     outline: { level: [2, 3], label: '本页目录' },
     socialLinks: [
-      // GitHub 仓库发布后在这里加上：{ icon: 'github', link: 'https://github.com/…' }
+      { icon: 'github', link: 'https://github.com/zuoliangyu/turing-complete-guide', ariaLabel: 'GitHub 仓库' },
       { icon: 'bilibili', link: 'https://space.bilibili.com/27619688', ariaLabel: '作者的哔哩哔哩主页' },
     ],
+    editLink: {
+      pattern: 'https://github.com/zuoliangyu/turing-complete-guide/edit/main/docs/:path',
+      text: '在 GitHub 上改进这一页',
+    },
     docFooter: { prev: '上一篇', next: '下一篇' },
     darkModeSwitchLabel: '深色模式',
     lightModeSwitchTitle: '切换到浅色',
