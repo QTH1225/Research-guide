@@ -64,7 +64,7 @@ const fileName = (f: string) => f.split('/').slice(-2).join('/')
           <li v-for="r in rows" :key="r.name" :class="r.kind">
             <code>{{ r.name }}</code>
             <span v-if="r.kind === 'used'">推荐打开，作者通关时用的就是它<template v-if="score.length > 1">，成绩 {{ score[0] }} 门、延迟 {{ score[1] }}</template></span>
-            <span v-else-if="r.kind === 'main'">推荐打开，{{ saves.length > 1 ? '正文对应小节里讲它的用处' : '本关唯一的攻略方案' }}</span>
+            <span v-else-if="r.kind === 'main'">{{ saves.length > 1 ? '也能用，正文对应小节里讲它的用处' : '推荐打开，本关唯一的攻略方案' }}</span>
             <span v-else>存档里的旧版本，页面没有讲，不用打开</span>
           </li>
         </ul>
