@@ -1,0 +1,84 @@
+<svg width="727pt" height="144pt"
+ viewBox="0.00 0.00 727.00 144.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 129.4)">
+<title>G</title>
+<!-- g0&#45;&gt;s2 -->
+<g id="p78s1e2" class="edge">
+<title>g0&#45;&gt;s2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M264.37,-44C276.27,-44 288.29,-44 299.38,-44"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="299.25,-46.17 305.45,-44 299.25,-41.83 299.25,-46.17"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p78s1e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M82.43,-63.48C89.14,-62.23 96.31,-60.9 103.62,-59.53"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="103.76,-61.72 109.45,-58.45 102.96,-57.45 103.76,-61.72"/>
+</g>
+<!-- s1&#45;&gt;g0 -->
+<g id="p78s1e1" class="edge">
+<title>s1&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M82.43,-25.24C89.14,-26.45 96.31,-27.73 103.62,-29.04"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="102.97,-31.13 109.45,-30.09 103.73,-26.86 102.97,-31.13"/>
+</g>
+<!-- s2&#45;&gt;g1 -->
+<g id="p78s1e3" class="edge">
+<title>s2&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M390.59,-50.16C401.27,-51.79 413.28,-53.61 425.56,-55.48"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="425.03,-57.6 431.48,-56.38 425.68,-53.31 425.03,-57.6"/>
+</g>
+<!-- g1&#45;&gt;s4 -->
+<g id="p78s1e5" class="edge">
+<title>g1&#45;&gt;s4</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M610.28,-70C617.61,-70 624.74,-70 631.34,-70"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="630.99,-72.17 637.19,-70 630.99,-67.83 630.99,-72.17"/>
+</g>
+<!-- s3&#45;&gt;g1 -->
+<g id="p78s1e4" class="edge">
+<title>s3&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M404.63,-88.38C411.45,-87.31 418.57,-86.18 425.78,-85.04"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="425.68,-87.25 431.46,-84.14 425,-82.97 425.68,-87.25"/>
+</g>
+<!-- g0 -->
+<g id="p78s1g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M252,-62C252,-62 124.08,-62 124.08,-62 118.08,-62 112.08,-56 112.08,-50 112.08,-50 112.08,-38 112.08,-38 112.08,-32 118.08,-26 124.08,-26 124.08,-26 252,-26 252,-26 258,-26 264,-32 264,-38 264,-38 264,-50 264,-50 264,-56 258,-62 252,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="188.04" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">选中宽度对应的读口</text>
+</g>
+<!-- s0 -->
+<g id="p78s1s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M70.08,-89C70.08,-89 12,-89 12,-89 6,-89 0,-83 0,-77 0,-77 0,-65 0,-65 0,-59 6,-53 12,-53 12,-53 70.08,-53 70.08,-53 76.08,-53 82.08,-59 82.08,-65 82.08,-65 82.08,-77 82.08,-77 82.08,-83 76.08,-89 70.08,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="41.04" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">字节地址</text>
+</g>
+<!-- s1 -->
+<g id="p78s1s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M70.08,-36C70.08,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 70.08,0 70.08,0 76.08,0 82.08,-6 82.08,-12 82.08,-12 82.08,-24 82.08,-24 82.08,-30 76.08,-36 70.08,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="41.04" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">六条使能</text>
+</g>
+<!-- s2 -->
+<g id="p78s1s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M378.12,-62C378.12,-62 320.04,-62 320.04,-62 314.04,-62 308.04,-56 308.04,-50 308.04,-50 308.04,-38 308.04,-38 308.04,-32 314.04,-26 320.04,-26 320.04,-26 378.12,-26 378.12,-26 384.12,-26 390.12,-32 390.12,-38 390.12,-38 390.12,-50 390.12,-50 390.12,-56 384.12,-62 378.12,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="349.08" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">主存读值</text>
+</g>
+<!-- g1 -->
+<g id="p78s1g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M597.84,-88C597.84,-88 446.16,-88 446.16,-88 440.16,-88 434.16,-82 434.16,-76 434.16,-76 434.16,-64 434.16,-64 434.16,-58 440.16,-52 446.16,-52 446.16,-52 597.84,-52 597.84,-52 603.84,-52 609.84,-58 609.84,-64 609.84,-64 609.84,-76 609.84,-76 609.84,-82 603.84,-88 597.84,-88"/>
+<text xml:space="preserve" text-anchor="middle" x="522" y="-65.8" font-family="Microsoft YaHei" font-size="14.00">选择写回，检查 D 非零</text>
+</g>
+<!-- s3 -->
+<g id="p78s1s3" class="node signal">
+<title>s3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M392.16,-115C392.16,-115 306,-115 306,-115 300,-115 294,-109 294,-103 294,-103 294,-91 294,-91 294,-85 300,-79 306,-79 306,-79 392.16,-79 392.16,-79 398.16,-79 404.16,-85 404.16,-91 404.16,-91 404.16,-103 404.16,-103 404.16,-109 398.16,-115 392.16,-115"/>
+<text xml:space="preserve" text-anchor="middle" x="349.08" y="-92.8" font-family="Microsoft YaHei" font-size="14.00">任一读口使能</text>
+</g>
+<!-- s4 -->
+<g id="p78s1s4" class="node signal">
+<title>s4</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M686.16,-88C686.16,-88 651.84,-88 651.84,-88 645.84,-88 639.84,-82 639.84,-76 639.84,-76 639.84,-64 639.84,-64 639.84,-58 645.84,-52 651.84,-52 651.84,-52 686.16,-52 686.16,-52 692.16,-52 698.16,-58 698.16,-64 698.16,-64 698.16,-76 698.16,-76 698.16,-82 692.16,-88 686.16,-88"/>
+<text xml:space="preserve" text-anchor="middle" x="669" y="-65.8" font-family="Microsoft YaHei" font-size="14.00">R[D]</text>
+</g>
+</g>
+</svg>

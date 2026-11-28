@@ -1,0 +1,139 @@
+<svg width="1119pt" height="198pt"
+ viewBox="0.00 0.00 1119.00 198.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 183.68)">
+<title>G</title>
+<!-- g0&#45;&gt;s2 -->
+<g id="p65s0e2" class="edge">
+<title>g0&#45;&gt;s2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M192.39,-31.41C201.81,-33.09 211.78,-34.88 221.31,-36.58"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="220.91,-38.71 227.39,-37.67 221.67,-34.44 220.91,-38.71"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p65s0e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M721.72,-21.21C678.42,-15.73 564.16,-1.28 564.16,-1.28 432.08,-1.28 432.08,-1.28 432.08,-1.28 432.08,-1.28 283.32,-12.76 200.69,-19.13"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="200.62,-16.96 194.61,-19.6 200.96,-21.29 200.62,-16.96"/>
+</g>
+<!-- s0&#45;&gt;g3 -->
+<g id="p65s0e9" class="edge">
+<title>s0&#45;&gt;g3</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M756.43,-23.28C762.32,-23.28 769.48,-23.28 777.38,-23.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="777.11,-25.45 783.31,-23.28 777.11,-21.11 777.11,-25.45"/>
+</g>
+<!-- s1&#45;&gt;g0 -->
+<g id="p65s0e1" class="edge">
+<title>s1&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M70.41,-23.28C77.04,-23.28 84.14,-23.28 91.21,-23.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="91.09,-25.45 97.29,-23.28 91.09,-21.11 91.09,-25.45"/>
+</g>
+<!-- s2&#45;&gt;g1 -->
+<g id="p65s0e3" class="edge">
+<title>s2&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M312.37,-56.89C326.7,-61 343.3,-65.77 359.48,-70.42"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="358.72,-72.46 365.28,-72.09 359.92,-68.29 358.72,-72.46"/>
+</g>
+<!-- g1&#45;&gt;s5 -->
+<g id="p65s0e6" class="edge">
+<title>g1&#45;&gt;s5</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M516.64,-86.77C524.23,-86.35 531.44,-85.96 537.79,-85.61"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="537.61,-87.8 543.68,-85.29 537.37,-83.46 537.61,-87.8"/>
+</g>
+<!-- s3&#45;&gt;g1 -->
+<g id="p65s0e4" class="edge">
+<title>s3&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M304.36,-139.14C324.65,-131.54 351.35,-121.53 375.09,-112.63"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="375.58,-114.77 380.63,-110.56 374.06,-110.7 375.58,-114.77"/>
+</g>
+<!-- s4&#45;&gt;g1 -->
+<g id="p65s0e5" class="edge">
+<title>s4&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M320.44,-96.16C327.05,-95.87 334.01,-95.57 341.08,-95.26"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="341.14,-97.43 347.24,-94.99 340.95,-93.09 341.14,-97.43"/>
+</g>
+<!-- s5&#45;&gt;g2 -->
+<g id="p65s0e7" class="edge">
+<title>s5&#45;&gt;g2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M580.33,-81.83C586.47,-80.91 593.83,-79.79 601.43,-78.64"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="601.76,-80.79 607.56,-77.72 601.11,-76.5 601.76,-80.79"/>
+</g>
+<!-- g2&#45;&gt;s0 -->
+<g id="p65s0e8" class="edge">
+<title>g2&#45;&gt;s0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M685.11,-52.86C694.87,-47.41 705.37,-41.55 714.42,-36.49"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="715.36,-38.45 719.72,-33.53 713.25,-34.66 715.36,-38.45"/>
+</g>
+<!-- g3&#45;&gt;s6 -->
+<g id="p65s0e10" class="edge">
+<title>g3&#45;&gt;s6</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M986.49,-23.28C993.79,-23.28 1000.91,-23.28 1007.6,-23.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="1007.44,-25.45 1013.64,-23.28 1007.44,-21.11 1007.44,-25.45"/>
+</g>
+<!-- g0 -->
+<g id="p65s0g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M180,-41.28C180,-41.28 111.84,-41.28 111.84,-41.28 105.84,-41.28 99.84,-35.28 99.84,-29.28 99.84,-29.28 99.84,-17.28 99.84,-17.28 99.84,-11.28 105.84,-5.28 111.84,-5.28 111.84,-5.28 180,-5.28 180,-5.28 186,-5.28 192,-11.28 192,-17.28 192,-17.28 192,-29.28 192,-29.28 192,-35.28 186,-41.28 180,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="145.92" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">32 位加法</text>
+</g>
+<!-- s0 -->
+<g id="p65s0s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M744.72,-41.28C744.72,-41.28 733.44,-41.28 733.44,-41.28 727.8,-41.28 722.16,-35.64 722.16,-30 722.16,-30 722.16,-16.56 722.16,-16.56 722.16,-10.92 727.8,-5.28 733.44,-5.28 733.44,-5.28 744.72,-5.28 744.72,-5.28 750.36,-5.28 756,-10.92 756,-16.56 756,-16.56 756,-30 756,-30 756,-35.64 750.36,-41.28 744.72,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="739.08" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">Q</text>
+</g>
+<!-- s1 -->
+<g id="p65s0s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M57.84,-41.28C57.84,-41.28 12,-41.28 12,-41.28 6,-41.28 0,-35.28 0,-29.28 0,-29.28 0,-17.28 0,-17.28 0,-11.28 6,-5.28 12,-5.28 12,-5.28 57.84,-5.28 57.84,-5.28 63.84,-5.28 69.84,-11.28 69.84,-17.28 69.84,-17.28 69.84,-29.28 69.84,-29.28 69.84,-35.28 63.84,-41.28 57.84,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="34.92" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">常量 4</text>
+</g>
+<!-- s2 -->
+<g id="p65s0s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M300,-63.28C300,-63.28 241.92,-63.28 241.92,-63.28 235.92,-63.28 229.92,-57.28 229.92,-51.28 229.92,-51.28 229.92,-39.28 229.92,-39.28 229.92,-33.28 235.92,-27.28 241.92,-27.28 241.92,-27.28 300,-27.28 300,-27.28 306,-27.28 312,-33.28 312,-39.28 312,-39.28 312,-51.28 312,-51.28 312,-57.28 306,-63.28 300,-63.28"/>
+<text xml:space="preserve" text-anchor="middle" x="270.96" y="-41.08" font-family="Microsoft YaHei" font-size="14.00">顺序地址</text>
+</g>
+<!-- g1 -->
+<g id="p65s0g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M504.24,-109.28C504.24,-109.28 361.92,-109.28 361.92,-109.28 355.92,-109.28 349.92,-103.28 349.92,-97.28 349.92,-97.28 349.92,-85.28 349.92,-85.28 349.92,-79.28 355.92,-73.28 361.92,-73.28 361.92,-73.28 504.24,-73.28 504.24,-73.28 510.24,-73.28 516.24,-79.28 516.24,-85.28 516.24,-85.28 516.24,-97.28 516.24,-97.28 516.24,-103.28 510.24,-109.28 504.24,-109.28"/>
+<text xml:space="preserve" text-anchor="middle" x="433.08" y="-87.08" font-family="Microsoft YaHei" font-size="14.00">MUX：0 顺序，1 覆盖</text>
+</g>
+<!-- s3 -->
+<g id="p65s0s3" class="node signal">
+<title>s3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M292.08,-169.28C292.08,-169.28 249.84,-169.28 249.84,-169.28 243.84,-169.28 237.84,-163.28 237.84,-157.28 237.84,-157.28 237.84,-145.28 237.84,-145.28 237.84,-139.28 243.84,-133.28 249.84,-133.28 249.84,-133.28 292.08,-133.28 292.08,-133.28 298.08,-133.28 304.08,-139.28 304.08,-145.28 304.08,-145.28 304.08,-157.28 304.08,-157.28 304.08,-163.28 298.08,-169.28 292.08,-169.28"/>
+<text xml:space="preserve" text-anchor="middle" x="270.96" y="-147.08" font-family="Microsoft YaHei" font-size="14.00">Value</text>
+</g>
+<!-- s4 -->
+<g id="p65s0s4" class="node signal">
+<title>s4</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M307.92,-116.28C307.92,-116.28 234,-116.28 234,-116.28 228,-116.28 222,-110.28 222,-104.28 222,-104.28 222,-92.28 222,-92.28 222,-86.28 228,-80.28 234,-80.28 234,-80.28 307.92,-80.28 307.92,-80.28 313.92,-80.28 319.92,-86.28 319.92,-92.28 319.92,-92.28 319.92,-104.28 319.92,-104.28 319.92,-110.28 313.92,-116.28 307.92,-116.28"/>
+<text xml:space="preserve" text-anchor="middle" x="270.96" y="-94.08" font-family="Microsoft YaHei" font-size="14.00">Overwrite</text>
+</g>
+<!-- s5 -->
+<g id="p65s0s5" class="node signal">
+<title>s5</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M568.8,-102.28C568.8,-102.28 557.52,-102.28 557.52,-102.28 551.88,-102.28 546.24,-96.64 546.24,-91 546.24,-91 546.24,-77.56 546.24,-77.56 546.24,-71.92 551.88,-66.28 557.52,-66.28 557.52,-66.28 568.8,-66.28 568.8,-66.28 574.44,-66.28 580.08,-71.92 580.08,-77.56 580.08,-77.56 580.08,-91 580.08,-91 580.08,-96.64 574.44,-102.28 568.8,-102.28"/>
+<text xml:space="preserve" text-anchor="middle" x="563.16" y="-80.08" font-family="Microsoft YaHei" font-size="14.00">D</text>
+</g>
+<!-- g2 -->
+<g id="p65s0g2" class="node gate">
+<title>g2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M680.16,-89.28C680.16,-89.28 622.08,-89.28 622.08,-89.28 616.08,-89.28 610.08,-83.28 610.08,-77.28 610.08,-77.28 610.08,-65.28 610.08,-65.28 610.08,-59.28 616.08,-53.28 622.08,-53.28 622.08,-53.28 680.16,-53.28 680.16,-53.28 686.16,-53.28 692.16,-59.28 692.16,-65.28 692.16,-65.28 692.16,-77.28 692.16,-77.28 692.16,-83.28 686.16,-89.28 680.16,-89.28"/>
+<text xml:space="preserve" text-anchor="middle" x="651.12" y="-67.08" font-family="Microsoft YaHei" font-size="14.00">一拍延迟</text>
+</g>
+<!-- g3 -->
+<g id="p65s0g3" class="node gate">
+<title>g3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M974.16,-46.56C974.16,-46.56 798,-46.56 798,-46.56 792,-46.56 786,-40.56 786,-34.56 786,-34.56 786,-12 786,-12 786,-6 792,0 798,0 798,0 974.16,0 974.16,0 980.16,0 986.16,-6 986.16,-12 986.16,-12 986.16,-34.56 986.16,-34.56 986.16,-40.56 980.16,-46.56 974.16,-46.56"/>
+<text xml:space="preserve" text-anchor="middle" x="886.08" y="-27.48" font-family="Microsoft YaHei" font-size="14.00">接输出；Count 探针关联延</text>
+<text xml:space="preserve" text-anchor="middle" x="886.08" y="-10.68" font-family="Microsoft YaHei" font-size="14.00">迟线</text>
+</g>
+<!-- s6 -->
+<g id="p65s0s6" class="node signal">
+<title>s6</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M1078.32,-41.28C1078.32,-41.28 1028.16,-41.28 1028.16,-41.28 1022.16,-41.28 1016.16,-35.28 1016.16,-29.28 1016.16,-29.28 1016.16,-17.28 1016.16,-17.28 1016.16,-11.28 1022.16,-5.28 1028.16,-5.28 1028.16,-5.28 1078.32,-5.28 1078.32,-5.28 1084.32,-5.28 1090.32,-11.28 1090.32,-17.28 1090.32,-17.28 1090.32,-29.28 1090.32,-29.28 1090.32,-35.28 1084.32,-41.28 1078.32,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="1053.24" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">Output</text>
+</g>
+</g>
+</svg>

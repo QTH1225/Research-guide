@@ -1,0 +1,78 @@
+<svg width="384pt" height="140pt"
+ viewBox="0.00 0.00 384.00 140.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 125.4)">
+<title>G</title>
+<!-- g0&#45;&gt;s1 -->
+<g id="p23s0e1" class="edge">
+<title>g0&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M131.9,-93C140.68,-93 150.34,-93 159.75,-93"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="159.54,-95.17 165.74,-93 159.54,-90.83 159.54,-95.17"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p23s0e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M34.24,-50.98C42.44,-56.5 52.7,-63.4 62.52,-70.01"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="61.04,-71.63 67.4,-73.29 63.46,-68.03 61.04,-71.63"/>
+</g>
+<!-- s0&#45;&gt;g1 -->
+<g id="p23s0e2" class="edge">
+<title>s0&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M34.24,-40C42.83,-40 53.68,-40 63.91,-40"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="63.91,-42.17 70.11,-40 63.91,-37.83 63.91,-42.17"/>
+</g>
+<!-- g1&#45;&gt;s2 -->
+<g id="p23s0e3" class="edge">
+<title>g1&#45;&gt;s2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M123.03,-40C131.9,-40 142.32,-40 152.79,-40"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="152.76,-42.17 158.96,-40 152.76,-37.83 152.76,-42.17"/>
+</g>
+<!-- s2&#45;&gt;g2 -->
+<g id="p23s0e4" class="edge">
+<title>s2&#45;&gt;g2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M257.57,-30.54C264.66,-29.12 271.94,-27.66 278.9,-26.27"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="279.09,-28.44 284.74,-25.09 278.24,-24.19 279.09,-28.44"/>
+</g>
+<!-- g2&#45;&gt;s0 -->
+<g id="p23s0e5" class="edge">
+<title>g2&#45;&gt;s0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M286.86,-15.88C271.79,-14.92 257.28,-14 257.28,-14 257.28,-14 63.84,-14 63.84,-14 63.84,-14 52.59,-20.37 41.23,-26.8"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="40.47,-24.74 36.15,-29.68 42.61,-28.51 40.47,-24.74"/>
+</g>
+<!-- g0 -->
+<g id="p23s0g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M119.52,-111C119.52,-111 75.84,-111 75.84,-111 69.84,-111 63.84,-105 63.84,-99 63.84,-99 63.84,-87 63.84,-87 63.84,-81 69.84,-75 75.84,-75 75.84,-75 119.52,-75 119.52,-75 125.52,-75 131.52,-81 131.52,-87 131.52,-87 131.52,-99 131.52,-99 131.52,-105 125.52,-111 119.52,-111"/>
+<text xml:space="preserve" text-anchor="middle" x="97.68" y="-88.8" font-family="Microsoft YaHei" font-size="14.00">输出端</text>
+</g>
+<!-- s0 -->
+<g id="p23s0s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M22.56,-58C22.56,-58 11.28,-58 11.28,-58 5.64,-58 0,-52.36 0,-46.72 0,-46.72 0,-33.28 0,-33.28 0,-27.64 5.64,-22 11.28,-22 11.28,-22 22.56,-22 22.56,-22 28.2,-22 33.84,-27.64 33.84,-33.28 33.84,-33.28 33.84,-46.72 33.84,-46.72 33.84,-52.36 28.2,-58 22.56,-58"/>
+<text xml:space="preserve" text-anchor="middle" x="16.92" y="-35.8" font-family="Microsoft YaHei" font-size="14.00">Q</text>
+</g>
+<!-- s1 -->
+<g id="p23s0s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M238.44,-111C238.44,-111 180.36,-111 180.36,-111 174.36,-111 168.36,-105 168.36,-99 168.36,-99 168.36,-87 168.36,-87 168.36,-81 174.36,-75 180.36,-75 180.36,-75 238.44,-75 238.44,-75 244.44,-75 250.44,-81 250.44,-87 250.44,-87 250.44,-99 250.44,-99 250.44,-105 244.44,-111 238.44,-111"/>
+<text xml:space="preserve" text-anchor="middle" x="209.4" y="-88.8" font-family="Microsoft YaHei" font-size="14.00">本拍输出</text>
+</g>
+<!-- g1 -->
+<g id="p23s0g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M110.52,-58C110.52,-58 84.84,-58 84.84,-58 78.84,-58 72.84,-52 72.84,-46 72.84,-46 72.84,-34 72.84,-34 72.84,-28 78.84,-22 84.84,-22 84.84,-22 110.52,-22 110.52,-22 116.52,-22 122.52,-28 122.52,-34 122.52,-34 122.52,-46 122.52,-46 122.52,-52 116.52,-58 110.52,-58"/>
+<text xml:space="preserve" text-anchor="middle" x="97.68" y="-35.8" font-family="Microsoft YaHei" font-size="14.00">NOT</text>
+</g>
+<!-- s2 -->
+<g id="p23s0s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M245.28,-58C245.28,-58 173.52,-58 173.52,-58 167.52,-58 161.52,-52 161.52,-46 161.52,-46 161.52,-34 161.52,-34 161.52,-28 167.52,-22 173.52,-22 173.52,-22 245.28,-22 245.28,-22 251.28,-22 257.28,-28 257.28,-34 257.28,-34 257.28,-46 257.28,-46 257.28,-52 251.28,-58 245.28,-58"/>
+<text xml:space="preserve" text-anchor="middle" x="209.4" y="-35.8" font-family="Microsoft YaHei" font-size="14.00">下一拍的值</text>
+</g>
+<!-- g2 -->
+<g id="p23s0g2" class="node gate">
+<title>g2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M342.96,-36C342.96,-36 299.28,-36 299.28,-36 293.28,-36 287.28,-30 287.28,-24 287.28,-24 287.28,-12 287.28,-12 287.28,-6 293.28,0 299.28,0 299.28,0 342.96,0 342.96,0 348.96,0 354.96,-6 354.96,-12 354.96,-12 354.96,-24 354.96,-24 354.96,-30 348.96,-36 342.96,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="321.12" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">延迟线</text>
+</g>
+</g>
+</svg>

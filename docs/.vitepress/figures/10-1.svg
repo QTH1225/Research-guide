@@ -1,0 +1,84 @@
+<svg width="334pt" height="144pt"
+ viewBox="0.00 0.00 334.00 144.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 129.4)">
+<title>G</title>
+<!-- g0&#45;&gt;s2 -->
+<g id="p10s0e2" class="edge">
+<title>g0&#45;&gt;s2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M106.18,-44C112.76,-44 120.11,-44 126.96,-44"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="126.85,-46.17 133.05,-44 126.85,-41.83 126.85,-46.17"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p10s0e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M34.19,-64.33C40.67,-61.67 48.32,-58.52 55.65,-55.52"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="56.46,-57.53 61.37,-53.17 54.81,-53.52 56.46,-57.53"/>
+</g>
+<!-- s1&#45;&gt;g0 -->
+<g id="p10s0e1" class="edge">
+<title>s1&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M34.19,-24.43C40.67,-26.99 48.32,-30.01 55.65,-32.91"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="54.8,-34.9 61.36,-35.16 56.39,-30.87 54.8,-34.9"/>
+</g>
+<!-- s2&#45;&gt;g1 -->
+<g id="p10s0e3" class="edge">
+<title>s2&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M169.79,-50.43C176.27,-52.99 183.92,-56.01 191.25,-58.91"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="190.4,-60.9 196.96,-61.16 191.99,-56.87 190.4,-60.9"/>
+</g>
+<!-- g1&#45;&gt;s4 -->
+<g id="p10s0e5" class="edge">
+<title>g1&#45;&gt;s4</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M241.78,-70C248.36,-70 255.71,-70 262.56,-70"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="262.45,-72.17 268.65,-70 262.45,-67.83 262.45,-72.17"/>
+</g>
+<!-- s3&#45;&gt;g1 -->
+<g id="p10s0e4" class="edge">
+<title>s3&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M169.79,-90.33C176.27,-87.67 183.92,-84.52 191.25,-81.52"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="192.06,-83.53 196.97,-79.17 190.41,-79.52 192.06,-83.53"/>
+</g>
+<!-- g0 -->
+<g id="p10s0g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M93.6,-62C93.6,-62 75.84,-62 75.84,-62 69.84,-62 63.84,-56 63.84,-50 63.84,-50 63.84,-38 63.84,-38 63.84,-32 69.84,-26 75.84,-26 75.84,-26 93.6,-26 93.6,-26 99.6,-26 105.6,-32 105.6,-38 105.6,-38 105.6,-50 105.6,-50 105.6,-56 99.6,-62 93.6,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="84.72" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">OR</text>
+</g>
+<!-- s0 -->
+<g id="p10s0s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M22.56,-89C22.56,-89 11.28,-89 11.28,-89 5.64,-89 0,-83.36 0,-77.72 0,-77.72 0,-64.28 0,-64.28 0,-58.64 5.64,-53 11.28,-53 11.28,-53 22.56,-53 22.56,-53 28.2,-53 33.84,-58.64 33.84,-64.28 33.84,-64.28 33.84,-77.72 33.84,-77.72 33.84,-83.36 28.2,-89 22.56,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="16.92" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">A</text>
+</g>
+<!-- s1 -->
+<g id="p10s0s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M22.56,-36C22.56,-36 11.28,-36 11.28,-36 5.64,-36 0,-30.36 0,-24.72 0,-24.72 0,-11.28 0,-11.28 0,-5.64 5.64,0 11.28,0 11.28,0 22.56,0 22.56,0 28.2,0 33.84,-5.64 33.84,-11.28 33.84,-11.28 33.84,-24.72 33.84,-24.72 33.84,-30.36 28.2,-36 22.56,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="16.92" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">B</text>
+</g>
+<!-- s2 -->
+<g id="p10s0s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M158.16,-62C158.16,-62 146.88,-62 146.88,-62 141.24,-62 135.6,-56.36 135.6,-50.72 135.6,-50.72 135.6,-37.28 135.6,-37.28 135.6,-31.64 141.24,-26 146.88,-26 146.88,-26 158.16,-26 158.16,-26 163.8,-26 169.44,-31.64 169.44,-37.28 169.44,-37.28 169.44,-50.72 169.44,-50.72 169.44,-56.36 163.8,-62 158.16,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="152.52" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">P</text>
+</g>
+<!-- g1 -->
+<g id="p10s0g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M229.2,-88C229.2,-88 211.44,-88 211.44,-88 205.44,-88 199.44,-82 199.44,-76 199.44,-76 199.44,-64 199.44,-64 199.44,-58 205.44,-52 211.44,-52 211.44,-52 229.2,-52 229.2,-52 235.2,-52 241.2,-58 241.2,-64 241.2,-64 241.2,-76 241.2,-76 241.2,-82 235.2,-88 229.2,-88"/>
+<text xml:space="preserve" text-anchor="middle" x="220.32" y="-65.8" font-family="Microsoft YaHei" font-size="14.00">OR</text>
+</g>
+<!-- s3 -->
+<g id="p10s0s3" class="node signal">
+<title>s3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M158.16,-115C158.16,-115 146.88,-115 146.88,-115 141.24,-115 135.6,-109.36 135.6,-103.72 135.6,-103.72 135.6,-90.28 135.6,-90.28 135.6,-84.64 141.24,-79 146.88,-79 146.88,-79 158.16,-79 158.16,-79 163.8,-79 169.44,-84.64 169.44,-90.28 169.44,-90.28 169.44,-103.72 169.44,-103.72 169.44,-109.36 163.8,-115 158.16,-115"/>
+<text xml:space="preserve" text-anchor="middle" x="152.52" y="-92.8" font-family="Microsoft YaHei" font-size="14.00">C</text>
+</g>
+<!-- s4 -->
+<g id="p10s0s4" class="node signal">
+<title>s4</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M293.76,-88C293.76,-88 282.48,-88 282.48,-88 276.84,-88 271.2,-82.36 271.2,-76.72 271.2,-76.72 271.2,-63.28 271.2,-63.28 271.2,-57.64 276.84,-52 282.48,-52 282.48,-52 293.76,-52 293.76,-52 299.4,-52 305.04,-57.64 305.04,-63.28 305.04,-63.28 305.04,-76.72 305.04,-76.72 305.04,-82.36 299.4,-88 293.76,-88"/>
+<text xml:space="preserve" text-anchor="middle" x="288.12" y="-65.8" font-family="Microsoft YaHei" font-size="14.00">Y</text>
+</g>
+</g>
+</svg>

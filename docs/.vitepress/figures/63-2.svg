@@ -1,0 +1,66 @@
+<svg width="481pt" height="118pt"
+ viewBox="0.00 0.00 481.00 118.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 103.4)">
+<title>G</title>
+<!-- g0&#45;&gt;s1 -->
+<g id="p63s1e1" class="edge">
+<title>g0&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M313.8,-18C332.47,-18 352.32,-18 369.15,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="368.75,-20.17 374.95,-18 368.75,-15.83 368.75,-20.17"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p63s1e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M126.52,-18C141.88,-18 158.45,-18 174.25,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="174.03,-20.17 180.23,-18 174.03,-15.83 174.03,-20.17"/>
+</g>
+<!-- g1&#45;&gt;s3 -->
+<g id="p63s1e3" class="edge">
+<title>g1&#45;&gt;s3</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M340.59,-71C347.79,-71 354.87,-71 361.59,-71"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="361.51,-73.17 367.71,-71 361.51,-68.83 361.51,-73.17"/>
+</g>
+<!-- s2&#45;&gt;g1 -->
+<g id="p63s1e2" class="edge">
+<title>s2&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M115.02,-71C125.24,-71 136.31,-71 147.54,-71"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="147.34,-73.17 153.54,-71 147.34,-68.83 147.34,-73.17"/>
+</g>
+<!-- g0 -->
+<g id="p63s1g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M301.32,-36C301.32,-36 195,-36 195,-36 189,-36 183,-30 183,-24 183,-24 183,-12 183,-12 183,-6 189,0 195,0 195,0 301.32,0 301.32,0 307.32,0 313.32,-6 313.32,-12 313.32,-12 313.32,-24 313.32,-24 313.32,-30 307.32,-36 301.32,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="248.16" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">依次接 bit5…0</text>
+</g>
+<!-- s0 -->
+<g id="p63s1s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M114,-36C114,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 114,0 114,0 120,0 126,-6 126,-12 126,-12 126,-24 126,-24 126,-30 120,-36 114,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="63" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">Q1 的 bit7…2</text>
+</g>
+<!-- s1 -->
+<g id="p63s1s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M433.2,-36C433.2,-36 389.52,-36 389.52,-36 383.52,-36 377.52,-30 377.52,-24 377.52,-24 377.52,-12 377.52,-12 377.52,-6 383.52,0 389.52,0 389.52,0 433.2,0 433.2,0 439.2,0 445.2,-6 445.2,-12 445.2,-12 445.2,-24 445.2,-24 445.2,-30 439.2,-36 433.2,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="411.36" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">低六位</text>
+</g>
+<!-- g1 -->
+<g id="p63s1g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M328.32,-89C328.32,-89 168,-89 168,-89 162,-89 156,-83 156,-77 156,-77 156,-65 156,-65 156,-59 162,-53 168,-53 168,-53 328.32,-53 328.32,-53 334.32,-53 340.32,-59 340.32,-65 340.32,-65 340.32,-77 340.32,-77 340.32,-83 334.32,-89 328.32,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="248.16" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">分两支接 bit7 和 bit6</text>
+</g>
+<!-- s2 -->
+<g id="p63s1s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M102.84,-89C102.84,-89 23.16,-89 23.16,-89 17.16,-89 11.16,-83 11.16,-77 11.16,-77 11.16,-65 11.16,-65 11.16,-59 17.16,-53 23.16,-53 23.16,-53 102.84,-53 102.84,-53 108.84,-53 114.84,-59 114.84,-65 114.84,-65 114.84,-77 114.84,-77 114.84,-83 108.84,-89 102.84,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="63" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">Q1 的 bit7</text>
+</g>
+<!-- s3 -->
+<g id="p63s1s3" class="node signal">
+<title>s3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M440.4,-89C440.4,-89 382.32,-89 382.32,-89 376.32,-89 370.32,-83 370.32,-77 370.32,-77 370.32,-65 370.32,-65 370.32,-59 376.32,-53 382.32,-53 382.32,-53 440.4,-53 440.4,-53 446.4,-53 452.4,-59 452.4,-65 452.4,-65 452.4,-77 452.4,-77 452.4,-83 446.4,-89 440.4,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="411.36" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">符号填充</text>
+</g>
+</g>
+</svg>

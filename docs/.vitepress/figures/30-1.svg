@@ -1,0 +1,102 @@
+<svg width="715pt" height="140pt"
+ viewBox="0.00 0.00 715.00 140.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 125.4)">
+<title>G</title>
+<!-- g0&#45;&gt;s1 -->
+<g id="p30s0e1" class="edge">
+<title>g0&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M231.26,-87.96C257.97,-89.03 300.88,-90.73 329.21,-91.86"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="329.03,-94.03 335.31,-92.1 329.2,-89.69 329.03,-94.03"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p30s0e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M74.72,-83.1C103.86,-83.97 144.26,-85.18 172.33,-86.02"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="172.16,-88.19 178.42,-86.2 172.29,-83.85 172.16,-88.19"/>
+</g>
+<!-- s0&#45;&gt;g2 -->
+<g id="p30s0e6" class="edge">
+<title>s0&#45;&gt;g2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M74.72,-67.95C96.46,-59.62 124.47,-48.89 148.94,-39.5"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="149.69,-41.54 154.71,-37.29 148.14,-37.49 149.69,-41.54"/>
+</g>
+<!-- s1&#45;&gt;g1 -->
+<g id="p30s0e3" class="edge">
+<title>s1&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M380,-85.07C395.84,-78.84 418.68,-69.87 439.81,-61.57"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="440.48,-63.64 445.46,-59.35 438.89,-59.6 440.48,-63.64"/>
+</g>
+<!-- g1&#45;&gt;s3 -->
+<g id="p30s0e4" class="edge">
+<title>g1&#45;&gt;s3</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M582,-27.59C589.25,-26.53 596.37,-25.49 603.11,-24.51"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="603.41,-26.66 609.23,-23.62 602.79,-22.37 603.41,-26.66"/>
+</g>
+<!-- s2&#45;&gt;g1 -->
+<g id="p30s0e2" class="edge">
+<title>s2&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M376.07,-40C382.9,-40 391.43,-40 400.77,-40"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="400.76,-42.17 406.96,-40 400.76,-37.83 400.76,-42.17"/>
+</g>
+<!-- g2&#45;&gt;s3 -->
+<g id="p30s0e7" class="edge">
+<title>g2&#45;&gt;s3</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M308.22,-14.91C325.46,-14.38 337.92,-14 337.92,-14 337.92,-14 581.76,-14 581.76,-14 581.76,-14 591.37,-14.58 603.26,-15.3"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="602.81,-17.45 609.13,-15.66 603.07,-13.12 602.81,-17.45"/>
+</g>
+<!-- s4&#45;&gt;g2 -->
+<g id="p30s0e5" class="edge">
+<title>s4&#45;&gt;g2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M54.39,-18C64.9,-18 79.57,-18 95.67,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="95.28,-20.17 101.48,-18 95.28,-15.83 95.28,-20.17"/>
+</g>
+<!-- g0 -->
+<g id="p30s0g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M218.88,-105C218.88,-105 193.2,-105 193.2,-105 187.2,-105 181.2,-99 181.2,-93 181.2,-93 181.2,-81 181.2,-81 181.2,-75 187.2,-69 193.2,-69 193.2,-69 218.88,-69 218.88,-69 224.88,-69 230.88,-75 230.88,-81 230.88,-81 230.88,-93 230.88,-93 230.88,-99 224.88,-105 218.88,-105"/>
+<text xml:space="preserve" text-anchor="middle" x="206.04" y="-82.8" font-family="Microsoft YaHei" font-size="14.00">NOT</text>
+</g>
+<!-- s0 -->
+<g id="p30s0s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M62.16,-100C62.16,-100 12,-100 12,-100 6,-100 0,-94 0,-88 0,-88 0,-76 0,-76 0,-70 6,-64 12,-64 12,-64 62.16,-64 62.16,-64 68.16,-64 74.16,-70 74.16,-76 74.16,-76 74.16,-88 74.16,-88 74.16,-94 68.16,-100 62.16,-100"/>
+<text xml:space="preserve" text-anchor="middle" x="37.08" y="-77.8" font-family="Microsoft YaHei" font-size="14.00">Select</text>
+</g>
+<!-- s1 -->
+<g id="p30s0s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M367.68,-111C367.68,-111 349.92,-111 349.92,-111 343.92,-111 337.92,-105 337.92,-99 337.92,-99 337.92,-87 337.92,-87 337.92,-81 343.92,-75 349.92,-75 349.92,-75 367.68,-75 367.68,-75 373.68,-75 379.68,-81 379.68,-87 379.68,-87 379.68,-99 379.68,-99 379.68,-105 373.68,-111 367.68,-111"/>
+<text xml:space="preserve" text-anchor="middle" x="358.8" y="-88.8" font-family="Microsoft YaHei" font-size="14.00">NS</text>
+</g>
+<!-- g1 -->
+<g id="p30s0g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M569.76,-58C569.76,-58 421.68,-58 421.68,-58 415.68,-58 409.68,-52 409.68,-46 409.68,-46 409.68,-34 409.68,-34 409.68,-28 415.68,-22 421.68,-22 421.68,-22 569.76,-22 569.76,-22 575.76,-22 581.76,-28 581.76,-34 581.76,-34 581.76,-46 581.76,-46 581.76,-52 575.76,-58 569.76,-58"/>
+<text xml:space="preserve" text-anchor="middle" x="495.72" y="-35.8" font-family="Microsoft YaHei" font-size="14.00">开关：NS 为 1 时导通</text>
+</g>
+<!-- s2 -->
+<g id="p30s0s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M364.44,-58C364.44,-58 353.16,-58 353.16,-58 347.52,-58 341.88,-52.36 341.88,-46.72 341.88,-46.72 341.88,-33.28 341.88,-33.28 341.88,-27.64 347.52,-22 353.16,-22 353.16,-22 364.44,-22 364.44,-22 370.08,-22 375.72,-27.64 375.72,-33.28 375.72,-33.28 375.72,-46.72 375.72,-46.72 375.72,-52.36 370.08,-58 364.44,-58"/>
+<text xml:space="preserve" text-anchor="middle" x="358.8" y="-35.8" font-family="Microsoft YaHei" font-size="14.00">A</text>
+</g>
+<!-- s3 -->
+<g id="p30s0s3" class="node signal">
+<title>s3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M673.92,-36C673.92,-36 623.76,-36 623.76,-36 617.76,-36 611.76,-30 611.76,-24 611.76,-24 611.76,-12 611.76,-12 611.76,-6 617.76,0 623.76,0 623.76,0 673.92,0 673.92,0 679.92,0 685.92,-6 685.92,-12 685.92,-12 685.92,-24 685.92,-24 685.92,-30 679.92,-36 673.92,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="648.84" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">Output</text>
+</g>
+<!-- g2 -->
+<g id="p30s0g2" class="node gate">
+<title>g2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M295.92,-36C295.92,-36 116.16,-36 116.16,-36 110.16,-36 104.16,-30 104.16,-24 104.16,-24 104.16,-12 104.16,-12 104.16,-6 110.16,0 116.16,0 116.16,0 295.92,0 295.92,0 301.92,0 307.92,-6 307.92,-12 307.92,-12 307.92,-24 307.92,-24 307.92,-30 301.92,-36 295.92,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="206.04" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">开关：Select 为 1 时导通</text>
+</g>
+<!-- s4 -->
+<g id="p30s0s4" class="node signal">
+<title>s4</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M42.72,-36C42.72,-36 31.44,-36 31.44,-36 25.8,-36 20.16,-30.36 20.16,-24.72 20.16,-24.72 20.16,-11.28 20.16,-11.28 20.16,-5.64 25.8,0 31.44,0 31.44,0 42.72,0 42.72,0 48.36,0 54,-5.64 54,-11.28 54,-11.28 54,-24.72 54,-24.72 54,-30.36 48.36,-36 42.72,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="37.08" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">B</text>
+</g>
+</g>
+</svg>

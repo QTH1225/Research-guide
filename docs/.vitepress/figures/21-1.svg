@@ -1,0 +1,96 @@
+<svg width="610pt" height="118pt"
+ viewBox="0.00 0.00 610.00 118.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 103.4)">
+<title>G</title>
+<!-- g0&#45;&gt;s1 -->
+<g id="p21s0e1" class="edge">
+<title>g0&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M316.05,-18C323.39,-18 330.57,-18 337.29,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="337.13,-20.17 343.33,-18 337.13,-15.83 337.13,-20.17"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p21s0e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M108.14,-18C115.05,-18 122.29,-18 129.64,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="129.25,-20.17 135.45,-18 129.25,-15.83 129.25,-20.17"/>
+</g>
+<!-- s1&#45;&gt;g2 -->
+<g id="p21s0e4" class="edge">
+<title>s1&#45;&gt;g2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M414.01,-27.76C420.88,-29.76 428.12,-31.88 435.03,-33.91"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="434.27,-35.94 440.83,-35.6 435.49,-31.78 434.27,-35.94"/>
+</g>
+<!-- g1&#45;&gt;s3 -->
+<g id="p21s0e3" class="edge">
+<title>g1&#45;&gt;s3</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M287.5,-71C304.17,-71 321.92,-71 337.28,-71"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="337.15,-73.17 343.35,-71 337.15,-68.83 337.15,-73.17"/>
+</g>
+<!-- s2&#45;&gt;g1 -->
+<g id="p21s0e2" class="edge">
+<title>s2&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M71.39,-71C91.33,-71 126.26,-71 157.87,-71"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="157.86,-73.17 164.06,-71 157.86,-68.83 157.86,-73.17"/>
+</g>
+<!-- s3&#45;&gt;g2 -->
+<g id="p21s0e5" class="edge">
+<title>s3&#45;&gt;g2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M414.01,-60.87C420.88,-58.78 428.12,-56.58 435.03,-54.48"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="435.53,-56.6 440.84,-52.72 434.27,-52.44 435.53,-56.6"/>
+</g>
+<!-- g2&#45;&gt;s4 -->
+<g id="p21s0e6" class="edge">
+<title>g2&#45;&gt;s4</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M497.92,-44C504.65,-44 511.98,-44 519.05,-44"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="518.78,-46.17 524.98,-44 518.78,-41.83 518.78,-46.17"/>
+</g>
+<!-- g0 -->
+<g id="p21s0g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M303.84,-36C303.84,-36 150,-36 150,-36 144,-36 138,-30 138,-24 138,-24 138,-12 138,-12 138,-6 144,0 150,0 150,0 303.84,0 303.84,0 309.84,0 315.84,-6 315.84,-12 315.84,-12 315.84,-24 315.84,-24 315.84,-30 309.84,-36 303.84,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="226.92" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">分别接到合并器 b1…b7</text>
+</g>
+<!-- s0 -->
+<g id="p21s0s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M96,-36C96,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 96,0 96,0 102,0 108,-6 108,-12 108,-12 108,-24 108,-24 108,-30 102,-36 96,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="54" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">输入 b0…b6</text>
+</g>
+<!-- s1 -->
+<g id="p21s0s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M401.52,-36C401.52,-36 357.84,-36 357.84,-36 351.84,-36 345.84,-30 345.84,-24 345.84,-24 345.84,-12 345.84,-12 345.84,-6 351.84,0 357.84,0 357.84,0 401.52,0 401.52,0 407.52,0 413.52,-6 413.52,-12 413.52,-12 413.52,-24 413.52,-24 413.52,-30 407.52,-36 401.52,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="379.68" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">高七位</text>
+</g>
+<!-- g1 -->
+<g id="p21s0g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M275.04,-89C275.04,-89 178.8,-89 178.8,-89 172.8,-89 166.8,-83 166.8,-77 166.8,-77 166.8,-65 166.8,-65 166.8,-59 172.8,-53 178.8,-53 178.8,-53 275.04,-53 275.04,-53 281.04,-53 287.04,-59 287.04,-65 287.04,-65 287.04,-77 287.04,-77 287.04,-83 281.04,-89 275.04,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="226.92" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">接到合并器 b0</text>
+</g>
+<!-- s2 -->
+<g id="p21s0s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M59.64,-89C59.64,-89 48.36,-89 48.36,-89 42.72,-89 37.08,-83.36 37.08,-77.72 37.08,-77.72 37.08,-64.28 37.08,-64.28 37.08,-58.64 42.72,-53 48.36,-53 48.36,-53 59.64,-53 59.64,-53 65.28,-53 70.92,-58.64 70.92,-64.28 70.92,-64.28 70.92,-77.72 70.92,-77.72 70.92,-83.36 65.28,-89 59.64,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="54" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">0</text>
+</g>
+<!-- s3 -->
+<g id="p21s0s3" class="node signal">
+<title>s3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M401.52,-89C401.52,-89 357.84,-89 357.84,-89 351.84,-89 345.84,-83 345.84,-77 345.84,-77 345.84,-65 345.84,-65 345.84,-59 351.84,-53 357.84,-53 357.84,-53 401.52,-53 401.52,-53 407.52,-53 413.52,-59 413.52,-65 413.52,-65 413.52,-77 413.52,-77 413.52,-83 407.52,-89 401.52,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="379.68" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">最低位</text>
+</g>
+<!-- g2 -->
+<g id="p21s0g2" class="node gate">
+<title>g2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M485.52,-62C485.52,-62 455.52,-62 455.52,-62 449.52,-62 443.52,-56 443.52,-50 443.52,-50 443.52,-38 443.52,-38 443.52,-32 449.52,-26 455.52,-26 455.52,-26 485.52,-26 485.52,-26 491.52,-26 497.52,-32 497.52,-38 497.52,-38 497.52,-50 497.52,-50 497.52,-56 491.52,-62 485.52,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="470.52" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">合并</text>
+</g>
+<!-- s4 -->
+<g id="p21s0s4" class="node signal">
+<title>s4</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M569.52,-62C569.52,-62 539.52,-62 539.52,-62 533.52,-62 527.52,-56 527.52,-50 527.52,-50 527.52,-38 527.52,-38 527.52,-32 533.52,-26 539.52,-26 539.52,-26 569.52,-26 569.52,-26 575.52,-26 581.52,-32 581.52,-38 581.52,-38 581.52,-50 581.52,-50 581.52,-56 575.52,-62 569.52,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="554.52" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">输出</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,15 @@
+name: 建议
+description: 希望增加的内容或功能，例如某关讲得不够细、想要新的交互图
+labels: [建议]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你的建议
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么需要
+      description: 你在什么情况下觉得不方便

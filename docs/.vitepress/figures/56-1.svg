@@ -1,0 +1,61 @@
+<svg width="650pt" height="75pt"
+ viewBox="0.00 0.00 650.00 75.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 60.96)">
+<title>G</title>
+<!-- g0&#45;&gt;s1 -->
+<g id="p56s0e1" class="edge">
+<title>g0&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M296.2,-23.28C303.27,-23.28 310.22,-23.28 316.86,-23.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="316.7,-25.45 322.9,-23.28 316.7,-21.11 316.7,-25.45"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p56s0e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M70.42,-23.28C76.86,-23.28 83.89,-23.28 91.23,-23.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="90.91,-25.45 97.11,-23.28 90.91,-21.11 90.91,-25.45"/>
+</g>
+<!-- s1&#45;&gt;g1 -->
+<g id="p56s0e2" class="edge">
+<title>s1&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M416,-23.28C422.88,-23.28 430.06,-23.28 437.14,-23.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="437,-25.45 443.2,-23.28 437,-21.11 437,-25.45"/>
+</g>
+<!-- g1&#45;&gt;s2 -->
+<g id="p56s0e3" class="edge">
+<title>g1&#45;&gt;s2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M541.97,-23.28C549,-23.28 556.11,-23.28 562.75,-23.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="562.46,-25.45 568.66,-23.28 562.46,-21.11 562.46,-25.45"/>
+</g>
+<!-- g0 -->
+<g id="p56s0g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M283.68,-46.56C283.68,-46.56 111.84,-46.56 111.84,-46.56 105.84,-46.56 99.84,-40.56 99.84,-34.56 99.84,-34.56 99.84,-12 99.84,-12 99.84,-6 105.84,0 111.84,0 111.84,0 283.68,0 283.68,0 289.68,0 295.68,-6 295.68,-12 295.68,-12 295.68,-34.56 295.68,-34.56 295.68,-40.56 289.68,-46.56 283.68,-46.56"/>
+<text xml:space="preserve" text-anchor="middle" x="197.76" y="-27.48" font-family="Microsoft YaHei" font-size="14.00">分别接合并器 bit7、bit5</text>
+<text xml:space="preserve" text-anchor="middle" x="197.76" y="-10.68" font-family="Microsoft YaHei" font-size="14.00">、bit2</text>
+</g>
+<!-- s0 -->
+<g id="p56s0s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M57.84,-41.28C57.84,-41.28 12,-41.28 12,-41.28 6,-41.28 0,-35.28 0,-29.28 0,-29.28 0,-17.28 0,-17.28 0,-11.28 6,-5.28 12,-5.28 12,-5.28 57.84,-5.28 57.84,-5.28 63.84,-5.28 69.84,-11.28 69.84,-17.28 69.84,-17.28 69.84,-29.28 69.84,-29.28 69.84,-35.28 63.84,-41.28 57.84,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="34.92" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">常开 1</text>
+</g>
+<!-- s1 -->
+<g id="p56s0s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M403.68,-41.28C403.68,-41.28 337.68,-41.28 337.68,-41.28 331.68,-41.28 325.68,-35.28 325.68,-29.28 325.68,-29.28 325.68,-17.28 325.68,-17.28 325.68,-11.28 331.68,-5.28 337.68,-5.28 337.68,-5.28 403.68,-5.28 403.68,-5.28 409.68,-5.28 415.68,-11.28 415.68,-17.28 415.68,-17.28 415.68,-29.28 415.68,-29.28 415.68,-35.28 409.68,-41.28 403.68,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="370.68" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">10100100</text>
+</g>
+<!-- g1 -->
+<g id="p56s0g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M529.44,-41.28C529.44,-41.28 457.68,-41.28 457.68,-41.28 451.68,-41.28 445.68,-35.28 445.68,-29.28 445.68,-29.28 445.68,-17.28 445.68,-17.28 445.68,-11.28 451.68,-5.28 457.68,-5.28 457.68,-5.28 529.44,-5.28 529.44,-5.28 535.44,-5.28 541.44,-11.28 541.44,-17.28 541.44,-17.28 541.44,-29.28 541.44,-29.28 541.44,-35.28 535.44,-41.28 529.44,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="493.56" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">字节输出端</text>
+</g>
+<!-- s2 -->
+<g id="p56s0s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M609.12,-41.28C609.12,-41.28 583.44,-41.28 583.44,-41.28 577.44,-41.28 571.44,-35.28 571.44,-29.28 571.44,-29.28 571.44,-17.28 571.44,-17.28 571.44,-11.28 577.44,-5.28 583.44,-5.28 583.44,-5.28 609.12,-5.28 609.12,-5.28 615.12,-5.28 621.12,-11.28 621.12,-17.28 621.12,-17.28 621.12,-29.28 621.12,-29.28 621.12,-35.28 615.12,-41.28 609.12,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="596.28" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">164</text>
+</g>
+</g>
+</svg>

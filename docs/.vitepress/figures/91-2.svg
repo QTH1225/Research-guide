@@ -1,0 +1,91 @@
+<svg width="870pt" height="128pt"
+ viewBox="0.00 0.00 870.00 128.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 113.68)">
+<title>G</title>
+<!-- g0&#45;&gt;s1 -->
+<g id="p91s1e1" class="edge">
+<title>g0&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M376.68,-23.28C383.9,-23.28 391.05,-23.28 397.96,-23.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="397.56,-25.45 403.76,-23.28 397.56,-21.11 397.56,-25.45"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p91s1e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M133.35,-23.28C143.5,-23.28 154.3,-23.28 165.23,-23.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="165.21,-25.45 171.41,-23.28 165.21,-21.11 165.21,-25.45"/>
+</g>
+<!-- s1&#45;&gt;g1 -->
+<g id="p91s1e2" class="edge">
+<title>s1&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M519.1,-23.28C525.86,-23.28 532.88,-23.28 539.93,-23.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="539.8,-25.45 546,-23.28 539.8,-21.11 539.8,-25.45"/>
+</g>
+<!-- g1&#45;&gt;s2 -->
+<g id="p91s1e3" class="edge">
+<title>g1&#45;&gt;s2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M698.92,-23.28C706.01,-23.28 713.15,-23.28 720.12,-23.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="719.82,-25.45 726.02,-23.28 719.82,-21.11 719.82,-25.45"/>
+</g>
+<!-- g2&#45;&gt;s4 -->
+<g id="p91s1e5" class="edge">
+<title>g2&#45;&gt;s4</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M361.77,-81.28C376.38,-81.28 391.22,-81.28 404.83,-81.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="404.74,-83.45 410.94,-81.28 404.74,-79.11 404.74,-83.45"/>
+</g>
+<!-- s3&#45;&gt;g2 -->
+<g id="p91s1e4" class="edge">
+<title>s3&#45;&gt;g2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M144.49,-81.28C156.14,-81.28 168.36,-81.28 180.45,-81.28"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="180.4,-83.45 186.6,-81.28 180.4,-79.11 180.4,-83.45"/>
+</g>
+<!-- g0 -->
+<g id="p91s1g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M364.32,-46.56C364.32,-46.56 186,-46.56 186,-46.56 180,-46.56 174,-40.56 174,-34.56 174,-34.56 174,-12 174,-12 174,-6 180,0 186,0 186,0 364.32,0 364.32,0 370.32,0 376.32,-6 376.32,-12 376.32,-12 376.32,-34.56 376.32,-34.56 376.32,-40.56 370.32,-46.56 364.32,-46.56"/>
+<text xml:space="preserve" text-anchor="middle" x="275.16" y="-27.48" font-family="Microsoft YaHei" font-size="14.00">先递归搬 n−1 只：A 到 C</text>
+<text xml:space="preserve" text-anchor="middle" x="275.16" y="-10.68" font-family="Microsoft YaHei" font-size="14.00">，借 B</text>
+</g>
+<!-- s0 -->
+<g id="p91s1s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M120.84,-41.28C120.84,-41.28 23.16,-41.28 23.16,-41.28 17.16,-41.28 11.16,-35.28 11.16,-29.28 11.16,-29.28 11.16,-17.28 11.16,-17.28 11.16,-11.28 17.16,-5.28 23.16,-5.28 23.16,-5.28 120.84,-5.28 120.84,-5.28 126.84,-5.28 132.84,-11.28 132.84,-17.28 132.84,-17.28 132.84,-29.28 132.84,-29.28 132.84,-35.28 126.84,-41.28 120.84,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="72" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">A 上的 n 只盘</text>
+</g>
+<!-- s1 -->
+<g id="p91s1s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M506.64,-41.28C506.64,-41.28 418.32,-41.28 418.32,-41.28 412.32,-41.28 406.32,-35.28 406.32,-29.28 406.32,-29.28 406.32,-17.28 406.32,-17.28 406.32,-11.28 412.32,-5.28 418.32,-5.28 418.32,-5.28 506.64,-5.28 506.64,-5.28 512.64,-5.28 518.64,-11.28 518.64,-17.28 518.64,-17.28 518.64,-29.28 518.64,-29.28 518.64,-35.28 512.64,-41.28 506.64,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="462.48" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">A 只余最大盘</text>
+</g>
+<!-- g1 -->
+<g id="p91s1g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M686.4,-41.28C686.4,-41.28 560.64,-41.28 560.64,-41.28 554.64,-41.28 548.64,-35.28 548.64,-29.28 548.64,-29.28 548.64,-17.28 548.64,-17.28 548.64,-11.28 554.64,-5.28 560.64,-5.28 560.64,-5.28 686.4,-5.28 686.4,-5.28 692.4,-5.28 698.4,-11.28 698.4,-17.28 698.4,-17.28 698.4,-29.28 698.4,-29.28 698.4,-35.28 692.4,-41.28 686.4,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="623.52" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">move_one：A 到 B</text>
+</g>
+<!-- s2 -->
+<g id="p91s1s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M828.72,-41.28C828.72,-41.28 740.4,-41.28 740.4,-41.28 734.4,-41.28 728.4,-35.28 728.4,-29.28 728.4,-29.28 728.4,-17.28 728.4,-17.28 728.4,-11.28 734.4,-5.28 740.4,-5.28 740.4,-5.28 828.72,-5.28 828.72,-5.28 834.72,-5.28 840.72,-11.28 840.72,-17.28 840.72,-17.28 840.72,-29.28 840.72,-29.28 840.72,-35.28 834.72,-41.28 828.72,-41.28"/>
+<text xml:space="preserve" text-anchor="middle" x="784.56" y="-19.08" font-family="Microsoft YaHei" font-size="14.00">最大盘落在 B</text>
+</g>
+<!-- g2 -->
+<g id="p91s1g2" class="node gate">
+<title>g2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M349.2,-99.28C349.2,-99.28 201.12,-99.28 201.12,-99.28 195.12,-99.28 189.12,-93.28 189.12,-87.28 189.12,-87.28 189.12,-75.28 189.12,-75.28 189.12,-69.28 195.12,-63.28 201.12,-63.28 201.12,-63.28 349.2,-63.28 349.2,-63.28 355.2,-63.28 361.2,-69.28 361.2,-75.28 361.2,-75.28 361.2,-87.28 361.2,-87.28 361.2,-93.28 355.2,-99.28 349.2,-99.28"/>
+<text xml:space="preserve" text-anchor="middle" x="275.16" y="-77.08" font-family="Microsoft YaHei" font-size="14.00">再递归：C 到 B，借 A</text>
+</g>
+<!-- s3 -->
+<g id="p91s1s3" class="node signal">
+<title>s3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M132,-99.28C132,-99.28 12,-99.28 12,-99.28 6,-99.28 0,-93.28 0,-87.28 0,-87.28 0,-75.28 0,-75.28 0,-69.28 6,-63.28 12,-63.28 12,-63.28 132,-63.28 132,-63.28 138,-63.28 144,-69.28 144,-75.28 144,-75.28 144,-87.28 144,-87.28 144,-93.28 138,-99.28 132,-99.28"/>
+<text xml:space="preserve" text-anchor="middle" x="72" y="-77.08" font-family="Microsoft YaHei" font-size="14.00">C 上的 n−1 只盘</text>
+</g>
+<!-- s4 -->
+<g id="p91s1s4" class="node signal">
+<title>s4</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M499.44,-99.28C499.44,-99.28 425.52,-99.28 425.52,-99.28 419.52,-99.28 413.52,-93.28 413.52,-87.28 413.52,-87.28 413.52,-75.28 413.52,-75.28 413.52,-69.28 419.52,-63.28 425.52,-63.28 425.52,-63.28 499.44,-63.28 499.44,-63.28 505.44,-63.28 511.44,-69.28 511.44,-75.28 511.44,-75.28 511.44,-87.28 511.44,-87.28 511.44,-93.28 505.44,-99.28 499.44,-99.28"/>
+<text xml:space="preserve" text-anchor="middle" x="462.48" y="-77.08" font-family="Microsoft YaHei" font-size="14.00">整塔落在 B</text>
+</g>
+</g>
+</svg>

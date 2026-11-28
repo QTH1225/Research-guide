@@ -1,0 +1,29 @@
+name: 攻略内容有误
+description: 讲解有错、例子算错、按攻略搭了过不了关
+labels: [内容纠错]
+body:
+  - type: input
+    id: level
+    attributes:
+      label: 关卡
+      description: 关卡编号和名称
+      placeholder: 第 28 关 单字节加法
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 哪里有问题
+      description: 引用原文，或描述按攻略操作后看到的现象
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你认为正确的是
+  - type: input
+    id: version
+    attributes:
+      label: 游戏版本
+      description: 主菜单可以看到版本号
+      placeholder: 2.1.334

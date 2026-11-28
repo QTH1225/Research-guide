@@ -1,0 +1,96 @@
+<svg width="915pt" height="118pt"
+ viewBox="0.00 0.00 915.00 118.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 103.4)">
+<title>G</title>
+<!-- g0&#45;&gt;s1 -->
+<g id="p76s1e1" class="edge">
+<title>g0&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M184.61,-18C191.16,-18 198.2,-18 205.32,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="205.29,-20.17 211.49,-18 205.29,-15.83 205.29,-20.17"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p76s1e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M84.63,-18C91.56,-18 98.75,-18 105.7,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="105.32,-20.17 111.52,-18 105.32,-15.83 105.32,-20.17"/>
+</g>
+<!-- s1&#45;&gt;g1 -->
+<g id="p76s1e2" class="edge">
+<title>s1&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M324.45,-26.88C331.39,-28.01 338.61,-29.19 345.88,-30.38"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="345.13,-32.46 351.6,-31.31 345.83,-28.17 345.13,-32.46"/>
+</g>
+<!-- g1&#45;&gt;s3 -->
+<g id="p76s1e4" class="edge">
+<title>g1&#45;&gt;s3</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M506.67,-44C513.74,-44 520.76,-44 527.48,-44"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="527.42,-46.17 533.62,-44 527.42,-41.83 527.42,-46.17"/>
+</g>
+<!-- s2&#45;&gt;g1 -->
+<g id="p76s1e3" class="edge">
+<title>s2&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M310.7,-64.12C321.5,-62.28 333.57,-60.24 345.76,-58.17"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="345.87,-60.35 351.61,-57.17 345.14,-56.07 345.87,-60.35"/>
+</g>
+<!-- s3&#45;&gt;g2 -->
+<g id="p76s1e5" class="edge">
+<title>s3&#45;&gt;g2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M618.69,-44C625.58,-44 632.74,-44 639.68,-44"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="639.28,-46.17 645.48,-44 639.28,-41.83 639.28,-46.17"/>
+</g>
+<!-- g2&#45;&gt;s4 -->
+<g id="p76s1e6" class="edge">
+<title>g2&#45;&gt;s4</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M718.51,-44C725.13,-44 732.31,-44 739.66,-44"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="739.31,-46.17 745.51,-44 739.31,-41.83 739.31,-46.17"/>
+</g>
+<!-- g0 -->
+<g id="p76s1g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M172.08,-36C172.08,-36 126.24,-36 126.24,-36 120.24,-36 114.24,-30 114.24,-24 114.24,-24 114.24,-12 114.24,-12 114.24,-6 120.24,0 126.24,0 126.24,0 172.08,0 172.08,0 178.08,0 184.08,-6 184.08,-12 184.08,-12 184.08,-24 184.08,-24 184.08,-30 178.08,-36 172.08,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="149.16" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">右移 2</text>
+</g>
+<!-- s0 -->
+<g id="p76s1s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M72.24,-36C72.24,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 72.24,0 72.24,0 78.24,0 84.24,-6 84.24,-12 84.24,-12 84.24,-24 84.24,-24 84.24,-30 78.24,-36 72.24,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="42.12" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">B 实际值</text>
+</g>
+<!-- s1 -->
+<g id="p76s1s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M312.24,-36C312.24,-36 226.08,-36 226.08,-36 220.08,-36 214.08,-30 214.08,-24 214.08,-24 214.08,-12 214.08,-12 214.08,-6 220.08,0 226.08,0 226.08,0 312.24,0 312.24,0 318.24,0 324.24,-6 324.24,-12 324.24,-12 324.24,-24 324.24,-24 324.24,-30 318.24,-36 312.24,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="269.16" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">目标指令序号</text>
+</g>
+<!-- g1 -->
+<g id="p76s1g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M494.16,-62C494.16,-62 366.24,-62 366.24,-62 360.24,-62 354.24,-56 354.24,-50 354.24,-50 354.24,-38 354.24,-38 354.24,-32 360.24,-26 366.24,-26 366.24,-26 494.16,-26 494.16,-26 500.16,-26 506.16,-32 506.16,-38 506.16,-38 506.16,-50 506.16,-50 506.16,-56 500.16,-62 494.16,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="430.2" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">命中装入，否则加一</text>
+</g>
+<!-- s2 -->
+<g id="p76s1s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M298.2,-89C298.2,-89 240.12,-89 240.12,-89 234.12,-89 228.12,-83 228.12,-77 228.12,-77 228.12,-65 228.12,-65 228.12,-59 234.12,-53 240.12,-53 240.12,-53 298.2,-53 298.2,-53 304.2,-53 310.2,-59 310.2,-65 310.2,-65 310.2,-77 310.2,-77 310.2,-83 304.2,-89 298.2,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="269.16" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">覆盖使能</text>
+</g>
+<!-- s3 -->
+<g id="p76s1s3" class="node signal">
+<title>s3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M606.24,-62C606.24,-62 548.16,-62 548.16,-62 542.16,-62 536.16,-56 536.16,-50 536.16,-50 536.16,-38 536.16,-38 536.16,-32 542.16,-26 548.16,-26 548.16,-26 606.24,-26 606.24,-26 612.24,-26 618.24,-32 618.24,-38 618.24,-38 618.24,-50 618.24,-50 618.24,-56 612.24,-62 606.24,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="577.2" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">指令序号</text>
+</g>
+<!-- g2 -->
+<g id="p76s1g2" class="node gate">
+<title>g2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M706.08,-62C706.08,-62 660.24,-62 660.24,-62 654.24,-62 648.24,-56 648.24,-50 648.24,-50 648.24,-38 648.24,-38 648.24,-32 654.24,-26 660.24,-26 660.24,-26 706.08,-26 706.08,-26 712.08,-26 718.08,-32 718.08,-38 718.08,-38 718.08,-50 718.08,-50 718.08,-56 712.08,-62 706.08,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="683.16" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">左移 2</text>
+</g>
+<!-- s4 -->
+<g id="p76s1s4" class="node signal">
+<title>s4</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M874.32,-62C874.32,-62 760.08,-62 760.08,-62 754.08,-62 748.08,-56 748.08,-50 748.08,-50 748.08,-38 748.08,-38 748.08,-32 754.08,-26 760.08,-26 760.08,-26 874.32,-26 874.32,-26 880.32,-26 886.32,-32 886.32,-38 886.32,-38 886.32,-50 886.32,-50 886.32,-56 880.32,-62 874.32,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="817.2" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">主存取指字节地址</text>
+</g>
+</g>
+</svg>

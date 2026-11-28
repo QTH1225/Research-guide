@@ -1,0 +1,138 @@
+<svg width="803pt" height="171pt"
+ viewBox="0.00 0.00 803.00 171.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 156.4)">
+<title>G</title>
+<!-- g0&#45;&gt;s1 -->
+<g id="p46s0e1" class="edge">
+<title>g0&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M238.47,-71C245.35,-71 252.53,-71 259.62,-71"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="259.48,-73.17 265.68,-71 259.48,-68.83 259.48,-73.17"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p46s0e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M116.49,-71C123.48,-71 130.61,-71 137.54,-71"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="137.17,-73.17 143.37,-71 137.17,-68.83 137.17,-73.17"/>
+</g>
+<!-- s1&#45;&gt;g1 -->
+<g id="p46s0e3" class="edge">
+<title>s1&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M366.38,-59.94C373.33,-58.35 380.49,-56.71 387.45,-55.12"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="387.8,-57.26 393.36,-53.77 386.83,-53.03 387.8,-57.26"/>
+</g>
+<!-- s1&#45;&gt;g2 -->
+<g id="p46s0e5" class="edge">
+<title>s1&#45;&gt;g2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M366.38,-81.65C380.34,-84.73 395.12,-87.98 407.47,-90.7"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="406.91,-92.8 413.44,-92.02 407.85,-88.57 406.91,-92.8"/>
+</g>
+<!-- g1&#45;&gt;s3 -->
+<g id="p46s0e4" class="edge">
+<title>g1&#45;&gt;s3</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M478.4,-44C485.28,-44 492.49,-44 499.56,-44"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="499.37,-46.17 505.57,-44 499.37,-41.83 499.37,-46.17"/>
+</g>
+<!-- s2&#45;&gt;g1 -->
+<g id="p46s0e2" class="edge">
+<title>s2&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M358.65,-26.95C368.02,-29.01 378.09,-31.23 387.75,-33.36"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="387.09,-35.44 393.61,-34.65 388.02,-31.2 387.09,-35.44"/>
+</g>
+<!-- s3&#45;&gt;g3 -->
+<g id="p46s0e8" class="edge">
+<title>s3&#45;&gt;g3</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M590.48,-53.53C597.51,-55.19 604.89,-56.94 612.1,-58.64"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="611.17,-60.65 617.7,-59.96 612.17,-56.43 611.17,-60.65"/>
+</g>
+<!-- g2&#45;&gt;s5 -->
+<g id="p46s0e7" class="edge">
+<title>g2&#45;&gt;s5</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M458.49,-97C470.03,-97 484.98,-97 499.35,-97"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="499.32,-99.17 505.52,-97 499.32,-94.83 499.32,-99.17"/>
+</g>
+<!-- s4&#45;&gt;g2 -->
+<g id="p46s0e6" class="edge">
+<title>s4&#45;&gt;g2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M363.66,-113.56C378.59,-110.14 394.73,-106.45 407.97,-103.42"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="408.1,-105.62 413.66,-102.12 407.14,-101.39 408.1,-105.62"/>
+</g>
+<!-- s5&#45;&gt;g3 -->
+<g id="p46s0e9" class="edge">
+<title>s5&#45;&gt;g3</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M590.48,-87.1C597.51,-85.38 604.89,-83.57 612.1,-81.8"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="612.2,-84.01 617.71,-80.42 611.17,-79.79 612.2,-84.01"/>
+</g>
+<!-- g3&#45;&gt;s6 -->
+<g id="p46s0e10" class="edge">
+<title>g3&#45;&gt;s6</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M702.69,-70C709.77,-70 717,-70 723.66,-70"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="723.36,-72.17 729.56,-70 723.36,-67.83 723.36,-72.17"/>
+</g>
+<!-- g0 -->
+<g id="p46s0g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M226.08,-89C226.08,-89 157.92,-89 157.92,-89 151.92,-89 145.92,-83 145.92,-77 145.92,-77 145.92,-65 145.92,-65 145.92,-59 151.92,-53 157.92,-53 157.92,-53 226.08,-53 226.08,-53 232.08,-53 238.08,-59 238.08,-65 238.08,-65 238.08,-77 238.08,-77 238.08,-83 232.08,-89 226.08,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="192" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">译码为 00</text>
+</g>
+<!-- s0 -->
+<g id="p46s0s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M103.92,-89C103.92,-89 12,-89 12,-89 6,-89 0,-83 0,-77 0,-77 0,-65 0,-65 0,-59 6,-53 12,-53 12,-53 103.92,-53 103.92,-53 109.92,-53 115.92,-59 115.92,-65 115.92,-65 115.92,-77 115.92,-77 115.92,-83 109.92,-89 103.92,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="57.96" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">指令 bit7…6</text>
+</g>
+<!-- s1 -->
+<g id="p46s0s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M354,-89C354,-89 280.08,-89 280.08,-89 274.08,-89 268.08,-83 268.08,-77 268.08,-77 268.08,-65 268.08,-65 268.08,-59 274.08,-53 280.08,-53 280.08,-53 354,-53 354,-53 360,-53 366,-59 366,-65 366,-65 366,-77 366,-77 366,-83 360,-89 354,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="317.04" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">Immediate</text>
+</g>
+<!-- g1 -->
+<g id="p46s0g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M466.08,-62C466.08,-62 408,-62 408,-62 402,-62 396,-56 396,-50 396,-50 396,-38 396,-38 396,-32 402,-26 408,-26 408,-26 466.08,-26 466.08,-26 472.08,-26 478.08,-32 478.08,-38 478.08,-38 478.08,-50 478.08,-50 478.08,-56 472.08,-62 466.08,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="437.04" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">字节开关</text>
+</g>
+<!-- s2 -->
+<g id="p46s0s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M346.08,-36C346.08,-36 288,-36 288,-36 282,-36 276,-30 276,-24 276,-24 276,-12 276,-12 276,-6 282,0 288,0 288,0 346.08,0 346.08,0 352.08,0 358.08,-6 358.08,-12 358.08,-12 358.08,-24 358.08,-24 358.08,-30 352.08,-36 346.08,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="317.04" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">完整指令</text>
+</g>
+<!-- s3 -->
+<g id="p46s0s3" class="node signal">
+<title>s3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M578.16,-62C578.16,-62 520.08,-62 520.08,-62 514.08,-62 508.08,-56 508.08,-50 508.08,-50 508.08,-38 508.08,-38 508.08,-32 514.08,-26 520.08,-26 520.08,-26 578.16,-26 578.16,-26 584.16,-26 590.16,-32 590.16,-38 590.16,-38 590.16,-50 590.16,-50 590.16,-56 584.16,-62 578.16,-62"/>
+<text xml:space="preserve" text-anchor="middle" x="549.12" y="-39.8" font-family="Microsoft YaHei" font-size="14.00">数据总线</text>
+</g>
+<!-- g2 -->
+<g id="p46s0g2" class="node gate">
+<title>g2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M445.92,-115C445.92,-115 428.16,-115 428.16,-115 422.16,-115 416.16,-109 416.16,-103 416.16,-103 416.16,-91 416.16,-91 416.16,-85 422.16,-79 428.16,-79 428.16,-79 445.92,-79 445.92,-79 451.92,-79 457.92,-85 457.92,-91 457.92,-91 457.92,-103 457.92,-103 457.92,-109 451.92,-115 445.92,-115"/>
+<text xml:space="preserve" text-anchor="middle" x="437.04" y="-92.8" font-family="Microsoft YaHei" font-size="14.00">OR</text>
+</g>
+<!-- s4 -->
+<g id="p46s0s4" class="node signal">
+<title>s4</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M351.12,-142C351.12,-142 282.96,-142 282.96,-142 276.96,-142 270.96,-136 270.96,-130 270.96,-130 270.96,-118 270.96,-118 270.96,-112 276.96,-106 282.96,-106 282.96,-106 351.12,-106 351.12,-106 357.12,-106 363.12,-112 363.12,-118 363.12,-118 363.12,-130 363.12,-130 363.12,-136 357.12,-142 351.12,-142"/>
+<text xml:space="preserve" text-anchor="middle" x="317.04" y="-119.8" font-family="Microsoft YaHei" font-size="14.00">搬运写 R0</text>
+</g>
+<!-- s5 -->
+<g id="p46s0s5" class="node signal">
+<title>s5</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M578.16,-115C578.16,-115 520.08,-115 520.08,-115 514.08,-115 508.08,-109 508.08,-103 508.08,-103 508.08,-91 508.08,-91 508.08,-85 514.08,-79 520.08,-79 520.08,-79 578.16,-79 578.16,-79 584.16,-79 590.16,-85 590.16,-91 590.16,-91 590.16,-103 590.16,-103 590.16,-109 584.16,-115 578.16,-115"/>
+<text xml:space="preserve" text-anchor="middle" x="549.12" y="-92.8" font-family="Microsoft YaHei" font-size="14.00">R0.Save</text>
+</g>
+<!-- g3 -->
+<g id="p46s0g3" class="node gate">
+<title>g3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M690.24,-88C690.24,-88 632.16,-88 632.16,-88 626.16,-88 620.16,-82 620.16,-76 620.16,-76 620.16,-64 620.16,-64 620.16,-58 626.16,-52 632.16,-52 632.16,-52 690.24,-52 690.24,-52 696.24,-52 702.24,-58 702.24,-64 702.24,-64 702.24,-76 702.24,-76 702.24,-82 696.24,-88 690.24,-88"/>
+<text xml:space="preserve" text-anchor="middle" x="661.2" y="-65.8" font-family="Microsoft YaHei" font-size="14.00">拍末保存</text>
+</g>
+<!-- s6 -->
+<g id="p46s0s6" class="node signal">
+<title>s6</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M762,-88C762,-88 744.24,-88 744.24,-88 738.24,-88 732.24,-82 732.24,-76 732.24,-76 732.24,-64 732.24,-64 732.24,-58 738.24,-52 744.24,-52 744.24,-52 762,-52 762,-52 768,-52 774,-58 774,-64 774,-64 774,-76 774,-76 774,-82 768,-88 762,-88"/>
+<text xml:space="preserve" text-anchor="middle" x="753.12" y="-65.8" font-family="Microsoft YaHei" font-size="14.00">R0</text>
+</g>
+</g>
+</svg>

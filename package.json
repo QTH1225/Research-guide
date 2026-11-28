@@ -1,0 +1,18 @@
+{
+  "name": "turing-complete-guide",
+  "private": true,
+  "type": "module",
+  "description": "《图灵完备》（Turing Complete）91 关新手图解攻略与通关存档",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "diagrams": "node diagrams/render.mjs",
+    "pack:saves": "node saves-installer/pack.mjs"
+  },
+  "devDependencies": {
+    "@viz-js/viz": "3.31.0",
+    "fflate": "0.8.3",
+    "vitepress": "1.6.4"
+  }
+}

@@ -1,0 +1,72 @@
+<svg width="631pt" height="140pt"
+ viewBox="0.00 0.00 631.00 140.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 125.4)">
+<title>G</title>
+<!-- g0&#45;&gt;s1 -->
+<g id="p55s0e1" class="edge">
+<title>g0&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M119.11,-36.56C133.2,-41.98 148.31,-47.78 161.35,-52.8"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="160.56,-54.82 167.12,-55.02 162.11,-50.77 160.56,-54.82"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p55s0e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M463.12,-15.2C446.63,-14.53 433.68,-14 433.68,-14 433.68,-14 253.68,-14 253.68,-14 253.68,-14 198.29,-15.21 148.48,-16.3"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="148.57,-14.13 142.42,-16.43 148.66,-18.47 148.57,-14.13"/>
+</g>
+<!-- s1&#45;&gt;g1 -->
+<g id="p55s0e2" class="edge">
+<title>s1&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M224.28,-65.89C237.06,-67.41 253.09,-69.96 269.18,-72.94"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="268.42,-75 274.91,-74.02 269.22,-70.74 268.42,-75"/>
+</g>
+<!-- s1&#45;&gt;g2 -->
+<g id="p55s0e4" class="edge">
+<title>s1&#45;&gt;g2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M224.28,-61.23C230.52,-60.11 237.54,-58.85 244.95,-57.52"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="245.26,-59.67 250.98,-56.44 244.5,-55.4 245.26,-59.67"/>
+</g>
+<!-- g1&#45;&gt;s1 -->
+<g id="p55s0e3" class="edge">
+<title>g1&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M253.14,-82.54C245.81,-81.04 238.72,-79.49 232.2,-77.95"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="232.95,-75.9 226.41,-76.54 231.92,-80.12 232.95,-75.9"/>
+</g>
+<!-- g2&#45;&gt;s0 -->
+<g id="p55s0e5" class="edge">
+<title>g2&#45;&gt;s0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M434.13,-29.48C441.15,-28.66 448.21,-27.83 455.14,-27.01"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="455.11,-29.2 461.02,-26.32 454.61,-24.89 455.11,-29.2"/>
+</g>
+<!-- g0 -->
+<g id="p55s0g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M127.68,-36C127.68,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 127.68,0 127.68,0 133.68,0 139.68,-6 139.68,-12 139.68,-12 139.68,-24 139.68,-24 139.68,-30 133.68,-36 127.68,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="69.84" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">输出 2，原地右转</text>
+</g>
+<!-- s0 -->
+<g id="p55s0s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M589.92,-36C589.92,-36 475.68,-36 475.68,-36 469.68,-36 463.68,-30 463.68,-24 463.68,-24 463.68,-12 463.68,-12 463.68,-6 469.68,0 475.68,0 475.68,0 589.92,0 589.92,0 595.92,0 601.92,-6 601.92,-12 601.92,-12 601.92,-24 601.92,-24 601.92,-30 595.92,-36 589.92,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="532.8" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">走完一步或刚开始</text>
+</g>
+<!-- s1 -->
+<g id="p55s0s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M211.68,-84C211.68,-84 181.68,-84 181.68,-84 175.68,-84 169.68,-78 169.68,-72 169.68,-72 169.68,-60 169.68,-60 169.68,-54 175.68,-48 181.68,-48 181.68,-48 211.68,-48 211.68,-48 217.68,-48 223.68,-54 223.68,-60 223.68,-60 223.68,-72 223.68,-72 223.68,-78 217.68,-84 211.68,-84"/>
+<text xml:space="preserve" text-anchor="middle" x="196.68" y="-61.8" font-family="Microsoft YaHei" font-size="14.00">探路</text>
+</g>
+<!-- g1 -->
+<g id="p55s0g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M421.68,-111C421.68,-111 265.68,-111 265.68,-111 259.68,-111 253.68,-105 253.68,-99 253.68,-99 253.68,-87 253.68,-87 253.68,-81 259.68,-75 265.68,-75 265.68,-75 421.68,-75 421.68,-75 427.68,-75 433.68,-81 433.68,-87 433.68,-87 433.68,-99 433.68,-99 433.68,-105 427.68,-111 421.68,-111"/>
+<text xml:space="preserve" text-anchor="middle" x="343.68" y="-88.8" font-family="Microsoft YaHei" font-size="14.00">IN 为 1：输出 0，左转</text>
+</g>
+<!-- g2 -->
+<g id="p55s0g2" class="node gate">
+<title>g2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M421.68,-58C421.68,-58 265.68,-58 265.68,-58 259.68,-58 253.68,-52 253.68,-46 253.68,-46 253.68,-34 253.68,-34 253.68,-28 259.68,-22 265.68,-22 265.68,-22 421.68,-22 421.68,-22 427.68,-22 433.68,-28 433.68,-34 433.68,-34 433.68,-46 433.68,-46 433.68,-52 427.68,-58 421.68,-58"/>
+<text xml:space="preserve" text-anchor="middle" x="343.68" y="-35.8" font-family="Microsoft YaHei" font-size="14.00">IN 为 0：输出 1，前进</text>
+</g>
+</g>
+</svg>

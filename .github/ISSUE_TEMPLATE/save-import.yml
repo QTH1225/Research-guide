@@ -1,0 +1,32 @@
+name: 存档导入问题
+description: 存档包下载、双击导入、游戏里找不到方案
+labels: [存档]
+body:
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 使用的导入方式
+      options:
+        - 双击导入：合并导入
+        - 双击导入：完整替换
+        - 双击导入：还原备份
+        - 手动复制
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 遇到了什么问题
+      description: 导入工具窗口里的提示文字可以直接复制粘贴过来
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 游戏版本
+      placeholder: 2.1.334
+  - type: input
+    id: system
+    attributes:
+      label: 系统
+      placeholder: Windows 11

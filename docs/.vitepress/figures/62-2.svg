@@ -1,0 +1,66 @@
+<svg width="479pt" height="118pt"
+ viewBox="0.00 0.00 479.00 118.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 103.4)">
+<title>G</title>
+<!-- g0&#45;&gt;s1 -->
+<g id="p62s1e1" class="edge">
+<title>g0&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M338.44,-18C348.35,-18 357.99,-18 366.78,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="366.53,-20.17 372.73,-18 366.53,-15.83 366.53,-20.17"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p62s1e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M108.15,-18C115.02,-18 122.23,-18 129.58,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="129.22,-20.17 135.42,-18 129.22,-15.83 129.22,-20.17"/>
+</g>
+<!-- g1&#45;&gt;s3 -->
+<g id="p62s1e3" class="edge">
+<title>g1&#45;&gt;s3</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M299.18,-71C318.95,-71 340.66,-71 359.48,-71"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="359.23,-73.17 365.43,-71 359.23,-68.83 359.23,-73.17"/>
+</g>
+<!-- s2&#45;&gt;g1 -->
+<g id="p62s1e2" class="edge">
+<title>s2&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M89.25,-71C111.56,-71 141.45,-71 168.51,-71"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="168.42,-73.17 174.62,-71 168.42,-68.83 168.42,-73.17"/>
+</g>
+<!-- g0 -->
+<g id="p62s1g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M326.16,-36C326.16,-36 150,-36 150,-36 144,-36 138,-30 138,-24 138,-24 138,-12 138,-12 138,-6 144,0 150,0 150,0 326.16,0 326.16,0 332.16,0 338.16,-6 338.16,-12 338.16,-12 338.16,-24 338.16,-24 338.16,-30 332.16,-36 326.16,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="238.08" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">依次接到移位支路 bit6…0</text>
+</g>
+<!-- s0 -->
+<g id="p62s1s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M96,-36C96,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 96,0 96,0 102,0 108,-6 108,-12 108,-12 108,-24 108,-24 108,-30 102,-36 96,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="54" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">输入 b7…b1</text>
+</g>
+<!-- s1 -->
+<g id="p62s1s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M431.04,-36C431.04,-36 387.36,-36 387.36,-36 381.36,-36 375.36,-30 375.36,-24 375.36,-24 375.36,-12 375.36,-12 375.36,-6 381.36,0 387.36,0 387.36,0 431.04,0 431.04,0 437.04,0 443.04,-6 443.04,-12 443.04,-12 443.04,-24 443.04,-24 443.04,-30 437.04,-36 431.04,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="409.2" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">低七位</text>
+</g>
+<!-- g1 -->
+<g id="p62s1g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M286.92,-89C286.92,-89 189.24,-89 189.24,-89 183.24,-89 177.24,-83 177.24,-77 177.24,-77 177.24,-65 177.24,-65 177.24,-59 183.24,-53 189.24,-53 189.24,-53 286.92,-53 286.92,-53 292.92,-53 298.92,-59 298.92,-65 298.92,-65 298.92,-77 298.92,-77 298.92,-83 292.92,-89 286.92,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="238.08" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">移位支路 bit7</text>
+</g>
+<!-- s2 -->
+<g id="p62s1s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M76.92,-89C76.92,-89 31.08,-89 31.08,-89 25.08,-89 19.08,-83 19.08,-77 19.08,-77 19.08,-65 19.08,-65 19.08,-59 25.08,-53 31.08,-53 31.08,-53 76.92,-53 76.92,-53 82.92,-53 88.92,-59 88.92,-65 88.92,-65 88.92,-77 88.92,-77 88.92,-83 82.92,-89 76.92,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="54" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">常量 0</text>
+</g>
+<!-- s3 -->
+<g id="p62s1s3" class="node signal">
+<title>s3</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M438.24,-89C438.24,-89 380.16,-89 380.16,-89 374.16,-89 368.16,-83 368.16,-77 368.16,-77 368.16,-65 368.16,-65 368.16,-59 374.16,-53 380.16,-53 380.16,-53 438.24,-53 438.24,-53 444.24,-53 450.24,-59 450.24,-65 450.24,-65 450.24,-77 450.24,-77 450.24,-83 444.24,-89 438.24,-89"/>
+<text xml:space="preserve" text-anchor="middle" x="409.2" y="-66.8" font-family="Microsoft YaHei" font-size="14.00">高位补零</text>
+</g>
+</g>
+</svg>

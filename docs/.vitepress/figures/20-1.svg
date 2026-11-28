@@ -1,0 +1,60 @@
+<svg width="486pt" height="65pt"
+ viewBox="0.00 0.00 486.00 65.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 50.4)">
+<title>G</title>
+<!-- g0&#45;&gt;s1 -->
+<g id="p20s0e1" class="edge">
+<title>g0&#45;&gt;s1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M166.53,-18C173.61,-18 180.84,-18 187.5,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="187.2,-20.17 193.4,-18 187.2,-15.83 187.2,-20.17"/>
+</g>
+<!-- s0&#45;&gt;g0 -->
+<g id="p20s0e0" class="edge">
+<title>s0&#45;&gt;g0</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M54.5,-18C60.96,-18 68.08,-18 75.23,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="75.19,-20.17 81.39,-18 75.19,-15.83 75.19,-20.17"/>
+</g>
+<!-- s1&#45;&gt;g1 -->
+<g id="p20s0e2" class="edge">
+<title>s1&#45;&gt;g1</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M238.36,-18C244.68,-18 251.93,-18 259.31,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="258.94,-20.17 265.14,-18 258.94,-15.83 258.94,-20.17"/>
+</g>
+<!-- g1&#45;&gt;s2 -->
+<g id="p20s0e3" class="edge">
+<title>g1&#45;&gt;s2</title>
+<path fill="none" stroke="black" stroke-width="1.45" d="M350.37,-18C357.25,-18 364.44,-18 371.46,-18"/>
+<polygon fill="black" stroke="black" stroke-width="1.45" points="371.19,-20.17 377.39,-18 371.19,-15.83 371.19,-20.17"/>
+</g>
+<!-- g0 -->
+<g id="p20s0g0" class="node gate">
+<title>g0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M154.08,-36C154.08,-36 96,-36 96,-36 90,-36 84,-30 84,-24 84,-24 84,-12 84,-12 84,-6 90,0 96,0 96,0 154.08,0 154.08,0 160.08,0 166.08,-6 166.08,-12 166.08,-12 166.08,-24 166.08,-24 166.08,-30 160.08,-36 154.08,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="125.04" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">延迟一拍</text>
+</g>
+<!-- s0 -->
+<g id="p20s0s0" class="node signal">
+<title>s0</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M42,-36C42,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 42,0 42,0 48,0 54,-6 54,-12 54,-12 54,-24 54,-24 54,-30 48,-36 42,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="27" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">输入</text>
+</g>
+<!-- s1 -->
+<g id="p20s0s1" class="node signal">
+<title>s1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M225.84,-36C225.84,-36 208.08,-36 208.08,-36 202.08,-36 196.08,-30 196.08,-24 196.08,-24 196.08,-12 196.08,-12 196.08,-6 202.08,0 208.08,0 208.08,0 225.84,0 225.84,0 231.84,0 237.84,-6 237.84,-12 237.84,-12 237.84,-24 237.84,-24 237.84,-30 231.84,-36 225.84,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="216.96" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">Q1</text>
+</g>
+<!-- g1 -->
+<g id="p20s0g1" class="node gate">
+<title>g1</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M337.92,-36C337.92,-36 279.84,-36 279.84,-36 273.84,-36 267.84,-30 267.84,-24 267.84,-24 267.84,-12 267.84,-12 267.84,-6 273.84,0 279.84,0 279.84,0 337.92,0 337.92,0 343.92,0 349.92,-6 349.92,-12 349.92,-12 349.92,-24 349.92,-24 349.92,-30 343.92,-36 337.92,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="308.88" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">延迟一拍</text>
+</g>
+<!-- s2 -->
+<g id="p20s0s2" class="node signal">
+<title>s2</title>
+<path fill="lightgrey" stroke="black" stroke-width="1.2" d="M445.68,-36C445.68,-36 391.92,-36 391.92,-36 385.92,-36 379.92,-30 379.92,-24 379.92,-24 379.92,-12 379.92,-12 379.92,-6 385.92,0 391.92,0 391.92,0 445.68,0 445.68,0 451.68,0 457.68,-6 457.68,-12 457.68,-12 457.68,-24 457.68,-24 457.68,-30 451.68,-36 445.68,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="418.8" y="-13.8" font-family="Microsoft YaHei" font-size="14.00">输出 Q2</text>
+</g>
+</g>
+</svg>
