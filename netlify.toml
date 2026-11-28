@@ -1,0 +1,10 @@
+# Netlify 部署配置（主站 https://turing-complete-guide.netlify.app/）
+[build]
+  command = "npm run build"
+  publish = "docs/.vitepress/dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"

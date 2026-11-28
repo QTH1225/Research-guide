@@ -2,6 +2,7 @@ import DefaultTheme from 'vitepress/theme'
 import type { Theme } from 'vitepress'
 import { h } from 'vue'
 import Circuit from './components/Circuit.vue'
+import AuthorCard from './components/AuthorCard.vue'
 import DownloadSaves from './components/DownloadSaves.vue'
 import FullAdderLab from './components/FullAdderLab.vue'
 import LevelGrid from './components/LevelGrid.vue'
@@ -12,6 +13,7 @@ import './style.css'
 export default {
   extends: DefaultTheme,
   Layout: () => h(DefaultTheme.Layout, null, {
+    'home-hero-image': () => h(AuthorCard),
     'doc-before': () => h(LevelMeta, { position: 'top' }),
     'doc-footer-before': () => h(LevelMeta, { position: 'bottom' }),
   }),

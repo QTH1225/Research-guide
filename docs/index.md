@@ -5,9 +5,6 @@ hero:
   name: 图灵完备
   text: 91 关图解攻略
   tagline: 每关有思路、分级提示、方案讲解，以及按通关存档原样画出的游戏接线图。适用游戏版本 2.1.334。
-  image:
-    src: /favicon.svg
-    alt: 与非门图标
   actions:
     - theme: brand
       text: 从第 1 关开始

@@ -12,9 +12,10 @@
 [![部署](https://github.com/zuoliangyu/turing-complete-guide/actions/workflows/deploy.yml/badge.svg)](https://github.com/zuoliangyu/turing-complete-guide/actions/workflows/deploy.yml)
 [![哔哩哔哩](https://img.shields.io/badge/哔哩哔哩-作者主页-fb7299)](https://space.bilibili.com/27619688)
 
-**[在线阅读](https://zuoliangyu.github.io/turing-complete-guide/)** ·
-**[下载通关存档](https://zuoliangyu.github.io/turing-complete-guide/saves)** ·
-**[新手入门](https://zuoliangyu.github.io/turing-complete-guide/start)**
+**[在线阅读](https://turing-complete-guide.netlify.app/)** ·
+**[下载通关存档](https://turing-complete-guide.netlify.app/saves)** ·
+**[新手入门](https://turing-complete-guide.netlify.app/start)**<br>
+<sub>备用地址：[GitHub Pages](https://zuoliangyu.github.io/turing-complete-guide/)</sub>
 
 </div>
 
@@ -36,7 +37,7 @@
 | 指令、栈与性能 | 81–86 | 别名、栈、函数调用、性能优化 |
 | 架构编程题 | 87–91 | 尼姆博弈、随机数、排序、汉诺塔 |
 
-另有 [Steam 成就攻略](https://zuoliangyu.github.io/turing-complete-guide/achievements)、[术语表](https://zuoliangyu.github.io/turing-complete-guide/glossary) 和 [解题思路索引](https://zuoliangyu.github.io/turing-complete-guide/ideas)。
+另有 [Steam 成就攻略](https://turing-complete-guide.netlify.app/achievements)、[术语表](https://turing-complete-guide.netlify.app/glossary) 和 [解题思路索引](https://turing-complete-guide.netlify.app/ideas)。
 
 ## 每关的页面
 
@@ -71,7 +72,7 @@
 
 存档包是作者在游戏 **2.1.334** 版本实际通关时的全部方案。
 
-1. 在网站首页或[存档下载页](https://zuoliangyu.github.io/turing-complete-guide/saves)下载 zip，**全部解压**。
+1. 在网站首页或[存档下载页](https://turing-complete-guide.netlify.app/saves)下载 zip，**全部解压**。
 2. 完全退出游戏，双击 `双击导入存档.bat`。
 3. 输入 `1` 合并导入。
 
@@ -83,7 +84,7 @@
 | 2 完整替换 | 换成作者的通关存档，所有关卡解锁 |
 | 3 还原备份 | 撤销之前的导入 |
 
-导入前会自动备份到"文档\图灵完备存档备份"。手动导入和常见问题见[存档下载页](https://zuoliangyu.github.io/turing-complete-guide/saves)。
+导入前会自动备份到"文档\图灵完备存档备份"。手动导入和常见问题见[存档下载页](https://turing-complete-guide.netlify.app/saves)。
 
 ## 本地运行
 
@@ -134,7 +135,10 @@ WRITING.md           写作规范
 
 ## 部署
 
-推送到 `main` 分支后，GitHub Actions 会自动构建并发布到 GitHub Pages。
+推送到 `main` 分支后会同时发布到两处：
+
+- **Netlify（主站）**：按 `netlify.toml` 构建，同时部署 `netlify/functions/bilibili.mjs`。首页作者卡片里的哔哩哔哩头像和昵称经这个函数实时获取（B 站接口不允许浏览器跨域调用）。
+- **GitHub Pages（备用）**：由 `.github/workflows/deploy.yml` 构建发布。
 
 ## 说明
 

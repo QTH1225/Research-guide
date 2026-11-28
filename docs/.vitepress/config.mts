@@ -86,7 +86,7 @@ export default defineConfig({
       linkText: '回到首页',
     },
     footer: {
-      message: '适用游戏版本 2.1.334 · 非官方攻略，与游戏开发者无关',
+      message: '适用游戏版本 2.1.334 · 非官方攻略，与游戏开发者无关 · 备用地址 <a href="https://zuoliangyu.github.io/turing-complete-guide/">GitHub Pages</a>',
       copyright: '作者 <a href="https://space.bilibili.com/27619688" target="_blank" rel="noopener">哔哩哔哩主页</a> · 交流群（QQ）：1019721429',
     },
     search: {
