@@ -130,14 +130,14 @@ const atEnd = computed(() => cursor.value === rows.length - 1)
 
 <template>
   <figure v-if="panel" class="circuit">
-    <header class="circuit-head">
-      <figcaption>{{ panel.title }}</figcaption>
+    <figcaption class="circuit-head">
+      <span class="circuit-title">{{ panel.title }}</span>
       <div class="circuit-buttons">
         <button type="button" :disabled="atStart" @click="showPart(cursor - 1)">{{ t.stepPrev }}</button>
         <button type="button" :disabled="atEnd" @click="showPart(cursor + 1)">{{ cursor < 0 ? t.stepStart : t.stepNext }}</button>
         <button type="button" @click="focusNode(null)">{{ t.showAll }}</button>
       </div>
-    </header>
+    </figcaption>
     <div ref="canvas" class="circuit-canvas" tabindex="0" :aria-label="t.canvasLabel" v-html="svgHtml" />
     <div v-if="inputs.length" class="circuit-sim">
       <span class="sim-label">{{ t.flipInputs }}</span>

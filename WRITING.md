@@ -74,6 +74,12 @@ files: [/files/OJ-Full-Adder/circuit.data, /files/OJ-Fast-Full-Adder/circuit.dat
 
 1. 编号的搭建步骤，一步一个动作。
 
+## 游戏里的实际接线
+
+存档 `OJ-Full-Adder` 的原样布局。点一根线可以看它连到哪些元件，大图可以全屏。
+
+<SaveBoard name="OJ-Full-Adder" />
+
 ## 例子
 1. 用一组具体输入，说明每根线上是什么值。
 
@@ -90,7 +96,8 @@ files: [/files/OJ-Full-Adder/circuit.data, /files/OJ-Fast-Full-Adder/circuit.dat
 
 - `saves`：导入攻略存档后，玩家在游戏方案列表里要选的名字。编程关写架构名（如 `Overture-IO`）。
 - `files`：本关可单独下载的文件，路径以 `/files/` 开头，文件放在 `docs/public/files/`。
-- `<Circuit level="22" />` 显示第 22 关的第 1 张交互接线图；第 2 张写 `<Circuit level="22" :index="2" />`。接线图数据在 `diagrams/diagrams.txt`，修改后运行 `npm run diagrams`。
+- `<Circuit level="22" />` 显示第 22 关的第 1 张交互接线图；第 2 张写 `<Circuit level="22" :index="2" />`。接线图数据在 `diagrams/diagrams.txt`，修改后运行 `npm run diagrams`。这是讲方案用的示意图。
+- `<SaveBoard name="OJ-Full-Adder" />` 按存档一比一画出游戏里的实际接线。`name` 是 `docs/public/files/` 下的文件夹名，那里要有 `circuit.data`；新增或修改存档后运行 `npm run boards`。一关有多个方案时，每个方案一张，用 `title="…"` 写明是哪个方案。编程关放所用的架构（如 `Overture-IO`、`Symphony-IO`）。
 - 提示用 `::: details` 折叠，1～3 个，从指方向到几乎给出答案。标题用名词短语，不用问句。
 - 关卡互相引用写 `/levels/NN`，术语写 `/glossary#锚点`。锚点见 `docs/glossary.md` 里每个标题后的 `{#…}`。
 - 页面底部的参考方案和"标记为已通关"由主题自动生成，正文里不用写。

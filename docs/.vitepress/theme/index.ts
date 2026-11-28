@@ -6,6 +6,7 @@ import DownloadSaves from './components/DownloadSaves.vue'
 import FullAdderLab from './components/FullAdderLab.vue'
 import LevelGrid from './components/LevelGrid.vue'
 import LevelMeta from './components/LevelMeta.vue'
+import SaveBoard from './components/SaveBoard.vue'
 import './style.css'
 
 export default {
@@ -19,5 +20,6 @@ export default {
     app.component('DownloadSaves', DownloadSaves)
     app.component('FullAdderLab', FullAdderLab)
     app.component('LevelGrid', LevelGrid)
+    app.component('SaveBoard', SaveBoard)
   },
 } satisfies Theme

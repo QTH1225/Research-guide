@@ -8,6 +8,7 @@
     "build": "vitepress build docs",
     "preview": "vitepress preview docs",
     "diagrams": "node diagrams/render.mjs",
+    "boards": "node diagrams/boards.mjs",
     "pack:saves": "node saves-installer/pack.mjs"
   },
   "devDependencies": {

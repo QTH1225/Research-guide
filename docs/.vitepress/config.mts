@@ -9,8 +9,8 @@ const base = process.env.BASE_PATH ? process.env.BASE_PATH.replace(/\/?$/, '/') 
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: '图灵完备新手攻略',
-  description: '《图灵完备》（Turing Complete）91 关新手图解攻略：从一个与非门开始，一步步造出能跑程序的计算机。附一键导入的通关存档。',
+  title: '图灵完备图解攻略',
+  description: '《图灵完备》（Turing Complete）91 关图解攻略：思路、分级提示、方案讲解，以及按通关存档原样画出的游戏接线图。附一键导入的通关存档，适用游戏版本 2.1.334。',
   base,
   cleanUrls: true,
   lastUpdated: false,
