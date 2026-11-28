@@ -30,6 +30,7 @@ export default defineConfig({
   themeConfig: {
     logo: '/favicon.svg',
     nav: [
+      { text: '← 返回主站', link: 'https://zuoliangyu.netlify.app/' },
       { text: '新手入门', link: '/start' },
       { text: '关卡目录', link: '/levels/' },
       { text: '存档下载', link: '/saves' },
@@ -87,7 +88,7 @@ export default defineConfig({
     },
     footer: {
       message: '适用游戏版本 2.1.334 · 非官方攻略，与游戏开发者无关 · 备用地址 <a href="https://zuoliangyu.github.io/turing-complete-guide/">GitHub Pages</a>',
-      copyright: '作者 <a href="https://space.bilibili.com/27619688" target="_blank" rel="noopener">哔哩哔哩主页</a> · 交流群（QQ）：1019721429',
+      copyright: '<a href="https://zuoliangyu.netlify.app/">← 返回主站（左岚的站点导航）</a> · 作者 <a href="https://space.bilibili.com/27619688" target="_blank" rel="noopener">哔哩哔哩主页</a> · 交流群（QQ）：1019721429',
     },
     search: {
       provider: 'local',
