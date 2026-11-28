@@ -109,3 +109,40 @@ for (const dir of fs.readdirSync(files)) {
   count++
 }
 console.log(`已导出 ${count} 张存档接线图`)
+
+// 顺带生成"导入存档后每关会出现哪些方案"：方案名 → 关卡目录，按页面用到的方案归组
+// 并读取 levels.txt，标出实际通关用的方案
+const levelDir = path.resolve(here, '../saves/schematics')
+if (fs.existsSync(levelDir)) {
+  const { parseLevels } = await import('./levels.mjs')
+  const progressFile = path.resolve(here, '../saves/levels.txt')
+  const progress = fs.existsSync(progressFile) ? parseLevels(fs.readFileSync(progressFile, 'utf8')) : {}
+  const owner = new Map()
+  const walk = d => fs.readdirSync(d, { withFileTypes: true }).forEach(e => {
+    const f = path.join(d, e.name)
+    if (!e.isDirectory()) return
+    if (e.name.startsWith('OJ-') && fs.existsSync(path.join(f, 'circuit.data')))
+      owner.set(e.name, path.relative(levelDir, path.dirname(f)).split(path.sep).join('/'))
+    else walk(f)
+  })
+  walk(levelDir)
+  const solutions = {}
+  for (const num of fs.readdirSync(path.resolve(here, '../docs/levels')).filter(f => /^\d\d\.md$/.test(f))) {
+    const md = fs.readFileSync(path.resolve(here, '../docs/levels', num), 'utf8')
+    const saves = (md.match(/^saves: \[(.*)\]$/m)?.[1] ?? '').split(',').map(s => s.trim()).filter(Boolean)
+    const dir = saves.map(s => owner.get(s)).find(Boolean)
+    if (!dir) continue
+    const present = fs.readdirSync(path.join(levelDir, dir))
+      .filter(x => x !== 'Default' && fs.statSync(path.join(levelDir, dir, x)).isDirectory())
+    solutions[num.slice(0, 2)] = {
+      dir,
+      saves,
+      others: present.filter(s => !saves.includes(s)),
+      used: progress[dir]?.scheme ?? '',
+      score: progress[dir]?.score ?? [],
+    }
+  }
+  fs.writeFileSync(path.resolve(here, '../docs/.vitepress/data/solutions.json'), JSON.stringify(solutions, null, 1))
+  const extra = Object.entries(solutions).filter(([, v]) => v.others.length)
+  console.log(`方案表：${Object.keys(solutions).length} 关，其中 ${extra.length} 关存档里有页面没讲的其他版本`)
+}

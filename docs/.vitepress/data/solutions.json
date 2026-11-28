@@ -1,0 +1,849 @@
+{
+ "10": {
+  "dir": "or_gate_3",
+  "saves": [
+   "OJ-OR-3"
+  ],
+  "others": [],
+  "used": "OJ-OR-3",
+  "score": [
+   2,
+   2,
+   1
+  ]
+ },
+ "11": {
+  "dir": "and_gate_3",
+  "saves": [
+   "OJ-AND-3"
+  ],
+  "others": [],
+  "used": "OJ-AND-3",
+  "score": [
+   2,
+   2,
+   1
+  ]
+ },
+ "12": {
+  "dir": "xnor",
+  "saves": [
+   "OJ-XNOR"
+  ],
+  "others": [],
+  "used": "OJ-XNOR",
+  "score": [
+   5,
+   4,
+   1
+  ]
+ },
+ "13": {
+  "dir": "logic_gate_racer",
+  "saves": [
+   "OJ-0001-AND",
+   "OJ-0110-XOR",
+   "OJ-0111-OR",
+   "OJ-1000-NOR",
+   "OJ-1001-XNOR",
+   "OJ-1110-NAND"
+  ],
+  "others": [],
+  "used": "OJ-0001-AND",
+  "score": []
+ },
+ "15": {
+  "dir": "any_doubles",
+  "saves": [
+   "OJ-Double-Detection"
+  ],
+  "others": [],
+  "used": "OJ-Double-Detection",
+  "score": []
+ },
+ "16": {
+  "dir": "odd_number_of_signals",
+  "saves": [
+   "OJ-Odd-Parity"
+  ],
+  "others": [],
+  "used": "OJ-Odd-Parity",
+  "score": []
+ },
+ "17": {
+  "dir": "dependency",
+  "saves": [
+   "OJ-Circular-Dependency"
+  ],
+  "others": [],
+  "used": "OJ-Circular-Dependency",
+  "score": []
+ },
+ "18": {
+  "dir": "counting_signals",
+  "saves": [
+   "OJ-Counting-Signals"
+  ],
+  "others": [],
+  "used": "OJ-Counting-Signals",
+  "score": []
+ },
+ "19": {
+  "dir": "bit_adder",
+  "saves": [
+   "OJ-Half-Adder"
+  ],
+  "others": [],
+  "used": "OJ-Half-Adder",
+  "score": [
+   5,
+   3,
+   1
+  ]
+ },
+ "20": {
+  "dir": "double_buffer",
+  "saves": [
+   "OJ-Delayed-Lines"
+  ],
+  "others": [],
+  "used": "OJ-Delayed-Lines",
+  "score": []
+ },
+ "21": {
+  "dir": "double_number",
+  "saves": [
+   "OJ-Double-Number"
+  ],
+  "others": [],
+  "used": "OJ-Double-Number",
+  "score": []
+ },
+ "22": {
+  "dir": "full_adder",
+  "saves": [
+   "OJ-Full-Adder",
+   "OJ-Fast-Full-Adder"
+  ],
+  "others": [],
+  "used": "OJ-Fast-Full-Adder",
+  "score": [
+   11,
+   4,
+   1
+  ]
+ },
+ "23": {
+  "dir": "odd_ticks",
+  "saves": [
+   "OJ-Odd-Cycles"
+  ],
+  "others": [],
+  "used": "OJ-Odd-Cycles",
+  "score": []
+ },
+ "24": {
+  "dir": "byte_nand",
+  "saves": [
+   "OJ-Byte-NAND-v2"
+  ],
+  "others": [
+   "OJ-Byte-NAND"
+  ],
+  "used": "OJ-Byte-NAND",
+  "score": [
+   8,
+   1,
+   1
+  ]
+ },
+ "25": {
+  "dir": "byte_not",
+  "saves": [
+   "OJ-Byte-NOT"
+  ],
+  "others": [],
+  "used": "OJ-Byte-NOT",
+  "score": [
+   8,
+   1,
+   1
+  ]
+ },
+ "26": {
+  "dir": "bit_switch",
+  "saves": [
+   "OJ-Bit-Switch"
+  ],
+  "others": [],
+  "used": "OJ-Bit-Switch",
+  "score": []
+ },
+ "27": {
+  "dir": "bit_inverter",
+  "saves": [
+   "OJ-Bit-Inverter"
+  ],
+  "others": [],
+  "used": "OJ-Bit-Inverter",
+  "score": [
+   4,
+   3,
+   1
+  ]
+ },
+ "28": {
+  "dir": "byte_adder",
+  "saves": [
+   "OJ-Byte-Adder",
+   "OJ-Fast-Byte-Adder",
+   "OJ-Adder-13"
+  ],
+  "others": [],
+  "used": "OJ-Adder-13",
+  "score": [
+   84,
+   13,
+   1
+  ]
+ },
+ "30": {
+  "dir": "byte_mux",
+  "saves": [
+   "OJ-Byte-Mux-v2"
+  ],
+  "others": [
+   "OJ-Byte-Mux"
+  ],
+  "used": "OJ-Byte-Mux-v2",
+  "score": [
+   33,
+   2,
+   1
+  ]
+ },
+ "31": {
+  "dir": "signed_negator",
+  "saves": [
+   "OJ-Signed-Negator"
+  ],
+  "others": [],
+  "used": "OJ-Signed-Negator",
+  "score": [
+   96,
+   49,
+   1
+  ]
+ },
+ "32": {
+  "dir": "the_bus",
+  "saves": [
+   "OJ-The-Bus"
+  ],
+  "others": [],
+  "used": "OJ-The-Bus",
+  "score": []
+ },
+ "33": {
+  "dir": "saving_gracefully",
+  "saves": [
+   "OJ-Saving-Gracefully"
+  ],
+  "others": [],
+  "used": "OJ-Saving-Gracefully",
+  "score": [
+   38,
+   6,
+   1
+  ]
+ },
+ "34": {
+  "dir": "saving_bytes",
+  "saves": [
+   "OJ-Saving-Bytes"
+  ],
+  "others": [],
+  "used": "OJ-Saving-Bytes",
+  "score": [
+   304,
+   6,
+   1
+  ]
+ },
+ "35": {
+  "dir": "decoder_1",
+  "saves": [
+   "OJ-Decoder-1"
+  ],
+  "others": [],
+  "used": "OJ-Decoder-1",
+  "score": [
+   1,
+   1,
+   1
+  ]
+ },
+ "36": {
+  "dir": "counter",
+  "saves": [
+   "OJ-Counter"
+  ],
+  "others": [],
+  "used": "OJ-Counter",
+  "score": [
+   161,
+   53,
+   1
+  ]
+ },
+ "37": {
+  "dir": "decoder_2",
+  "saves": [
+   "OJ-Decoder-2"
+  ],
+  "others": [],
+  "used": "OJ-Decoder-2",
+  "score": [
+   6,
+   2,
+   1
+  ]
+ },
+ "38": {
+  "dir": "decoder_3",
+  "saves": [
+   "OJ-Decoder-3"
+  ],
+  "others": [],
+  "used": "OJ-Decoder-3",
+  "score": [
+   28,
+   4,
+   1
+  ]
+ },
+ "39": {
+  "dir": "overture_alu_1",
+  "saves": [
+   "OJ-Logic-ALU"
+  ],
+  "others": [],
+  "used": "OJ-Logic-ALU",
+  "score": [
+   148,
+   4,
+   1
+  ]
+ },
+ "40": {
+  "dir": "overture_1_registers",
+  "saves": [
+   "OJ-Register-Move"
+  ],
+  "others": [],
+  "used": "OJ-Register-Move",
+  "score": []
+ },
+ "41": {
+  "dir": "ram_component",
+  "saves": [
+   "OJ-Four-Byte-RAM"
+  ],
+  "others": [],
+  "used": "OJ-Four-Byte-RAM",
+  "score": [
+   1308,
+   8,
+   1
+  ]
+ },
+ "42": {
+  "dir": "overture_alu_2",
+  "saves": [
+   "OJ-Overture-ALU"
+  ],
+  "others": [],
+  "used": "OJ-Overture-ALU",
+  "score": [
+   476,
+   98,
+   1
+  ]
+ },
+ "43": {
+  "dir": "overture_decoder",
+  "saves": [
+   "OJ-Instruction-Decoder"
+  ],
+  "others": [],
+  "used": "OJ-Instruction-Decoder",
+  "score": []
+ },
+ "44": {
+  "dir": "overture_conditions",
+  "saves": [
+   "OJ-Conditions"
+  ],
+  "others": [],
+  "used": "OJ-Conditions",
+  "score": [
+   55,
+   8,
+   1
+  ]
+ },
+ "45": {
+  "dir": "overture_2_alu",
+  "saves": [
+   "OJ-Compute-Core-v2"
+  ],
+  "others": [
+   "OJ-Compute-Core"
+  ],
+  "used": "OJ-Compute-Core-v2",
+  "score": []
+ },
+ "46": {
+  "dir": "overture_3_immediates",
+  "saves": [
+   "OJ-Immediates"
+  ],
+  "others": [],
+  "used": "OJ-Immediates",
+  "score": []
+ },
+ "47": {
+  "dir": "overture_4_program",
+  "saves": [
+   "OJ-Program-v2"
+  ],
+  "others": [
+   "OJ-Program"
+  ],
+  "used": "OJ-Program-v2",
+  "score": []
+ },
+ "48": {
+  "dir": "overture_5_conditionals",
+  "saves": [
+   "OJ-Turing-Complete"
+  ],
+  "others": [],
+  "used": "OJ-Turing-Complete",
+  "score": []
+ },
+ "49": {
+  "dir": "binary_programming",
+  "saves": [
+   "OJ-Punchcard"
+  ],
+  "others": [],
+  "used": "OJ-Punchcard",
+  "score": [
+   15716,
+   105,
+   1
+  ]
+ },
+ "56": {
+  "dir": "byte_constant",
+  "saves": [
+   "OJ-Byte-Constant"
+  ],
+  "others": [],
+  "used": "OJ-Byte-Constant",
+  "score": [
+   0,
+   0,
+   1
+  ]
+ },
+ "57": {
+  "dir": "byte_xor",
+  "saves": [
+   "OJ-Byte-XOR"
+  ],
+  "others": [],
+  "used": "OJ-Byte-XOR",
+  "score": [
+   24,
+   2,
+   1
+  ]
+ },
+ "58": {
+  "dir": "byte_equal",
+  "saves": [
+   "OJ-Byte-Equal"
+  ],
+  "others": [],
+  "used": "OJ-Byte-Equal",
+  "score": [
+   39,
+   6,
+   1
+  ]
+ },
+ "59": {
+  "dir": "byte_less_u",
+  "saves": [
+   "OJ-Unsigned-Less"
+  ],
+  "others": [],
+  "used": "OJ-Unsigned-Less",
+  "score": [
+   96,
+   49,
+   1
+  ]
+ },
+ "60": {
+  "dir": "byte_less_s",
+  "saves": [
+   "OJ-Signed-Less"
+  ],
+  "others": [],
+  "used": "OJ-Signed-Less",
+  "score": [
+   160,
+   52,
+   1
+  ]
+ },
+ "61": {
+  "dir": "count_leading_zeroes",
+  "saves": [
+   "OJ-Leading-Zeroes"
+  ],
+  "others": [],
+  "used": "OJ-Leading-Zeroes",
+  "score": [
+   264,
+   16,
+   1
+  ]
+ },
+ "62": {
+  "dir": "byte_lsr",
+  "saves": [
+   "OJ-Logical-Right-Shift"
+  ],
+  "others": [],
+  "used": "OJ-Logical-Right-Shift",
+  "score": [
+   99,
+   6,
+   1
+  ]
+ },
+ "63": {
+  "dir": "byte_asr",
+  "saves": [
+   "OJ-Arithmetic-Right-Shift"
+  ],
+  "others": [],
+  "used": "OJ-Arithmetic-Right-Shift",
+  "score": [
+   99,
+   6,
+   1
+  ]
+ },
+ "64": {
+  "dir": "one_hot_encoding",
+  "saves": [
+   "OJ-One-Hot"
+  ],
+  "others": [],
+  "used": "OJ-One-Hot",
+  "score": [
+   99,
+   6,
+   1
+  ]
+ },
+ "65": {
+  "dir": "symphony_counter_1",
+  "saves": [
+   "OJ-Symphony-Counter"
+  ],
+  "others": [],
+  "used": "OJ-Symphony-Counter",
+  "score": []
+ },
+ "66": {
+  "dir": "symphony_decoder",
+  "saves": [
+   "OJ-Symphony-Decoder"
+  ],
+  "others": [],
+  "used": "OJ-Symphony-Decoder",
+  "score": []
+ },
+ "67": {
+  "dir": "symphony_cmp",
+  "saves": [
+   "OJ-Symphony-CMP"
+  ],
+  "others": [],
+  "used": "OJ-Symphony-CMP",
+  "score": [
+   1294,
+   208,
+   1
+  ]
+ },
+ "68": {
+  "dir": "symphony_alu",
+  "saves": [
+   "OJ-Symphony-ALU-v3",
+   "OJ-Fast-Symphony-ALU"
+  ],
+  "others": [
+   "OJ-Symphony-ALU",
+   "OJ-Symphony-ALU-v2"
+  ],
+  "used": "OJ-Fast-Symphony-ALU",
+  "score": [
+   4956,
+   108,
+   1
+  ]
+ },
+ "69": {
+  "dir": "symphony_1_nand",
+  "saves": [
+   "OJ-Symphony-NAND"
+  ],
+  "others": [],
+  "used": "OJ-Symphony-NAND",
+  "score": []
+ },
+ "70": {
+  "dir": "symphony_2_io",
+  "saves": [
+   "OJ-Symphony-IO"
+  ],
+  "others": [],
+  "used": "OJ-Symphony-IO",
+  "score": []
+ },
+ "71": {
+  "dir": "symphony_3_alu",
+  "saves": [
+   "OJ-Symphony-Engine"
+  ],
+  "others": [],
+  "used": "OJ-Symphony-Engine",
+  "score": []
+ },
+ "72": {
+  "dir": "symphony_condition_test",
+  "saves": [
+   "OJ-Condition-Match"
+  ],
+  "others": [],
+  "used": "OJ-Condition-Match",
+  "score": [
+   9,
+   6,
+   1
+  ]
+ },
+ "73": {
+  "dir": "multiply",
+  "saves": [
+   "OJ-Byte-Multiply"
+  ],
+  "others": [],
+  "used": "OJ-Byte-Multiply",
+  "score": [
+   880,
+   352,
+   1
+  ]
+ },
+ "74": {
+  "dir": "symphony_4_immediates",
+  "saves": [
+   "OJ-Symphony-Immediates"
+  ],
+  "others": [],
+  "used": "OJ-Symphony-Immediates",
+  "score": []
+ },
+ "75": {
+  "dir": "byte_divide",
+  "saves": [
+   "OJ-Byte-Divide"
+  ],
+  "others": [],
+  "used": "OJ-Byte-Divide",
+  "score": [
+   2069,
+   880,
+   1
+  ]
+ },
+ "76": {
+  "dir": "symphony_5_jumps",
+  "saves": [
+   "OJ-Symphony-Jumps"
+  ],
+  "others": [],
+  "used": "OJ-Symphony-Jumps",
+  "score": []
+ },
+ "77": {
+  "dir": "byte_mod",
+  "saves": [
+   "OJ-Byte-Mod"
+  ],
+  "others": [],
+  "used": "OJ-Byte-Mod",
+  "score": [
+   3133,
+   1329,
+   1
+  ]
+ },
+ "78": {
+  "dir": "symphony_6_ram",
+  "saves": [
+   "OJ-Symphony-RAM"
+  ],
+  "others": [],
+  "used": "OJ-Symphony-RAM",
+  "score": []
+ },
+ "79": {
+  "dir": "symphony_7_ssd",
+  "saves": [
+   "OJ-Symphony-SSD"
+  ],
+  "others": [],
+  "used": "OJ-Symphony-SSD",
+  "score": []
+ },
+ "80": {
+  "dir": "symphony_8_io_devices",
+  "saves": [
+   "OJ-Symphony-Devices-v3"
+  ],
+  "others": [
+   "OJ-Symphony-Devices",
+   "OJ-Symphony-Devices-v2"
+  ],
+  "used": "OJ-Symphony-Devices-v3",
+  "score": []
+ },
+ "84": {
+  "dir": "score",
+  "saves": [
+   "OJ-Byte-Increment"
+  ],
+  "others": [],
+  "used": "OJ-Byte-Increment",
+  "score": [
+   35,
+   9,
+   1
+  ]
+ },
+ "85": {
+  "dir": "symphony_12_budget",
+  "saves": [
+   "OJ-Fast-Symphony-v2"
+  ],
+  "others": [
+   "OJ-Fast-Symphony"
+  ],
+  "used": "OJ-Fast-Symphony-v2",
+  "score": []
+ },
+ "86": {
+  "dir": "overture_6_budget",
+  "saves": [
+   "OJ-Fast-Overture"
+  ],
+  "others": [],
+  "used": "OJ-Fast-Overture",
+  "score": [
+   15716,
+   105,
+   25000
+  ]
+ },
+ "03": {
+  "dir": "not_gate",
+  "saves": [
+   "OJ-NAND"
+  ],
+  "others": [],
+  "used": "OJ-NAND",
+  "score": [
+   1,
+   1,
+   1
+  ]
+ },
+ "04": {
+  "dir": "and_gate",
+  "saves": [
+   "OJ-AND"
+  ],
+  "others": [],
+  "used": "OJ-AND",
+  "score": []
+ },
+ "05": {
+  "dir": "nor_gate",
+  "saves": [
+   "OJ-NOR"
+  ],
+  "others": [],
+  "used": "OJ-NOR",
+  "score": []
+ },
+ "06": {
+  "dir": "or_gate",
+  "saves": [
+   "OJ-OR"
+  ],
+  "others": [],
+  "used": "OJ-OR",
+  "score": []
+ },
+ "07": {
+  "dir": "always_on",
+  "saves": [
+   "OJ-Always-On"
+  ],
+  "others": [],
+  "used": "OJ-Always-On",
+  "score": []
+ },
+ "08": {
+  "dir": "second_tick",
+  "saves": [
+   "OJ-Second-Cycle"
+  ],
+  "others": [],
+  "used": "OJ-Second-Cycle",
+  "score": []
+ },
+ "09": {
+  "dir": "xor_gate",
+  "saves": [
+   "OJ-XOR",
+   "OJ-Fast-XOR"
+  ],
+  "others": [],
+  "used": "OJ-Fast-XOR",
+  "score": [
+   3,
+   2,
+   1
+  ]
+ }
+}
