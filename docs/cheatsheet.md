@@ -6,19 +6,20 @@ outline: [2, 3]
 
 忘掉某个命令参数时不用从头翻教材，直接按场景查这一页即可。详细原理与踩坑说明见对应章节。
 
-## 1. Shell 与文件操作（[第 06 节](/guide/06)）
+## 1. Shell、PowerShell 与 CMD 对照（[第 06 节](/guide/06)）
 
-| 命令 | 作用 | 常用示例 |
-|---|---|---|
-| `pwd` / `ls -lah` | 查看当前目录 / 列出含隐藏文件的详情 | `ls -lah ./data` |
-| `cd` | 切换目录（`-` 返回上一次目录，`~` 回主目录） | `cd ~/projects && cd -` |
-| `mkdir -p` | 递归创建多级目录 | `mkdir -p exp/logs/run01` |
-| `cp -r` / `mv` | 复制目录 / 移动或重命名 | `cp -r src/ src_bak/` |
-| `rm -i` / `rm -rf` | 交互删除 / 强制递归删除（慎用！） | `rm -i old.log` |
-| `grep -rn` | 递归搜索文件内容并显示行号 | `grep -rn "learning_rate" src/` |
-| `find` | 按文件名或时间查找文件 | `find . -name "*.pt" -size +100M` |
-| `head` / `tail -f` | 查看文件头 / 实时追踪日志尾部 | `tail -f train.log` |
-| `wc -l` | 统计行数（常用于数样本量） | `wc -l dataset.jsonl` |
+| 操作 | Bash / Zsh (Linux/macOS/WSL2) | PowerShell (Windows) | CMD (Windows 批处理) |
+| --- | --- | --- | --- |
+| 当前路径 | `pwd` | `Get-Location` (`pwd`) | `cd` |
+| 列出目录详情 | `ls -lah` | `Get-ChildItem -Force` (`ls`) | `dir /a` |
+| 切换目录 / 跨盘 | `cd ~/proj` / `cd -` | `cd D:\proj` | `cd /d D:\proj` |
+| 递归新建目录 | `mkdir -p a/b/c` | `mkdir a\b\c` | `mkdir a\b\c` |
+| 复制 / 移动 | `cp -r src dst` / `mv a b` | `cp -r src dst` / `mv a b` | `xcopy /e /i src dst` / `move a b` |
+| 删除文件或目录 | `rm -i f` / `rm -rf dir` | `rm f` / `rm -r -fo dir` | `del f` / `rmdir /s /q dir` |
+| 文本内容搜索 | `grep -rn "lr" src/` | `Select-String -Path src\* "lr"` | `findstr /s /n "lr" src\*` |
+| 查找可执行程序 | `which python` | `Get-Command python` | `where python` |
+| 实时追踪日志 | `tail -f train.log` | `Get-Content train.log -Wait` | —（改用 PowerShell / WSL） |
+| 终端切 UTF-8 | 默认 UTF-8 | `[Console]::OutputEncoding = [Text.Encoding]::UTF8` | `chcp 65001` |
 
 ## 2. Linux 系统与资源排查（[第 07 节](/guide/07)）
 
@@ -42,7 +43,7 @@ tar -czvf archive.tar.gz folder/
 tar -xzvf archive.tar.gz -C target_dir/
 ```
 
-## 3. Python 虚拟环境（[第 08 节](/guide/08)）
+## 3. Python 虚拟环境（[第 09 节](/guide/09)）
 
 ```bash
 # 使用 Conda / Miniforge
@@ -57,7 +58,7 @@ source .venv/bin/activate        # Linux / macOS
 uv pip install -r requirements.txt
 ```
 
-## 4. Git 日常工作流（[第 09 节](/guide/09)）
+## 4. Git、GitHub 与 Gitee 工作流（[第 10 节](/guide/10)）
 
 ```bash
 # 查看状态、改动与简洁提交历史
@@ -71,14 +72,19 @@ git commit -m "feat: add baseline training script"
 git pull --rebase
 git push
 
-# 创建并切换新分支做实验
+# 创建并切换新分支做实验 / 打版本标签
 git switch -c exp/ablation-loss
+git tag -a v1.0 -m "camera-ready release" && git push origin v1.0
+
+# 同时绑定 GitHub 与 Gitee 双远程备份
+git remote add gitee git@gitee.com:user/repo.git
+git push origin main && git push gitee main
 
 # 安全撤销工作区改动（不可恢复，先确认 git diff）
 git restore <file>
 ```
 
-## 5. SSH、文件同步与 tmux（[第 10 节](/guide/10)）
+## 5. SSH、文件同步与 tmux（[第 11 节](/guide/11)）
 
 ```bash
 # 生成 ed25519 密钥对并上传公钥到服务器
@@ -101,10 +107,28 @@ tmux attach -t train       # 重新连回会话
 CUDA_VISIBLE_DEVICES=0,1 python train.py
 ```
 
-## 6. Word 科研排版高频快捷键（[第 17 节](/guide/17)）
+## 6. Docker 与 Apptainer 容器（[第 12 节](/guide/12)）
+
+```bash
+# 启动带 GPU、大共享内存与非 root 权限映射的科研容器
+docker run -it --rm \
+  --gpus '"device=0"' --shm-size=16g -u "$(id -u):$(id -g)" \
+  -v "$PWD":/workspace -v /data:/data:ro -w /workspace \
+  pytorch/pytorch:2.4.0-cuda12.1-cudnn9-runtime bash
+
+# Compose 一键构建并运行 / 清理无用镜像缓存
+docker compose build && docker compose run --rm lab
+docker system df && docker image prune
+
+# 无 root 超算集群：用 Apptainer 直接拉取并运行 Docker 镜像
+apptainer pull env.sif docker://pytorch/pytorch:2.4.0-cuda12.1-cudnn9-runtime
+apptainer exec --nv --bind "$PWD":/workspace env.sif python train.py
+```
+
+## 7. Word 科研排版高频快捷键（[第 19 节](/guide/19)）
 
 | 快捷键 | 作用 |
-|---|---|
+| --- | --- |
 | `Ctrl + Shift + 8` | 显示 / 隐藏空格、换行、分页符与分节符 |
 | `Alt + =` | 插入原生数学公式（配 Latin Modern Math + Unicode） |
 | `Ctrl + Enter` | 插入分页符（代替连续回车换页） |
@@ -112,7 +136,7 @@ CUDA_VISIBLE_DEVICES=0,1 python train.py
 | `Ctrl + A` → `F9` | 全选并刷新所有题注、交叉引用与目录页码 |
 | `Ctrl + Space` | 清除选中文字的手动局部格式，还原样式默认值 |
 
-## 7. LaTeX 常用编译命令（[第 18 节](/guide/18)）
+## 8. LaTeX 常用编译命令（[第 20 节](/guide/20)）
 
 ```bash
 # 自动处理参考文献与交叉引用的多次编译

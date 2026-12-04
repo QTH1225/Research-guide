@@ -8,7 +8,7 @@
   <a href="https://github.com/QTH1225/Research-guide/actions/workflows/deploy.yml"><img src="https://github.com/QTH1225/Research-guide/actions/workflows/deploy.yml/badge.svg?branch=main" alt="Deploy"></a>
   <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans"><img src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue?style=flat" alt="CC BY-SA 4.0"></a>
   <a href="https://vitepress.dev/"><img src="https://img.shields.io/badge/Built%20with-VitePress-0d9488?style=flat" alt="VitePress"></a>
-  <a href="#内容目录"><img src="https://img.shields.io/badge/Guide-6%20Stages%2023%20Chapters-16a34a?style=flat" alt="6 Stages 23 Chapters"></a>
+  <a href="#内容目录"><img src="https://img.shields.io/badge/Guide-6%20Stages%2027%20Chapters-16a34a?style=flat" alt="6 Stages 27 Chapters"></a>
   <a href="https://github.com/QTH1225/Research-guide/stargazers"><img src="https://img.shields.io/github/stars/QTH1225/Research-guide?style=flat&amp;color=red" alt="GitHub Stars"></a>
   <a href="https://github.com/QTH1225/Research-guide/commits/main"><img src="https://img.shields.io/github/last-commit/QTH1225/Research-guide/main?style=flat&amp;color=blue" alt="Last Commit"></a>
   <a href="https://space.bilibili.com/164624905"><img src="https://img.shields.io/badge/Bilibili-164624905-fb7299?style=flat" alt="Bilibili"></a>
@@ -26,27 +26,27 @@
 
 **Research Guide** 是一份面向本科生与研究生新生的分阶段科研入门手册，旨在填平“会上课做题”到“能独立推进科研工作”之间的工具链与方法论断层。
 
-- **分阶段循序渐进**：按「启程心法 → 本地系统 → 工程与算力 → 文献调研 → 学术写作 → 底层常识与素养」六个阶段组织，共 23 节正文，既可顺读入门，也能按缺口速查。
-- **聚焦真实科研工作流**：覆盖 Windows + WSL2、终端与 Linux、VS Code 与虚拟环境、Git / WordGit、SSH 与 `tmux`、调试与可复现实验、Zotero + Better BibTeX、Markdown / Typst / LaTeX 及科研绘图规范。
-- **开箱即用的中文阅读体验**：深色模式采用纯黑 `#000000` 护眼底色，内置基于 `Intl.Segmenter('zh-CN')` 的本地中文分词搜索、MathJax 数学公式支持及浏览器本地进度打卡。
+- **分阶段循序渐进**：按「启程心法 → 本地系统 → 工程与算力 → 文献调研 → 学术写作 → 底层常识与素养」六个阶段组织，共 27 节正文，既可顺读入门，也能按缺口速查。
+- **聚焦真实科研工作流**：覆盖 Windows + WSL2、Shell / PowerShell / CMD、Linux 与科研网络、VS Code 与 AI 编程协作、Git / GitHub / Gitee / WordGit、SSH 与 Docker / Apptainer、Zotero + Better BibTeX、Markdown / Typst / Word / LaTeX、统计检验、科研绘图与学术主页搭建。
+- **开箱即用的中文阅读体验**：深色模式采用纯黑 `#000000` 护眼底色，内置基于 `Intl.Segmenter('zh-CN')` 的本地中文分词搜索、MathJax 数学公式、自适应 Mermaid 流程图与浏览器本地进度打卡。
 
 ## 内容目录
 
 | 阶段 | 章节 | 涵盖主题 | 核心目标 |
 | --- | --- | --- | --- |
 | **阶段 0 · 启程与心法** | `01–03` | 导论与学习路线、信息检索与工具善用、高效提问与学术沟通 | 建立科研全局认知，养成独立检索、规范提问与靠谱答疑习惯 |
-| **阶段 1 · 本地环境与系统基础** | `04–07` | 硬件认知与选配、系统与效率软件、命令行与 Shell、Linux 运维 | 配顺主力机与 WSL2 / Linux 环境，打牢终端操作地基 |
-| **阶段 2 · 工程协作与远程算力** | `08–12` | VS Code 与虚拟环境、Git 与 WordGit、SSH 与服务器、调试测试、数据与复现 | 跑通代码版本控制、远程算力作业与可复现实验工程闭环 |
-| **阶段 3 · 文献调研与知识管理** | `13–15` | 学术检索与追踪、论文精读与基线复现、Zotero 7 插件与笔记工作流 | 搭建从前沿追踪、三遍精读到个人知识沉淀的完整闭环 |
-| **阶段 4 · 学术写作与成果呈现** | `16–20` | Markdown / Typst、Word 科研长文档排版、LaTeX 与公式 Snippets、科研绘图、投稿与展示 | 规范完成论文撰写、长文档排版、脚本化出图与学术汇报 |
-| **阶段 5 · 底层常识与科研素养** | `21–23` | 编码/内存与计算效率速览、文档工程与科研日记、开源发布与学术诚信 | 补齐计算效率常识，建立长期实验记录习惯并严守学术底线 |
+| **阶段 1 · 本地环境与系统基础** | `04–08` | 硬件选配、系统与效率工具、Shell / PS / CMD、Linux 运维、科研网络 | 配顺主力机、终端命令行、WSL2 / Linux 与校内外科研网络 |
+| **阶段 2 · 工程协作与远程算力** | `09–14` | 编辑器与 AI 协作、Git / GitHub / Gitee、SSH、Docker / Apptainer、调试、复现与监控 | 跑通代码协作、容器环境、远程算力作业与可复现实验闭环 |
+| **阶段 3 · 文献调研与知识管理** | `15–17` | 学术检索与追踪、论文精读与基线复现、Zotero 7 插件与笔记工作流 | 搭建从前沿追踪、三遍精读到个人知识沉淀的完整闭环 |
+| **阶段 4 · 学术写作与成果呈现** | `18–23` | Markdown / Typst、Word 排版、LaTeX、实验统计检验、科研绘图、投稿与展示 | 规范完成论文撰写、统计检验、脚本化出图与学术汇报 |
+| **阶段 5 · 底层常识与科研素养** | `24–27` | 编码/内存与计算效率、课题拆解与科研日记、开源诚信、个人学术主页 | 补齐计算效率常识，规范推进课题并打造长期学术名片 |
 
 ### 配套页面
 
 | 页面 | 路径 | 说明 |
 | --- | --- | --- |
 | 手册使用指南 | [docs/start.md](docs/start.md) | 按纯萌新、准研究生、转科研开发者、投稿冲刺给出推荐阅读路线 |
-| 高频命令速查 | [docs/cheatsheet.md](docs/cheatsheet.md) | Shell、Linux、Python 环境、Git、SSH / `tmux` 与 LaTeX 一页速查 |
+| 高频命令速查 | [docs/cheatsheet.md](docs/cheatsheet.md) | Shell/PS/CMD、Linux、Python 环境、Git/Gitee、SSH、Docker/Apptainer、Word 与 LaTeX 速查 |
 | 常用术语表 | [docs/glossary.md](docs/glossary.md) | 科研与工程高频术语解释及正文锚点索引 |
 | 工具与资源导航 | [docs/resources.md](docs/resources.md) | 精选效率软件、科研工具链与配套开源项目汇总 |
 | 关于作者 | [docs/about.md](docs/about.md) | 维护者介绍、交流方式与内容许可说明 |
@@ -85,7 +85,7 @@ Research-guide/
 │  ├─ about.md                  关于作者
 │  ├─ guide/
 │  │  ├─ index.md               完整阶段目录与进度统计页
-│  │  └─ 01.md … 23.md          6 个阶段共 23 节正文
+│  │  └─ 01.md … 27.md          6 个阶段共 27 节正文
 │  ├─ public/
 │  │  ├─ favicon.svg            站点图标与导航栏 Logo
 │  │  ├─ avatar-github.jpg      GitHub 本地内置头像
@@ -106,7 +106,7 @@ Research-guide/
 
 | 文件 | 职责 |
 | --- | --- |
-| `docs/.vitepress/guide.ts` | 集中维护 6 个阶段与 23 节目录；侧边栏、首页路线图与上下节导航由此生成 |
+| `docs/.vitepress/guide.ts` | 集中维护 6 个阶段与 27 节目录；侧边栏、首页路线图与上下节导航由此生成 |
 | `docs/.vitepress/theme/index.ts` | 主题入口，挂载首页作者卡片、章节头尾进度条与页底许可声明 |
 | `docs/.vitepress/theme/style.css` | 暖白浅色模式、纯黑 `#000000` 深色模式及中文长文排版样式 |
 | `docs/.vitepress/theme/progress.ts` | 基于浏览器 `localStorage` 的本地打卡状态管理 |

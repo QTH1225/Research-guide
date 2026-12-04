@@ -18,7 +18,8 @@
 |---|---|---|
 | 代码编辑器 | [VS Code](https://code.visualstudio.com/) | 生态完善，搭配 Remote-SSH 即可本地化编辑服务器代码 |
 | Python 环境 | [uv](https://docs.astral.sh/uv/) / [Miniforge](https://github.com/conda-forge/miniforge) | 轻量项目优先 `uv`；涉及复杂非 Python 系统库时用 `Miniforge` |
-| 版本托管 | [Git](https://git-scm.com/) + [GitHub](https://github.com/) | 科研代码管理、协作审阅与个人主页托管 |
+| 容器化环境 | [Docker](https://www.docker.com/) / [Apptainer](https://apptainer.org/) | 个人工作站用 Docker 打包环境；无 root 超算集群用 Apptainer 直接运行镜像 |
+| 版本托管 | [Git](https://git-scm.com/) + [GitHub](https://github.com/) / [Gitee](https://gitee.com/) | 国际学术开源优先 GitHub；国内拉取备份与团队协作可搭配 Gitee 双远程 |
 | 后台会话 | `tmux` | 远程服务器断线保活与多窗格监控标配 |
 | 实验追踪 | TensorBoard / Weights & Biases / SwanLab | 记录训练曲线、超参数与指标对比 |
 
@@ -47,6 +48,7 @@
 | 项目 | 定位与适用场景 |
 |---|---|
 | [WordGit](https://github.com/QTH1225/WordGit) | 为 Word / WPS 的 `.docx` 稿件提供 Git 版本历史、分支对比、返稿审阅合并与远程仓库同步 |
+| [CVBlog](https://github.com/QTH1225/CVBlog) | 纯 Markdown 驱动的个人学术简历与技术博客模板，适合零成本部署在 GitHub Pages |
 | [Research-Diary-Template](https://github.com/QTH1225/Research-Diary-Template) | 按「年 / 月 / 周」分级整理的中文科研日记 LaTeX 模板，支持自动目录、时间戳与 BibTeX 引用 |
 | [LaTeX-in-ICM-MCM](https://github.com/QTH1225/LaTeX-in-ICM-MCM) | 多文件拆分的美赛 LaTeX 论文模板库，适合学习规范的论文目录组织与自定义宏写法 |
 
