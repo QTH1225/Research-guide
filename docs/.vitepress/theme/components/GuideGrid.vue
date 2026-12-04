@@ -20,7 +20,7 @@ const groups = computed(() => {
       items: lessons.filter(
         l =>
           l.stage === stage &&
-          (!q || (l.id + l.title + stage.badge + stage.title + stage.intro).toLowerCase().includes(q)),
+          (!q || (l.id + l.title + l.summary + stage.badge + stage.title + stage.intro).toLowerCase().includes(q)),
       ),
     }))
     .filter(g => g.items.length)
@@ -53,11 +53,15 @@ const next = computed(() => lessons.find(l => !isDone(l.id)))
           :href="withBase(l.link)"
           class="grid-item"
           :class="{ done: mounted && isDone(l.id) }"
-          :title="`${l.id} ${l.title}`"
+          :title="`${l.id} ${l.title} — ${l.summary}`"
         >
-          <span class="num">{{ l.id }}</span>
-          <span class="name">{{ l.title }}</span>
-          <span v-if="mounted && isDone(l.id)" class="check" :aria-label="t.done">✓</span>
+          <div class="grid-item-head">
+            <span class="num">{{ l.id }}</span>
+            <span class="name">{{ l.title }}</span>
+            <span v-if="mounted && isDone(l.id)" class="check" :aria-label="t.done">✓</span>
+            <span v-else class="arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="summary">{{ l.summary }}</p>
         </a>
       </div>
     </section>

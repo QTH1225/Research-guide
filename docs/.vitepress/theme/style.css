@@ -65,6 +65,19 @@
 .vp-doc ol li + li, .vp-doc ul li + li { margin-top: 6px; }
 .vp-doc blockquote { border-left-color: var(--vp-c-brand-2); }
 
+/* 无右侧目录页（如阶段目录、使用指南、关于页）适当放宽栏宽，避免多余空白 */
+.VPDoc:not(.has-aside) .content-container {
+  max-width: 980px !important;
+}
+
+/* 桌面端表格铺满正文栏宽，消除窄表右侧留白 */
+@media (min-width: 768px) {
+  .vp-doc table {
+    display: table;
+    width: 100%;
+  }
+}
+
 /* 章节开头的"学习目标"卡片 */
 .vp-doc .goal {
   border: 1px solid var(--vp-c-brand-soft);
@@ -321,25 +334,41 @@
   border-radius: 99px;
 }
 .grid-stage h3 small { font-size: 13px; font-weight: 400; color: var(--vp-c-text-2); }
-.grid-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.grid-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
 .vp-doc a.grid-item {
   display: flex;
-  align-items: center;
-  gap: 10px;
+  flex-direction: column;
+  gap: 6px;
   min-width: 0;
-  padding: 12px 14px;
+  padding: 13px 15px;
   border-radius: 10px;
   border: 1px solid var(--vp-c-divider);
   background: var(--vp-c-bg-elv);
   color: var(--vp-c-text-1);
   text-decoration: none;
-  font-weight: 500;
-  transition: border-color .15s, transform .15s;
+  transition: border-color .15s, transform .15s, background .15s;
 }
-.vp-doc a.grid-item:hover { border-color: var(--vp-c-brand-2); transform: translateY(-1px); }
+.vp-doc a.grid-item:hover { border-color: var(--vp-c-brand-2); transform: translateY(-1px); background: var(--vp-c-bg-soft); }
+.grid-item-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
 .grid-item .num { flex: none; font: 600 12px var(--vp-font-family-mono); color: var(--vp-c-brand-1); background: var(--vp-c-brand-soft); border-radius: 5px; padding: 1px 6px; }
-.grid-item .name { flex: 1; min-width: 0; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.grid-item .name { flex: 1; min-width: 0; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .grid-item .check { flex: none; color: var(--rg-done); font-weight: 700; }
+.grid-item .arrow { flex: none; font-size: 13px; color: var(--vp-c-text-3); transition: transform .15s, color .15s; }
+.vp-doc a.grid-item:hover .arrow { transform: translateX(2px); color: var(--vp-c-brand-1); }
+.vp-doc a.grid-item .summary {
+  margin: 0 !important;
+  font-size: 12.5px;
+  line-height: 1.5 !important;
+  color: var(--vp-c-text-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .vp-doc a.grid-item.done { border-color: color-mix(in srgb, var(--rg-done) 45%, transparent); background: var(--rg-done-soft); }
 .grid-empty { color: var(--vp-c-text-2); }
 

@@ -101,7 +101,18 @@ tmux attach -t train       # 重新连回会话
 CUDA_VISIBLE_DEVICES=0,1 python train.py
 ```
 
-## 6. LaTeX 常用编译命令（[第 17 节](/guide/17)）
+## 6. Word 科研排版高频快捷键（[第 17 节](/guide/17)）
+
+| 快捷键 | 作用 |
+|---|---|
+| `Ctrl + Shift + 8` | 显示 / 隐藏空格、换行、分页符与分节符 |
+| `Alt + =` | 插入原生数学公式（配 Latin Modern Math + Unicode） |
+| `Ctrl + Enter` | 插入分页符（代替连续回车换页） |
+| `Ctrl + Shift + V` | 无格式粘贴纯文本 |
+| `Ctrl + A` → `F9` | 全选并刷新所有题注、交叉引用与目录页码 |
+| `Ctrl + Space` | 清除选中文字的手动局部格式，还原样式默认值 |
+
+## 7. LaTeX 常用编译命令（[第 18 节](/guide/18)）
 
 ```bash
 # 自动处理参考文献与交叉引用的多次编译

@@ -47,7 +47,7 @@ export const stages: Stage[] = [
     index: 4,
     badge: '阶段 4',
     title: '学术写作与成果呈现',
-    intro: '掌握 Markdown / Typst、LaTeX 排版、科研绘图与学术汇报。',
+    intro: '掌握 Markdown / Typst、Word、LaTeX、科研绘图与学术汇报。',
     start: 16,
   },
   {
@@ -55,39 +55,46 @@ export const stages: Stage[] = [
     badge: '阶段 5',
     title: '底层常识与科研素养',
     intro: '补齐计算效率常识，学会独立拆解课题与严守开源学术规范。',
-    start: 20,
+    start: 21,
   },
 ]
 
-export const lessonTitles: string[] = [
+interface LessonMeta {
+  title: string
+  /** 一句话精炼副标题，用于目录卡片展示 */
+  summary: string
+}
+
+const lessonDefs: LessonMeta[] = [
   // 阶段 0：启程与心法 (01-03)
-  '导论与学习路线',
-  '信息检索与工具善用',
-  '高效提问与学术沟通',
+  { title: '导论与学习路线', summary: '能力地图、五个核心习惯与目录初始化' },
+  { title: '信息检索与工具善用', summary: '报错拆解、搜索语法与 AI 辅助红线' },
+  { title: '高效提问与学术沟通', summary: '提问模板、邮件规范、组会与答疑礼仪' },
   // 阶段 1：本地环境与系统基础 (04-07)
-  '硬件认知与主机选配',
-  '操作系统与基础环境配置',
-  '命令行与 Shell 入门',
-  'Linux 日常使用与运维',
+  { title: '硬件认知与主机选配', summary: '本地与远程算力分工、验机与备份意识' },
+  { title: '操作系统与基础环境配置', summary: 'WSL2 架构、效率工具、镜像源与双系统' },
+  { title: '命令行与 Shell 入门', summary: '路径导航、标准流管道与多种子脚本' },
+  { title: 'Linux 日常使用与运维', summary: '权限体系、无 sudo 安装与磁盘进程排查' },
   // 阶段 2：工程协作与远程算力 (08-12)
-  '编辑器与编程环境管理',
-  'Git 与 GitHub 版本协作',
-  'SSH 密钥与远程服务器',
-  '实用编程：调试与测试',
-  '数据存储与实验可复现性',
+  { title: '编辑器与编程环境管理', summary: 'VS Code、uv / Conda 与 MATLAB' },
+  { title: 'Git 与 GitHub 版本协作', summary: '四区流转、分支、.gitignore 与 WordGit' },
+  { title: 'SSH 密钥与远程服务器', summary: '跳板机免密、rsync、tmux 保活与 Slurm' },
+  { title: '实用编程：调试与测试', summary: '冒烟测试、断点调试、pytest 与 Ruff' },
+  { title: '数据存储与实验可复现性', summary: 'Parquet/HDF5 选型、随机种子与快照归档' },
   // 阶段 3：文献调研与知识管理 (13-15)
-  '学术检索与文献追踪',
-  '论文精读与基线复现',
-  '文献管理与笔记工作流',
-  // 阶段 4：学术写作与成果呈现 (16-19)
-  'Markdown 与 Typst',
-  'LaTeX 学术论文写作',
-  '科研绘图与数据可视化',
-  '论文投稿、审稿与展示',
-  // 阶段 5：底层常识与科研素养 (20-22)
-  '编码、内存与计算效率',
-  '课题拆解与长期实验记录',
-  '开源发布与学术诚信规范',
+  { title: '学术检索与文献追踪', summary: '滚雪球调研法、检索式与 arXiv RSS' },
+  { title: '论文精读与基线复现', summary: '三遍阅读漏斗、横向对比与单 Batch 诊断' },
+  { title: '文献管理与笔记工作流', summary: 'Zotero 7 插件、BibTeX 清洗与双链笔记' },
+  // 阶段 4：学术写作与成果呈现 (16-20)
+  { title: 'Markdown 与 Typst', summary: '纯文本写作、Typst 现代排版与 Pandoc' },
+  { title: 'Word 科研长文档排版', summary: '样式多级编号、题注分节、公式与返稿协作' },
+  { title: 'LaTeX 学术论文写作', summary: '多遍编译、模块化结构、三线表与 Snippets' },
+  { title: '科研绘图与数据可视化', summary: '图型决策树、双栏 Matplotlib 与矢量导出' },
+  { title: '论文投稿、审稿与展示', summary: '双盲自查、Rebuttal、latexdiff 与海报' },
+  // 阶段 5：底层常识与科研素养 (21-23)
+  { title: '编码、内存与计算效率', summary: '编码换行、混合精度、I/O 与向量化' },
+  { title: '课题拆解与长期实验记录', summary: '假设验证闭环、文档三层模型与科研日记' },
+  { title: '开源发布与学术诚信规范', summary: '协议选择树、仓库标准与学术伦理底线' },
 ]
 
 export interface Lesson {
@@ -95,15 +102,16 @@ export interface Lesson {
   /** 两位编号，如 "01" */
   id: string
   title: string
+  summary: string
   link: string
   stage: Stage
 }
 
-export const lessons: Lesson[] = lessonTitles.map((title, i) => {
+export const lessons: Lesson[] = lessonDefs.map(({ title, summary }, i) => {
   const num = i + 1
   const id = String(num).padStart(2, '0')
   const stage = [...stages].reverse().find(s => num >= s.start)!
-  return { num, id, title, link: `/guide/${id}`, stage }
+  return { num, id, title, summary, link: `/guide/${id}`, stage }
 })
 
 export function stageLessons(stage: Stage): Lesson[] {
