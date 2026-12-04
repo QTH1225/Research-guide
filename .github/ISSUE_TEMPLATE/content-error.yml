@@ -1,29 +1,29 @@
-name: 攻略内容有误
-description: 讲解有错、例子算错、按攻略搭了过不了关
+name: 内容纠错
+description: 文档描述有误、命令过时、链接失效或排版异常
 labels: [内容纠错]
 body:
   - type: input
-    id: level
+    id: section
     attributes:
-      label: 关卡
-      description: 关卡编号和名称
-      placeholder: 第 28 关 单字节加法
+      label: 对应章节
+      description: 章节编号与名称（或页面路径）
+      placeholder: 09 SSH 密钥与远程服务器
     validations:
       required: true
   - type: textarea
     id: problem
     attributes:
-      label: 哪里有问题
-      description: 引用原文，或描述按攻略操作后看到的现象
+      label: 问题描述
+      description: 请说明具体哪一段存在错误、失效或容易引起误解
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: 你认为正确的是
+      label: 建议修改为
   - type: input
-    id: version
+    id: env
     attributes:
-      label: 游戏版本
-      description: 主菜单可以看到版本号
-      placeholder: 2.1.334
+      label: 相关环境（可选）
+      description: 涉及命令或配置问题时，可注明操作系统与软件版本
+      placeholder: Windows 11 + WSL2 Ubuntu 24.04

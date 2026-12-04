@@ -1,5 +1,5 @@
-name: 建议
-description: 希望增加的内容或功能，例如某关讲得不够细、想要新的交互图
+name: 内容与功能建议
+description: 希望新增某个科研主题、工具经验或站点功能
 labels: [建议]
 body:
   - type: textarea
@@ -11,5 +11,5 @@ body:
   - type: textarea
     id: why
     attributes:
-      label: 为什么需要
-      description: 你在什么情况下觉得不方便
+      label: 使用场景
+      description: 这个内容或功能能帮助科研新人解决什么问题

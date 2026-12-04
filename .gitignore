@@ -1,17 +1,12 @@
-# 本地工作区：生成存档用的 Python 脚本、原始讲义、截图等，不上传
-outputs/
-work/
-saves/
-*.py
-__pycache__/
-*.py[cod]
-.venv/
-.codegraph/
-
-# 构建产物
+# 依赖与构建产物
 node_modules/
 docs/.vitepress/dist/
 docs/.vitepress/cache/
+
+# 本地草稿与临时文件
+.venv/
+__pycache__/
+*.py[cod]
 
 # 系统文件
 Thumbs.db

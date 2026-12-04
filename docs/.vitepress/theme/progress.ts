@@ -1,7 +1,7 @@
 import { reactive, watch } from 'vue'
 
-// 通关进度保存在浏览器本地（localStorage），不需要登录
-const KEY = 'tc-guide-done'
+// 学习进度保存在浏览器本地（localStorage），无需登录
+const KEY = 'research-guide-done'
 const state = reactive<{ done: string[] }>({ done: [] })
 let loaded = false
 

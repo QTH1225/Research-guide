@@ -26,7 +26,7 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       - run: npm ci
-      # base_path 是仓库在 Pages 上的子路径（如 /turing-complete-guide），绑定自定义域名时为空
+      # base_path 是仓库在 Pages 上的子路径（如 /Research-guide），绑定自定义域名时为空
       - run: npm run build
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}/

@@ -1,19 +1,15 @@
 {
-  "name": "turing-complete-guide",
+  "name": "research-guide",
   "private": true,
   "type": "module",
-  "description": "《图灵完备》（Turing Complete）91 关新手图解攻略与通关存档",
+  "description": "面向本科生与研究生新生的分阶段科研入门手册",
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
-    "preview": "vitepress preview docs",
-    "diagrams": "node diagrams/render.mjs",
-    "boards": "node diagrams/boards.mjs",
-    "pack:saves": "node saves-installer/pack.mjs"
+    "preview": "vitepress preview docs"
   },
   "devDependencies": {
-    "@viz-js/viz": "3.31.0",
-    "fflate": "0.8.3",
-    "vitepress": "1.6.4"
+    "markdown-it-mathjax3": "^4.3.2",
+    "vitepress": "^1.6.4"
   }
 }

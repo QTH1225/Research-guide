@@ -1,7 +1,7 @@
 // 代理哔哩哔哩用户卡片接口，返回昵称和头像地址。
-// B 站接口不允许浏览器跨域调用，所以由 Netlify 在服务端转发。
+// B 站接口不允许浏览器跨域调用，部署到 Netlify 时经此服务端函数转发。
 // 访问：/api/bilibili（默认作者）或 /api/bilibili?mid=数字
-const DEFAULT_MID = '27619688'
+const DEFAULT_MID = '164624905'
 
 export default async (req) => {
   const mid = new URL(req.url).searchParams.get('mid') || DEFAULT_MID
@@ -29,7 +29,6 @@ export default async (req) => {
     }), {
       headers: {
         ...headers,
-        // 浏览器缓存 10 分钟，Netlify CDN 缓存 1 小时，避免频繁请求 B 站
         'Cache-Control': 'public, max-age=600',
         'Netlify-CDN-Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=86400',
       },

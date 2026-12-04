@@ -1,4 +1,4 @@
-# Netlify 部署配置（主站 https://turing-complete-guide.netlify.app/）
+# Netlify 部署配置（可选；与 GitHub Pages 二选一或同时部署）
 [build]
   command = "npm run build"
   publish = "docs/.vitepress/dist"
