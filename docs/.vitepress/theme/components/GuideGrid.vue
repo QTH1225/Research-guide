@@ -53,6 +53,7 @@ const next = computed(() => lessons.find(l => !isDone(l.id)))
           :href="withBase(l.link)"
           class="grid-item"
           :class="{ done: mounted && isDone(l.id) }"
+          :title="`${l.id} ${l.title}`"
         >
           <span class="num">{{ l.id }}</span>
           <span class="name">{{ l.title }}</span>
