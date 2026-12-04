@@ -115,6 +115,7 @@ Research-guide/
 | `docs/.vitepress/theme/components/GuideGrid.vue` | 分阶段目录卡片、实时关键词筛选与本地完成进度条 |
 | `docs/.vitepress/theme/components/GuideMeta.vue` | 章节页顶部阶段面包屑与底部「标记为已完成」按钮 |
 | `docs/.vitepress/theme/components/DocLicense.vue` | 所有文档页底部的 CC BY-SA 4.0 许可协议声明栏 |
+| `docs/.vitepress/theme/components/SiteStats.vue` | 基于 Vercount 的全站访问统计组件（仅在首页页脚展示总访问量与总访客数） |
 
 </details>
 

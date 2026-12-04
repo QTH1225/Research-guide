@@ -6,6 +6,7 @@ import DocLicense from './components/DocLicense.vue'
 import GuideGrid from './components/GuideGrid.vue'
 import GuideMeta from './components/GuideMeta.vue'
 import Mermaid from './components/Mermaid.vue'
+import SiteStats from './components/SiteStats.vue'
 import TaskCheck from './components/TaskCheck.vue'
 import './style.css'
 
@@ -16,6 +17,7 @@ export default {
     'doc-before': () => h(GuideMeta, { position: 'top' }),
     'doc-footer-before': () => h(GuideMeta, { position: 'bottom' }),
     'doc-after': () => h(DocLicense),
+    'layout-bottom': () => h(SiteStats),
   }),
   enhanceApp({ app }) {
     app.component('GuideGrid', GuideGrid)

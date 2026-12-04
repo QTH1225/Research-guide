@@ -278,6 +278,7 @@
   padding-top: 16px;
   border-top: 1px solid var(--vp-c-divider);
   display: flex;
+  flex-direction: row;
   flex-wrap: wrap;
   align-items: center;
   gap: 4px;
@@ -298,6 +299,54 @@
   text-decoration: none;
 }
 .doc-license a:hover { text-decoration: underline; }
+
+.site-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--vp-c-text-3);
+  font-variant-numeric: tabular-nums;
+}
+.Layout:has(.site-stats--home) .VPFooter {
+  padding-bottom: 10px;
+}
+.site-stats--home {
+  position: relative;
+  z-index: var(--vp-z-index-footer);
+  justify-content: center;
+  padding: 0 24px 28px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-2);
+  font-size: 13.5px;
+}
+.site-stats .stat-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.site-stats .stat-item strong {
+  color: var(--vp-c-text-2);
+  font-weight: 600;
+}
+.site-stats--home .stat-item strong {
+  color: var(--vp-c-brand-1);
+}
+.site-stats .stat-icon {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  color: var(--vp-c-text-3);
+}
+.site-stats .stat-sep {
+  color: var(--vp-c-divider);
+}
+.site-stats .stat-note {
+  font-size: 12px;
+  color: var(--vp-c-text-3);
+}
 
 /* ---------- 阶段目录与进度追踪 ---------- */
 .guide-grid { margin-top: 16px; }
