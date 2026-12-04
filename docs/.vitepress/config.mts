@@ -18,6 +18,7 @@ export default defineConfig({
   markdown: {
     math: true,
     config(md) {
+      // 1. 将 ```mermaid 代码块转为自适应浅/深色矢量示意图组件
       const defaultFence = md.renderer.rules.fence!
       md.renderer.rules.fence = (tokens, idx, options, env, self) => {
         const token = tokens[idx]
@@ -26,6 +27,40 @@ export default defineConfig({
         }
         return defaultFence(tokens, idx, options, env, self)
       }
+
+      // 2. 将 - [ ] / - [x] 任务列表转为可点击且本地持久化保存的交互式复选框
+      md.core.ruler.after('inline', 'interactive_task_list', (state) => {
+        const tokens = state.tokens
+        let taskIdx = 0
+        for (let i = 2; i < tokens.length; i++) {
+          const token = tokens[i]
+          if (
+            token.type === 'inline' &&
+            tokens[i - 1]?.type === 'paragraph_open' &&
+            tokens[i - 2]?.type === 'list_item_open' &&
+            token.children?.length
+          ) {
+            const first = token.children[0]
+            if (first.type === 'text') {
+              const match = first.content.match(/^\[([ xX])\]\s+/)
+              if (match) {
+                const defaultChecked = match[1].toLowerCase() === 'x'
+                first.content = first.content.slice(match[0].length)
+                tokens[i - 2].attrJoin('class', 'task-list-item')
+                for (let j = i - 3; j >= 0; j--) {
+                  if (tokens[j].type === 'bullet_list_open' && tokens[j].level === tokens[i - 2].level - 1) {
+                    tokens[j].attrJoin('class', 'task-list')
+                    break
+                  }
+                }
+                const checkToken = new state.Token('html_inline', '', 0)
+                checkToken.content = `<TaskCheck :idx="${taskIdx++}" :default-checked="${defaultChecked}" />`
+                token.children.unshift(checkToken)
+              }
+            }
+          }
+        }
+      })
     },
     container: {
       tipLabel: '提示',

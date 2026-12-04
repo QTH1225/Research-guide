@@ -1,11 +1,12 @@
 <script setup lang="ts">
-import { onMounted, ref, watch } from 'vue'
+import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useData } from 'vitepress'
 
 const props = defineProps<{ code: string }>()
 const { isDark } = useData()
 const svg = ref('')
 const error = ref('')
+const zoomed = ref(false)
 
 // 全局串行队列，避免同页多张图并行调用 mermaid.initialize / render 产生竞态
 const globalKey = '__rg_mermaid_queue__'
@@ -33,15 +34,15 @@ async function renderDiagram() {
         flowchart: {
           htmlLabels: true,
           padding: 14,
-          nodeSpacing: 36,
-          rankSpacing: 44,
+          nodeSpacing: 28,
+          rankSpacing: 36,
           useMaxWidth: true,
         },
         theme: 'base',
         themeVariables: dark
           ? {
               darkMode: true,
-              fontSize: '14px',
+              fontSize: '15px',
               background: '#0a0a0a',
               primaryColor: '#0f2321',
               primaryTextColor: '#f4f4f5',
@@ -72,7 +73,7 @@ async function renderDiagram() {
             }
           : {
               darkMode: false,
-              fontSize: '14px',
+              fontSize: '15px',
               background: '#ffffff',
               primaryColor: '#ecfdf5',
               primaryTextColor: '#134e4a',
@@ -112,12 +113,31 @@ async function renderDiagram() {
   })
 }
 
-onMounted(renderDiagram)
+function onKeydown(e: KeyboardEvent) {
+  if (e.key === 'Escape') zoomed.value = false
+}
+
+onMounted(() => {
+  renderDiagram()
+  window.addEventListener('keydown', onKeydown)
+})
+onBeforeUnmount(() => {
+  if (typeof window !== 'undefined') window.removeEventListener('keydown', onKeydown)
+})
 watch([isDark, () => props.code], renderDiagram)
 </script>
 
 <template>
-  <figure class="mermaid-box">
+  <figure class="mermaid-box" :class="{ zoomed }">
+    <button
+      v-if="svg"
+      type="button"
+      class="mermaid-zoom-btn"
+      :aria-label="zoomed ? '退出放大' : '放大查看示意图'"
+      @click="zoomed = !zoomed"
+    >
+      {{ zoomed ? '关闭 ✕' : '放大查看' }}
+    </button>
     <div v-if="svg" class="mermaid-svg" v-html="svg" />
     <pre v-else-if="error" class="mermaid-err">示意图渲染失败：{{ error }}</pre>
     <div v-else class="mermaid-loading">示意图加载中…</div>

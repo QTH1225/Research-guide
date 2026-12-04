@@ -94,8 +94,9 @@
 
 /* Mermaid 矢量示意图容器 */
 .mermaid-box {
+  position: relative;
   margin: 20px 0;
-  padding: 18px 16px;
+  padding: 36px 16px 18px;
   border-radius: 12px;
   border: 1px solid var(--vp-c-divider);
   background: var(--vp-c-bg-elv);
@@ -104,6 +105,55 @@
 .dark .mermaid-box {
   background: #0a0a0a;
 }
+.mermaid-zoom-btn {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  z-index: 2;
+  padding: 3px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+  line-height: 1.4;
+  cursor: pointer;
+  opacity: 0.75;
+  transition: opacity .15s, border-color .15s, color .15s;
+}
+.mermaid-box:hover .mermaid-zoom-btn,
+.mermaid-box.zoomed .mermaid-zoom-btn { opacity: 1; }
+.mermaid-zoom-btn:hover { border-color: var(--vp-c-brand-2); color: var(--vp-c-brand-1); }
+
+.mermaid-box.zoomed {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  margin: 0;
+  border-radius: 0;
+  border: none;
+  padding: 56px 24px 24px;
+  display: grid;
+  place-items: center;
+  overflow: auto;
+  background: color-mix(in srgb, var(--vp-c-bg) 96%, transparent);
+  backdrop-filter: blur(6px);
+}
+.mermaid-box.zoomed .mermaid-zoom-btn {
+  position: fixed;
+  top: 16px;
+  right: 20px;
+  padding: 6px 14px;
+  font-size: 13px;
+}
+.mermaid-box.zoomed .mermaid-svg {
+  width: min(94vw, 1280px);
+}
+.mermaid-box.zoomed .mermaid-svg svg {
+  width: 100%;
+  max-height: 82vh;
+}
+
 .mermaid-svg {
   display: flex;
   justify-content: center;
@@ -133,6 +183,59 @@
   font-size: 13px;
   color: var(--vp-c-danger-1);
   white-space: pre-wrap;
+}
+
+/* 交互式自查清单（可点击勾选，自动保存本地） */
+.vp-doc ul.task-list {
+  list-style: none !important;
+  padding-left: 0 !important;
+  margin: 10px 0 !important;
+}
+.vp-doc li.task-list-item {
+  position: relative;
+  padding-left: 28px;
+  margin-top: 8px !important;
+  transition: color .15s, opacity .15s;
+}
+.vp-doc li.task-list-item > p {
+  margin: 0 !important;
+}
+.task-checkbox {
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  border-radius: 5px;
+  border: 1.5px solid var(--vp-c-text-3);
+  background: var(--vp-c-bg-elv);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background .15s, border-color .15s;
+}
+.task-checkbox:hover {
+  border-color: var(--vp-c-brand-1);
+}
+.task-checkbox:checked {
+  background: var(--rg-done);
+  border-color: var(--rg-done);
+}
+.task-checkbox:checked::after {
+  content: '';
+  width: 5px;
+  height: 9px;
+  border: solid var(--vp-c-bg);
+  border-width: 0 2.2px 2.2px 0;
+  transform: rotate(45deg) translate(-0.5px, -1px);
+}
+.vp-doc li.task-list-item:has(.task-checkbox:checked) {
+  color: var(--vp-c-text-3);
+  text-decoration: line-through;
+  text-decoration-color: var(--vp-c-text-3);
 }
 
 /* ---------- 章节页头尾 ---------- */
