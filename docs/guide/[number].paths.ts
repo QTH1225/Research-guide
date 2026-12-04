@@ -1,5 +1,5 @@
-import { legacyNumbers } from '../.vitepress/legacy-lessons'
+import { lessons } from '../.vitepress/guide'
 
 export default {
-  paths: () => legacyNumbers.map(number => ({ params: { number } })),
+  paths: () => lessons.map(lesson => ({ params: { number: lesson.id } })),
 }

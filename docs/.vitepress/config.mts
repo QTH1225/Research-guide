@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto'
 import { defineConfig } from 'vitepress'
-import { stages, stageLessons } from './guide'
+import { lessons, stages, stageLessons } from './guide'
 
 // GitHub Actions 部署时由 configure-pages 传入仓库路径（如 /Research-guide/）
 const base = process.env.BASE_PATH ? process.env.BASE_PATH.replace(/\/?$/, '/') : '/'
@@ -16,6 +16,17 @@ export default defineConfig({
     ['link', { rel: 'icon', href: `${base}favicon.svg`, type: 'image/svg+xml' }],
     ['meta', { name: 'theme-color', content: '#0f766e' }],
   ],
+  transformHead({ pageData }) {
+    const number = pageData.params?.number
+    if (typeof number !== 'string') return
+    const lesson = lessons.find(item => item.id === number)
+    if (!lesson) return
+    const target = `${base}${lesson.link.replace(/^\//, '')}`
+    return [
+      ['meta', { 'http-equiv': 'refresh', content: `0; url=${target}` }],
+      ['link', { rel: 'canonical', href: target }],
+    ]
+  },
   markdown: {
     math: true,
     config(md) {

@@ -3,12 +3,11 @@
 import { computed, onMounted, ref } from 'vue'
 import { withBase } from 'vitepress'
 import { stages, lessons } from '../../guide'
-import { legacyLessons } from '../../legacy-lessons'
 import { useProgress } from '../progress'
 import { useI18n } from '../i18n'
 
 const t = useI18n()
-const { state, isDone, resolve } = useProgress()
+const { state, isDone } = useProgress()
 const query = ref('')
 const mounted = ref(false)
 onMounted(() => (mounted.value = true))
@@ -41,19 +40,6 @@ const next = computed(() => lessons.find(l => !isDone(l.key)))
       </div>
       <input v-model="query" type="search" :placeholder="t.search" :aria-label="t.search">
     </div>
-    <details v-if="mounted && state.pending.length" class="legacy-progress">
-      <summary>确认旧版打卡（{{ state.pending.length }} 项）</summary>
-      <p>这些编号曾用于不同主题。请为每条打卡选择你读过的章节。</p>
-      <fieldset v-for="number in state.pending" :key="number">
-        <legend>原第 {{ number }} 节</legend>
-        <button
-          v-for="lesson in legacyLessons(number)"
-          :key="lesson.key"
-          type="button"
-          @click="resolve(number, lesson.key)"
-        >{{ lesson.title }}</button>
-      </fieldset>
-    </details>
     <section v-for="g in groups" :key="g.stage.index" class="grid-stage">
       <h3>
         <span class="stage-badge">{{ g.stage.badge }}</span>
@@ -82,21 +68,3 @@ const next = computed(() => lessons.find(l => !isDone(l.key)))
     <p v-if="!groups.length" class="grid-empty">{{ t.empty }}</p>
   </div>
 </template>
-
-<style scoped>
-.legacy-progress {
-  margin-block: 12px 20px;
-}
-.legacy-progress summary {
-  cursor: pointer;
-}
-.legacy-progress fieldset {
-  margin-block: 8px;
-}
-.legacy-progress button {
-  margin: 4px 8px 4px 0;
-  padding: 4px 10px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 6px;
-}
-</style>
