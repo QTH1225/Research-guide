@@ -17,6 +17,16 @@ export default defineConfig({
   ],
   markdown: {
     math: true,
+    config(md) {
+      const defaultFence = md.renderer.rules.fence!
+      md.renderer.rules.fence = (tokens, idx, options, env, self) => {
+        const token = tokens[idx]
+        if (token.info.trim().toLowerCase() === 'mermaid') {
+          return `<Mermaid code="${encodeURIComponent(token.content)}" />`
+        }
+        return defaultFence(tokens, idx, options, env, self)
+      }
+    },
     container: {
       tipLabel: '提示',
       warningLabel: '注意',

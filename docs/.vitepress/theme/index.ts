@@ -5,6 +5,7 @@ import AuthorCard from './components/AuthorCard.vue'
 import DocLicense from './components/DocLicense.vue'
 import GuideGrid from './components/GuideGrid.vue'
 import GuideMeta from './components/GuideMeta.vue'
+import Mermaid from './components/Mermaid.vue'
 import './style.css'
 
 export default {
@@ -17,5 +18,6 @@ export default {
   }),
   enhanceApp({ app }) {
     app.component('GuideGrid', GuideGrid)
+    app.component('Mermaid', Mermaid)
   },
 } satisfies Theme

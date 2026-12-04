@@ -92,6 +92,49 @@
 }
 .vp-doc .custom-block.details summary { color: var(--vp-c-text-1); }
 
+/* Mermaid 矢量示意图容器 */
+.mermaid-box {
+  margin: 20px 0;
+  padding: 18px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-elv);
+  overflow-x: auto;
+}
+.dark .mermaid-box {
+  background: #0a0a0a;
+}
+.mermaid-svg {
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+.mermaid-svg svg {
+  max-width: 100%;
+  height: auto;
+}
+.mermaid-svg p,
+.mermaid-svg span,
+.mermaid-svg div {
+  margin: 0 !important;
+  line-height: 1.45 !important;
+}
+.mermaid-svg foreignObject {
+  overflow: visible;
+}
+.mermaid-loading {
+  text-align: center;
+  font-size: 13px;
+  color: var(--vp-c-text-3);
+  padding: 20px 0;
+}
+.mermaid-err {
+  margin: 0;
+  font-size: 13px;
+  color: var(--vp-c-danger-1);
+  white-space: pre-wrap;
+}
+
 /* ---------- 章节页头尾 ---------- */
 .guide-meta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; font-size: 14px; }
 .guide-meta .crumb { color: var(--vp-c-brand-1); font-weight: 600; }
