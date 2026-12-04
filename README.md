@@ -85,7 +85,8 @@ Research-guide/
 │  ├─ about.md                  关于作者
 │  ├─ guide/
 │  │  ├─ index.md               完整阶段目录与进度统计页
-│  │  └─ 01.md … 27.md          6 个阶段共 27 节正文
+│  │  ├─ <key>.md               6 个阶段共 27 节正文，文件名使用稳定主题标识
+│  │  └─ [number].md            旧数字链接兼容入口
 │  ├─ public/
 │  │  ├─ favicon.svg            站点图标与导航栏 Logo
 │  │  ├─ avatar-github.jpg      GitHub 本地内置头像

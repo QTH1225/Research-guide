@@ -1,5 +1,5 @@
 ---
-lesson: 16
+lesson: paper-reading
 ---
 
 # 论文精读与基线复现
@@ -86,5 +86,5 @@ for step in range(200):
 
 ## 延伸资源
 
-- [文献管理与笔记工作流（下一节）](/guide/17)
-- [实用编程：调试与测试](/guide/13)
+- [文献管理与笔记工作流（下一节）](/guide/reference-management)
+- [实用编程：调试与测试](/guide/debugging)

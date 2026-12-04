@@ -1,50 +1,29 @@
 <script setup lang="ts">
-import { computed, onMounted, reactive, ref, watch } from 'vue'
-import { useRoute } from 'vitepress'
+import { computed, onMounted, ref } from 'vue'
+import { useData } from 'vitepress'
+import { isChecked, loadChecks, setChecked } from '../task-progress'
 
 const props = defineProps<{
+  taskKey: string
   idx: number
   defaultChecked?: boolean
 }>()
 
-// 所有页面的自查清单勾选状态统一保存在浏览器 localStorage
-const STORAGE_KEY = 'research-guide-checks'
-const store = reactive<Record<string, boolean>>({})
-let initialized = false
-
-function ensureLoaded() {
-  if (initialized || typeof window === 'undefined') return
-  initialized = true
-  try {
-    const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')
-    if (raw && typeof raw === 'object') Object.assign(store, raw)
-  } catch {}
-  watch(
-    () => ({ ...store }),
-    val => {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(val)) } catch {}
-    },
-    { deep: true },
-  )
-}
-
-const route = useRoute()
+const { page, site } = useData()
 const mounted = ref(false)
 onMounted(() => {
-  ensureLoaded()
+  loadChecks(site.value.base)
   mounted.value = true
 })
 
-const itemKey = computed(() => `${route.path}#${props.idx}`)
-const checked = computed(() => {
-  if (!mounted.value) return !!props.defaultChecked
-  return itemKey.value in store ? !!store[itemKey.value] : !!props.defaultChecked
-})
+const itemKey = computed(() => `${page.value.relativePath}#${props.taskKey}`)
+const checked = computed(() => mounted.value
+  ? isChecked(itemKey.value, !!props.defaultChecked)
+  : !!props.defaultChecked)
 
 function onToggle(e: Event) {
-  ensureLoaded()
   const input = e.target as HTMLInputElement
-  store[itemKey.value] = input.checked
+  setChecked(site.value.base, itemKey.value, input.checked)
 }
 </script>
 

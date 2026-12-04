@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: 从阶段 0 开始
-      link: /guide/01
+      link: /guide/getting-started
     - theme: alt
       text: 高频命令速查
       link: /cheatsheet

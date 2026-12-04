@@ -12,12 +12,12 @@ aside: false
 
 不必每节都从头逐字啃完，建议根据自己当前的阶段按需切入：
 
-| 你目前的状态 | 建议优先阅读的章节 | 可以先略读的内容 |
+| 你目前的状态 | 从这里开始 | 读完先做一件事 |
 |---|---|---|
-| **纯萌新（大一/大二刚接触计算机与科研）** | 阶段 0（`01–03`）→ 阶段 1（`04–08`）→ `09`、`10`、`18–19` | 超算容器集群与论文投稿细节可先跳过 |
-| **准备进组 / 研一新生** | `02–03` → `06–14`（命令行、Linux、网络、Git/Gitee、SSH、Docker、复现）→ 阶段 3（`15–17`） | 硬件购机基础可按需浏览 |
-| **已有开发基础，刚转向学术研究** | 阶段 3（`15–17`）→ 阶段 4（`18–23`）→ `12`、`14`、`25–27` | 命令行与 Git 基础直接当作查漏补缺 |
-| **正在写论文 / 准备投稿** | `17`（Zotero/BibTeX）→ `19–23`（Word、LaTeX、统计检验、绘图、投稿审稿）→ `26–27` | 按问题直接在顶部搜索框查关键词 |
+| **刚接触计算机与科研** | [导论](/guide/getting-started) → [命令行](/guide/shell) → [编辑器](/guide/editors) → [Git](/guide/git) | 建好科研目录，为一个小项目提交首个 Git 版本。 |
+| **准备进组或刚读研** | [高效提问](/guide/academic-communication) → [SSH](/guide/ssh) → [容器](/guide/containers) → [实验复现](/guide/reproducibility) | 在课题组允许的环境里跑一次最小实验，留下配置、日志和结果。 |
+| **已有开发基础，刚转向学术研究** | [学术检索](/guide/literature-search) → [论文精读](/guide/paper-reading) → [文献管理](/guide/reference-management) → [科研记录](/guide/research-notebook) | 围绕一个研究问题整理一张文献对比表，记录一项可验证的差异。 |
+| **正在写论文或准备投稿** | [文献管理](/guide/reference-management) → [Word](/guide/word)或 [LaTeX](/guide/latex) → [统计](/guide/statistics) → [绘图](/guide/visualization) → [投稿](/guide/submission) | 从原始日志重算一张论文表，再对照投稿清单检查稿件。 |
 
 ## 六个阶段总览
 

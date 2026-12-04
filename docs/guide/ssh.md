@@ -1,5 +1,5 @@
 ---
-lesson: 11
+lesson: ssh
 ---
 
 # SSH 密钥与远程服务器
@@ -127,5 +127,5 @@ scancel <JOB_ID>         # 取消误提交的作业
 
 ## 延伸资源
 
-- [高频命令速查 · SSH 与 tmux](/cheatsheet#5-ssh文件同步与-tmux第-10-节)
+- [高频命令速查 · SSH 与 tmux](/cheatsheet#ssh-tmux)
 - [VS Code Remote-SSH 官方指南](https://code.visualstudio.com/docs/remote/ssh)

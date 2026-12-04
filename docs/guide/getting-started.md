@@ -1,5 +1,5 @@
 ---
-lesson: 1
+lesson: getting-started
 ---
 
 # 导论与学习路线
@@ -39,8 +39,8 @@ flowchart TD
 不同年级和背景不需要从头到尾硬啃，请直接参考[手册使用指南](/start)里的分人群路线表：
 
 - **刚接触计算机与科研的本科生**：按阶段 0 → 阶段 1 → 阶段 2 的顺序边读边敲命令，大约 1–2 周就能配出顺手的开发环境。
-- **即将进组的准研究生**：优先过一遍 [信息检索](/guide/02)、[高效提问](/guide/03) 和阶段 2 的 [Git](/guide/10)、[SSH 服务器](/guide/11) 与 [Docker 容器](/guide/12)，进组第一周就能顺利接手组内服务器和代码库。
-- **已经会写代码、刚开始做调研**：直接从阶段 3（[学术检索](/guide/15)、[论文精读](/guide/16)、[文献管理](/guide/17)）切入，再按需补齐阶段 4 的 [Word](/guide/19)、[LaTeX](/guide/20)、[统计检验](/guide/21) 与[科研绘图](/guide/22)。
+- **即将进组的准研究生**：优先过一遍 [信息检索](/guide/search-and-tools)、[高效提问](/guide/academic-communication) 和阶段 2 的 [Git](/guide/git)、[SSH 服务器](/guide/ssh) 与 [Docker 容器](/guide/containers)，进组第一周就能顺利接手组内服务器和代码库。
+- **已经会写代码、刚开始做调研**：直接从阶段 3（[学术检索](/guide/literature-search)、[论文精读](/guide/paper-reading)、[文献管理](/guide/reference-management)）切入，再按需补齐阶段 4 的 [Word](/guide/word)、[LaTeX](/guide/latex)、[统计检验](/guide/statistics) 与[科研绘图](/guide/visualization)。
 
 ## 3. 科研入门的五个核心习惯
 

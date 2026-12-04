@@ -1,5 +1,5 @@
 ---
-lesson: 24
+lesson: computing-basics
 ---
 
 # 编码、内存与计算效率
@@ -113,4 +113,4 @@ if __name__ == "__main__":
 ## 延伸资源
 
 - [What Every Programmer Should Know About Floating-Point Arithmetic](https://floating-point-gui.de/)
-- [数据存储与实验可复现性](/guide/14)
+- [数据存储与实验可复现性](/guide/reproducibility)

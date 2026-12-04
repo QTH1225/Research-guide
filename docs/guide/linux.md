@@ -1,5 +1,5 @@
 ---
-lesson: 7
+lesson: linux
 ---
 
 # Linux 日常使用与运维
@@ -56,7 +56,7 @@ echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
 source ~/.bashrc
 ```
 
-确需系统级驱动或内核模块（如升级 NVIDIA 驱动、配置 Docker 用户组）时，再按[第 03 节](/guide/03)规范联系服务器管理员。
+确需系统级驱动或内核模块（如升级 NVIDIA 驱动、配置 Docker 用户组）时，再按[第 03 节](/guide/academic-communication)规范联系服务器管理员。
 
 ## 3. 磁盘、内存与进程排查
 
@@ -84,7 +84,7 @@ kill <PID>
 
 ## 4. 归档压缩与软链接（Symlink）
 
-- **打包与解压**：Linux 下最通用的是 `.tar.gz`，见[高频命令速查](/cheatsheet#2-linux-系统与资源排查第-07-节)。
+- **打包与解压**：Linux 下最通用的是 `.tar.gz`，见[高频命令速查](/cheatsheet#linux-resources)。
 - **用软链接省磁盘空间**：不要把几百 GB 的公共数据集复制一份到自己项目目录，直接建一条软链接即可：
 
 ```bash

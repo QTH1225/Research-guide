@@ -12,11 +12,11 @@
 
 ## 二、单节页面模板
 
-章节文件统一存放在 `docs/guide/NN.md`（两位编号），与 `docs/.vitepress/guide.ts` 中的定义一一对应。完成正文编写后，将 frontmatter 中的 `status: outline` 移除即可取消页面顶部的「框架待完善」标识。
+章节文件存放在 `docs/guide/<key>.md`，文件名和 frontmatter 中的 `lesson` 都使用 `docs/.vitepress/guide.ts` 中的稳定标识。编号随目录顺序生成。完成正文编写后，将 frontmatter 中的 `status: outline` 移除即可取消页面顶部的「框架待完善」标识。
 
 ````md
 ---
-lesson: 5
+lesson: shell
 ---
 
 # 命令行与 Shell 入门
@@ -57,8 +57,8 @@ lesson: 5
 
 ## 三、新增或调整章节
 
-1. 在 `docs/.vitepress/guide.ts` 的 `stages` 与 `lessonTitles` 中新增或调整条目。
-2. 在 `docs/guide/` 下按两位编号创建对应 `.md` 文件，并在 frontmatter 中填好 `lesson` 编号。
+1. 在 `docs/.vitepress/guide.ts` 的 `lessonDefs` 中添加条目，给新章节选一个唯一的英文 `key`。调整顺序时保留已有 `key`，按需更新 `stages` 的起始位置。
+2. 在 `docs/guide/` 下创建对应的 `<key>.md`，在 frontmatter 中填写同一个 `lesson` 标识。站内引用使用 `/guide/<key>`，例如 `/guide/shell`。
 3. 运行 `npm run build` 检查是否存在断链或语法错误。
 
 ## 四、排版约定

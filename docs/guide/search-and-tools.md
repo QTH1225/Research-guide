@@ -1,5 +1,5 @@
 ---
-lesson: 2
+lesson: search-and-tools
 ---
 
 # 信息检索与工具善用

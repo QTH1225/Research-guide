@@ -1,5 +1,5 @@
 ---
-lesson: 19
+lesson: word
 ---
 
 # Word 科研长文档排版
@@ -103,7 +103,7 @@ flowchart TD
 ## 7. 文献引用联动与多人返稿协作
 
 - **Zotero Word 插件**：安装 Zotero 时会自动部署 Word 加载项，写作时只需点击「Add/Edit Citation」插入引用，写完后点「Add/Edit Bibliography」自动生成参考文献列表；改投不同期刊时，在「Document Preferences」里一键把 `GB/T 7714-2015` 切换成 `IEEE` 或 `APA`，无需手工重排。
-- **审阅修订与版本控制**：发给导师或合作者前，提醒对方打开「审阅 → 修订」；若同时收到多份返稿或需要清晰追溯每一次大改历史，可搭配[第 10 节](/guide/10)介绍的 [WordGit](https://github.com/QTH1225/WordGit) 在 Word / WPS 侧栏完成版本提交、分支对比与返稿修订合并。
+- **审阅修订与版本控制**：发给导师或合作者前，提醒对方打开「审阅 → 修订」；若同时收到多份返稿或需要清晰追溯每一次大改历史，可搭配[第 10 节](/guide/git)介绍的 [WordGit](https://github.com/QTH1225/WordGit) 在 Word / WPS 侧栏完成版本提交、分支对比与返稿修订合并。
 
 ## 8. 科研 Word 高频快捷键与排坑速查
 
@@ -132,6 +132,6 @@ flowchart TD
 
 ## 延伸资源
 
-- [Markdown 与 Typst（上一节）](/guide/18)
-- [LaTeX 学术论文写作（下一节）](/guide/20)
+- [Markdown 与 Typst（上一节）](/guide/markdown-typst)
+- [LaTeX 学术论文写作（下一节）](/guide/latex)
 - [WordGit（Word / WPS 的 Git 版本与返稿合并插件）](https://github.com/QTH1225/WordGit)

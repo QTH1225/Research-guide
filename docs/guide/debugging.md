@@ -1,5 +1,5 @@
 ---
-lesson: 13
+lesson: debugging
 ---
 
 # 实用编程：调试与测试

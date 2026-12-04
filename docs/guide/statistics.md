@@ -1,5 +1,5 @@
 ---
-lesson: 21
+lesson: statistics
 ---
 
 # 实验数据处理与统计检验
@@ -22,48 +22,76 @@ lesson: 21
 | **交付底线** | 提交或归档前务必执行 **Restart Kernel and Run All Cells** | 接受命令行参数与配置文件，零硬编码路径 |
 
 ::: tip 实用习惯
-探索阶段可以在 Notebook 里把数据清洗和统计逻辑跑通，一旦确定这套指标要进论文主表或正文图，立刻把核心逻辑抽离成 `scripts/analyze_results.py`（输入 `runs/` 日志，直接输出汇总 CSV / LaTeX 表格与统计检验结果），做到“一键重算全部论文数字”。
+可以先在 Notebook 里探索数据。确定要报告哪些指标后，把清洗和汇总逻辑移到脚本里，从 `outputs/runs/` 读取实验日志，让论文里的数字可以重新计算。
 :::
 
 ## 2. 统计检验方法选择决策树
 
-在论文里写“方法 A 显著优于方法 B”之前，必须先根据**组数、样本是否配对、数据是否近似正态**选对检验方法，而不是不管三七二十一全套 Student's $t$ 检验：
+做检验之前，先确定**一条独立观测是什么**，再考虑组数、是否配对和检验的分布假设。下面是常见起点，仍需核对各方法的适用条件。
 
 ```mermaid
 flowchart LR
   Q["显著性检验选型"] --> A["两组配对样本<br/>同基准多种子"]
   Q --> B["两组独立样本<br/>不同实验分组"]
   Q --> C["三组及以上对比<br/>多模型消融"]
-  A --> A1["正态：配对 t 检验<br/>非正态：Wilcoxon"]
-  B --> B1["正态：Welch's t<br/>非正态：Mann-Whitney U"]
-  C --> C1["正态：ANOVA / Friedman<br/>事后检验 + Holm"]
+  A --> A1["差值近似正态：配对 t 检验<br/>差值对称：可考虑 Wilcoxon"]
+  B --> B1["比较均值：可考虑 Welch's t<br/>基于秩比较分布：可考虑 Mann-Whitney U"]
+  C --> C1["独立组：考虑 ANOVA 或 Welch ANOVA<br/>完整配对的秩比较：考虑 Friedman<br/>多项事后比较可用 Holm 校正"]
 ```
 
 两个高频实操提醒：
 
 - **独立样本默认用 Welch's $t$ 检验**：传统 Student's $t$ 检验额外要求两组方差齐性（Homoscedasticity），而 Welch's $t$ 检验（SciPy 中 `equal_var=False`）不依赖这一脆弱假设，即使两组方差恰好相等也几乎没有检验力损失。
-- **小样本（如仅 3–5 个随机种子）慎用正态性检验兜底**：样本量极小时 Shapiro-Wilk 检验本来就很难拒绝正态假设；此时除了汇报 `mean ± std`，更建议同时检查每个种子的配对差值，或增加重复次数（如 5–10 个种子 / K 折交叉验证）再做非参数 Wilcoxon 检验或 Bootstrap 置信区间。
+- **小样本先看逐对结果**。只有 3–5 个独立配对时，正态性检验识别偏离的能力有限。可以先列出每对差值、报告变异情况，再按研究设计增加独立重复。
+- **区分多随机种子和 K 折交叉验证**。固定训练集和测试集、仅改变训练随机种子时，结果反映的是该数据划分下的训练波动。K 折的训练集有重叠，各折得分可能相关，直接把各折当作独立配对观测会低估不确定性。 [Bengio 与 Grandvalet，JMLR 2004](https://www.jmlr.org/papers/v5/grandvalet04a.html)
 
 ## 3. Pandas 批量汇总多随机种子实验日志
 
-科研实验切忌手工把终端打印的数字一个个敲进 Excel——既耗时又极易抄错小数位。假设你的每次实验都按[第 14 节](/guide/14)的约定把结果写进了 `runs/<model>/seed_<k>/metrics.csv`，下面这段脚本可以一键聚合为论文主表：
+把每次运行的日志保存到 `outputs/runs/<model>/seed_<k>/metrics.csv`，与[第 14 节的项目目录](/guide/reproducibility)配套。每行对应一个训练轮次，示例按验证集得分 `val_score` 选择轮次，再读取该轮次记录的测试集 F1。
 
-```python [scripts/summarize_runs.py]
+初次试跑时，在一个空目录里将下列代码保存为 `make_demo_data.py`，运行 `python make_demo_data.py` 生成两份模拟日志。
+
+```python [make_demo_data.py]
+import csv
+from pathlib import Path
+
+for seed, test_f1 in [(1, 0.80), (2, 0.82)]:
+    path = Path(f"outputs/runs/baseline/seed_{seed}/metrics.csv")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("x", encoding="utf-8", newline="") as file:
+        writer = csv.writer(file)
+        writer.writerow(["val_score", "test_f1"])
+        writer.writerows([(0.72, 0.75), (0.81, test_f1), (0.78, 0.79)])
+```
+
+安装依赖（`python -m pip install pandas`），把汇总代码保存为 `summarize_runs.py`，在同一目录运行 `python summarize_runs.py`。输出文件会自动写入 `results/main_table.csv`，样例中 `baseline` 的 `n` 为 2，F1 为 `0.810 ± 0.014`。
+
+```python [summarize_runs.py]
 from pathlib import Path
 import pandas as pd
 
+runs_dir = Path("outputs/runs")
+paths = sorted(runs_dir.glob("*/seed_*/metrics.csv"))
+if not paths:
+    raise SystemExit(f"没有找到 {runs_dir}/<model>/seed_<k>/metrics.csv")
+
 rows = []
-for csv_path in sorted(Path("runs").glob("*/*/metrics.csv")):
-    model_name = csv_path.parents[1].name
-    seed_name = csv_path.parent.name
-    df = pd.read_csv(csv_path)
-    # 取最后一行（或验证集最优 epoch 对应的测试指标）
-    best = df.loc[df["val_score"].idxmax()]
+for csv_path in paths:
+    try:
+        df = pd.read_csv(csv_path, usecols=["val_score", "test_f1"])
+        val_scores = pd.to_numeric(df["val_score"], errors="raise")
+        val_scores = val_scores[val_scores.between(-float("inf"), float("inf"), inclusive="neither")]
+        if val_scores.empty:
+            raise ValueError("没有有效的验证集得分")
+        test_f1 = float(df.at[val_scores.idxmax(), "test_f1"])
+        if not 0 <= test_f1 <= 1:
+            raise ValueError("最佳验证轮次的 test_f1 必须在 [0, 1] 内")
+    except ValueError as error:
+        raise SystemExit(f"{csv_path}: {error}") from error
+
     rows.append({
-        "model": model_name,
-        "seed": seed_name,
-        "test_f1": float(best["test_f1"]),
-        "test_mae": float(best["test_mae"]),
+        "model": csv_path.parents[1].name,
+        "test_f1": test_f1,
     })
 
 raw = pd.DataFrame(rows)
@@ -80,22 +108,26 @@ summary = (
     .reset_index()
 )
 summary["paper_cell"] = summary.apply(
-    lambda r: f"{r['mean']:.3f} ± {r['std']:.3f}", axis=1
+    lambda row: f"{row['mean']:.3f} ± {row['std']:.3f}"
+    if row["n"] > 1 else f"{row['mean']:.3f}",
+    axis=1,
 )
 
 print(summary[["model", "n", "paper_cell", "median", "iqr"]].to_string(index=False))
-summary.to_csv("results/main_table.csv", index=False)
+output_path = Path("results/main_table.csv")
+output_path.parent.mkdir(parents=True, exist_ok=True)
+summary.to_csv(output_path, index=False)
 ```
 
 ## 4. 用 SciPy 做显著性检验与效应量计算
 
-除了报告 $p$ 值，现代审稿规范越来越强调同时给出**效应量**（Effect Size，如 Cohen's $d$）和**置信区间**（95% CI），说明提升不仅“统计上非偶然”，而且在幅度和工程意义上真正可观：
+除了 $p$ 值，还可以报告差值、**效应量**和**置信区间**，让读者判断变化有多大、估计有多精确。下面用同一数据划分下的 10 对模拟训练结果演示。实际分析应按研究设计预先选定主检验。
 
 ```python [scripts/stat_tests.py]
 import numpy as np
 from scipy import stats
 
-# 例：同一基准下 10 个固定随机种子（或 10 折交叉验证）的配对结果
+# 同一数据划分下，两种方法使用相同的 10 个训练种子
 baseline = np.array([0.812, 0.805, 0.819, 0.808, 0.815, 0.810, 0.804, 0.817, 0.811, 0.809])
 proposed = np.array([0.834, 0.828, 0.841, 0.826, 0.839, 0.831, 0.825, 0.838, 0.833, 0.830])
 diff = proposed - baseline
@@ -120,7 +152,7 @@ print(f"Shapiro p={p_norm:.4f} | 配对 t 检验 p={p_ttest:.4e} | Wilcoxon p={p
 print(f"效应量 Cohen's dz = {cohen_dz:.2f}")
 ```
 
-当你在同一个表格里同时对**多个基线方法或多组指标**做两两比较时，必须做**多重比较校正**（如 Holm-Bonferroni），防止假阳性膨胀：
+当多项检验共同支撑同一项研究结论时，应预先定义这组检验，并按需要做**多重比较校正**。下面演示 Holm-Bonferroni 校正。
 
 ```python
 import numpy as np
@@ -152,7 +184,7 @@ print("校正后 p 值:", [round(p, 4) for p in holm_bonferroni(raw_p)])
 | **混淆“统计显著”与“实际有效”** | 样本量极大时，0.01% 的微弱变化也能算出 $p < 0.001$，但毫无工程价值 | 同时汇报 $p$ 值、绝对/相对提升幅度、95% 置信区间或效应量（Cohen's $d$） |
 | **事后悄悄剔除“不好看”的离群点** | 选择性删数据属于严重的学术不端倾向（p-hacking / cherry-picking） | 离群值判定标准必须事先确定（如传感器故障记录或 IQR 规则），并在正文/附录透明说明 |
 
-汇总好经得起推敲的统计指标后，下一节我们就可以在[第 22 节 科研绘图与数据可视化](/guide/22)里把分布特征、误差棒和显著性标注清晰地画出来。
+汇总好经得起推敲的统计指标后，下一节我们就可以在[第 22 节 科研绘图与数据可视化](/guide/visualization)里把分布特征、误差棒和显著性标注清晰地画出来。
 
 ::: details 自查清单
 - [ ] 我的正式论文表格数字由脚本一键从原始实验日志汇总生成，不靠手工抄写

@@ -13,12 +13,9 @@ const { isDone, toggle } = useProgress()
 const mounted = ref(false)
 onMounted(() => (mounted.value = true))
 
-const lesson = computed(() => {
-  const n = Number(frontmatter.value.lesson)
-  return n ? lessons[n - 1] : undefined
-})
+const lesson = computed(() => lessons.find(lesson => lesson.key === frontmatter.value.lesson))
 const isDraft = computed(() => frontmatter.value.status === 'outline')
-const done = computed(() => mounted.value && !!lesson.value && isDone(lesson.value.id))
+const done = computed(() => mounted.value && !!lesson.value && isDone(lesson.value.key))
 </script>
 
 <template>
@@ -28,7 +25,7 @@ const done = computed(() => mounted.value && !!lesson.value && isDone(lesson.val
     <span v-if="done" class="done-badge">{{ t.done }}</span>
   </div>
   <div v-if="lesson && props.position === 'bottom'" class="guide-finish">
-    <button type="button" class="finish-button" :class="{ done }" @click="toggle(lesson.id)">
+    <button type="button" class="finish-button" :class="{ done }" @click="toggle(lesson.key)">
       {{ done ? t.markedDone : t.markDone }}
     </button>
   </div>

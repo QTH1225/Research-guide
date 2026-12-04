@@ -1,5 +1,5 @@
 ---
-lesson: 23
+lesson: submission
 ---
 
 # 论文投稿、审稿与展示
@@ -87,4 +87,4 @@ latexmk -pdf diff.tex
 ## 延伸资源
 
 - [latexdiff 官方说明（自动对比两个 `.tex` 版本差异）](https://ctan.org/pkg/latexdiff)
-- [开源发布与学术诚信规范](/guide/26)
+- [开源发布与学术诚信规范](/guide/open-research)

@@ -1,5 +1,5 @@
 ---
-lesson: 12
+lesson: containers
 ---
 
 # Docker 与容器化科研
@@ -12,7 +12,7 @@ lesson: 12
 
 ## 1. 为什么虚拟环境有时还不够？
 
-[第 09 节](/guide/09)介绍的 `uv` 与 `Conda` 已经能解决大多数纯 Python 依赖隔离问题。但科研代码一旦涉及底层 C/C++ 编译链、特定版本的 CUDA / cuDNN、ROS、OpenFOAM 或年代较久的论文开源仓库，只靠 Python 虚拟环境就会频频撞上宿主机 `glibc`、GCC 版本或系统动态库冲突。
+[第 09 节](/guide/editors)介绍的 `uv` 与 `Conda` 已经能解决大多数纯 Python 依赖隔离问题。但科研代码一旦涉及底层 C/C++ 编译链、特定版本的 CUDA / cuDNN、ROS、OpenFOAM 或年代较久的论文开源仓库，只靠 Python 虚拟环境就会频频撞上宿主机 `glibc`、GCC 版本或系统动态库冲突。
 
 四种常见环境隔离方案的定位对比：
 
@@ -163,7 +163,7 @@ Docker 按行构建并缓存每一层。如果把 `COPY . .` 写在前面，你�
 
 学校超算中心（HPC）和多人共享计算集群几乎都**禁用 Docker**——因为 Docker 守护进程默认具备宿主机 `root` 权限，只要允许普通用户直接运行 `docker run`，用户就能挂载宿主机 `/etc` 轻松提权。
 
-学术界超算的标准解法是 **Apptainer**（原名 **Singularity**）：无需 root 权限、天然兼容 Docker 镜像，并且把整个容器封装成一个**单个 `.sif` 文件**，可以直接丢进 [第 11 节](/guide/11) 的 Slurm 队列里跑：
+学术界超算的标准解法是 **Apptainer**（原名 **Singularity**）：无需 root 权限、天然兼容 Docker 镜像，并且把整个容器封装成一个**单个 `.sif` 文件**，可以直接丢进 [第 11 节](/guide/ssh) 的 Slurm 队列里跑：
 
 ```bash
 # 1. 直接把 Docker Hub / GHCR 上的镜像拉取并转换为单文件 .sif

@@ -1,5 +1,5 @@
 ---
-lesson: 20
+lesson: latex
 ---
 
 # LaTeX 学术论文写作

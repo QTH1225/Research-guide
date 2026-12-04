@@ -1,5 +1,5 @@
 ---
-lesson: 26
+lesson: open-research
 ---
 
 # 开源发布与学术诚信规范

@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { defineConfig } from 'vitepress'
 import { stages, stageLessons } from './guide'
 
@@ -31,6 +32,7 @@ export default defineConfig({
       // 2. 将 - [ ] / - [x] 任务列表转为可点击且本地持久化保存的交互式复选框
       md.core.ruler.after('inline', 'interactive_task_list', (state) => {
         const tokens = state.tokens
+        const taskKeys = new Map<string, number>()
         let taskIdx = 0
         for (let i = 2; i < tokens.length; i++) {
           const token = tokens[i]
@@ -45,6 +47,12 @@ export default defineConfig({
               const match = first.content.match(/^\[([ xX])\]\s+/)
               if (match) {
                 const defaultChecked = match[1].toLowerCase() === 'x'
+                // 站内链接的地址变化不会改变自查项的含义。
+                const text = token.content.slice(match[0].length).replace(/\]\(\/[^)\s]+\)/g, ']()').trim()
+                const hash = createHash('sha256').update(text).digest('hex').slice(0, 20)
+                const count = taskKeys.get(hash) ?? 0
+                taskKeys.set(hash, count + 1)
+                const key = count ? `${hash}-${count}` : hash
                 first.content = first.content.slice(match[0].length)
                 tokens[i - 2].attrJoin('class', 'task-list-item')
                 for (let j = i - 3; j >= 0; j--) {
@@ -54,7 +62,7 @@ export default defineConfig({
                   }
                 }
                 const checkToken = new state.Token('html_inline', '', 0)
-                checkToken.content = `<TaskCheck :idx="${taskIdx++}" :default-checked="${defaultChecked}" />`
+                checkToken.content = `<TaskCheck task-key="${key}" :idx="${taskIdx++}" :default-checked="${defaultChecked}" />`
                 token.children.unshift(checkToken)
               }
             }

@@ -1,5 +1,5 @@
 ---
-lesson: 8
+lesson: research-network
 ---
 
 # 科研网络与校内外访问
@@ -48,7 +48,7 @@ flowchart TD
 
 | 地址写法 | 含义 | 可访问范围 | 安全建议 |
 | --- | --- | --- | --- |
-| `127.0.0.1` / `localhost` | 本机回环地址 | **仅本机可见** | **默认首选**，远程访问统一走 [SSH 端口转发](/guide/11) |
+| `127.0.0.1` / `localhost` | 本机回环地址 | **仅本机可见** | **默认首选**，远程访问统一走 [SSH 端口转发](/guide/ssh) |
 | `10.x` / `172.16–31.x` / `192.168.x` | 私有局域网 IP | 同局域网 / 校园内网设备 | 仅在受控内网且开启强口令认证时使用 |
 | `0.0.0.0` | 监听本机全部网卡 | 同网段甚至公网（视防火墙策略） | **极度危险**，切忌无密码直接暴露交互服务 |
 
@@ -114,7 +114,7 @@ Get-NetTCPConnection -LocalPort 8888 | Select-Object LocalAddress, LocalPort, St
 
 ### 5.1 优先配国内镜像源（最稳、免折腾）
 
-下载 Python 包、Conda 环境、Linux 软件包与 Hugging Face 开源模型，优先使用高校镜像源（具体配置见[第 05 节](/guide/05)和[第 09 节](/guide/09)），速度和稳定性通常远胜代理链路：
+下载 Python 包、Conda 环境、Linux 软件包与 Hugging Face 开源模型，优先使用高校镜像源（具体配置见[第 05 节](/guide/operating-systems)和[第 09 节](/guide/editors)），速度和稳定性通常远胜代理链路：
 
 ```bash
 # uv / pip 国内镜像（清华源）

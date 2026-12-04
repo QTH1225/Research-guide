@@ -1,5 +1,5 @@
 ---
-lesson: 5
+lesson: operating-systems
 ---
 
 # 操作系统与基础环境配置

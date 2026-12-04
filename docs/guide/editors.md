@@ -1,5 +1,5 @@
 ---
-lesson: 9
+lesson: editors
 ---
 
 # 编辑器与编程环境管理

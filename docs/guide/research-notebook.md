@@ -1,5 +1,5 @@
 ---
-lesson: 25
+lesson: research-notebook
 ---
 
 # 课题拆解与长期实验记录
@@ -87,4 +87,4 @@ latexmk -xelatex main.tex
 ## 延伸资源
 
 - [Research-Diary-Template（作者维护的中文 LaTeX 科研日记模板）](https://github.com/QTH1225/Research-Diary-Template)
-- [高效提问与学术沟通](/guide/03)
+- [高效提问与学术沟通](/guide/academic-communication)

@@ -1,5 +1,5 @@
 ---
-lesson: 10
+lesson: git
 ---
 
 # Git、GitHub 与 Gitee
@@ -155,7 +155,7 @@ flowchart TD
    git tag -a v1.0-submitted -m "Initial submission version"
    git push origin v1.0-submitted
    ```
-2. **GitHub Pages（免费静态托管）**：配合 VitePress、Quartz、Hugo 或纯 HTML，直接免费部署你的[个人学术主页](/guide/27)、论文 Project Page 或课题组手册。
+2. **GitHub Pages（免费静态托管）**：配合 VitePress、Quartz、Hugo 或纯 HTML，直接免费部署你的[个人学术主页](/guide/academic-homepage)、论文 Project Page 或课题组手册。
 3. **GitHub Actions（自动化流水线）**：在 `.github/workflows/` 放一份 YAML 配置，每次 `git push` 自动运行 `pytest` 单元测试或自动构建部署文档网站。
 4. **GitHub Education 学生包（强烈建议申请！）**：用高校 `.edu.cn` 邮箱或学生证在 [education.github.com](https://education.github.com/pack) 认证，在校期间可免费使用 GitHub Pro、Copilot、多款开发者工具与域名/云服务额度。
 

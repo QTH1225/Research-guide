@@ -1,5 +1,5 @@
 ---
-lesson: 18
+lesson: markdown-typst
 ---
 
 # Markdown 与 Typst
@@ -99,8 +99,8 @@ pandoc draft.md -o draft.docx --reference-doc=template.docx
 |---|---|---|
 | 笔记、实验日志、项目文档、个人博客 | **Markdown** | 生态最广、轻量、Git 与 AI 协作最友好 |
 | 课程报告、组会文档、简历、非指定模板技术报告 | **Typst** | 排版精致、实时预览、学习曲线远低于 LaTeX |
-| 毕业论文（学校给 Word 模板）、基金申报书、中文合作稿 | **Word**（[第 19 节](/guide/19)） | 尊重既有审批与修订工作流，配齐样式与 WordGit 同样高效 |
-| 国际会议/期刊论文投稿、学位论文（学校给 TeX 模板） | **LaTeX**（[第 20 节](/guide/20)） | 出版机构官方模板标准，公式与交叉引用最稳固 |
+| 毕业论文（学校给 Word 模板）、基金申报书、中文合作稿 | **Word**（[第 19 节](/guide/word)） | 尊重既有审批与修订工作流，配齐样式与 WordGit 同样高效 |
+| 国际会议/期刊论文投稿、学位论文（学校给 TeX 模板） | **LaTeX**（[第 20 节](/guide/latex)） | 出版机构官方模板标准，公式与交叉引用最稳固 |
 
 ::: details 自查清单
 - [ ] 能规范写出包含表格、带语言标识代码块、相对路径图片与数学公式的 Markdown 文档

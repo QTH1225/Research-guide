@@ -1,5 +1,5 @@
 ---
-lesson: 6
+lesson: shell
 ---
 
 # 命令行：Shell、PowerShell 与 CMD

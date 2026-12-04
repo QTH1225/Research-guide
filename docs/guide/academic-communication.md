@@ -1,5 +1,5 @@
 ---
-lesson: 3
+lesson: academic-communication
 ---
 
 # 高效提问与学术沟通

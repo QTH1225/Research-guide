@@ -1,5 +1,5 @@
 ---
-lesson: 4
+lesson: hardware
 ---
 
 # 硬件认知与主机选配
@@ -82,5 +82,5 @@ system_profiler SPHardwareDataType SPDisplaysDataType SPPowerDataType | head -n 
 
 ## 延伸资源
 
-- [操作系统与基础环境配置（下一节）](/guide/05)
-- [SSH 密钥与远程服务器](/guide/11)
+- [操作系统与基础环境配置（下一节）](/guide/operating-systems)
+- [SSH 密钥与远程服务器](/guide/ssh)
