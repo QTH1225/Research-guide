@@ -49,7 +49,6 @@
 | [WordGit](https://github.com/QTH1225/WordGit) | 为 Word / WPS 的 `.docx` 稿件提供 Git 版本历史、分支对比、返稿审阅合并与远程仓库同步 |
 | [Research-Diary-Template](https://github.com/QTH1225/Research-Diary-Template) | 按「年 / 月 / 周」分级整理的中文科研日记 LaTeX 模板，支持自动目录、时间戳与 BibTeX 引用 |
 | [LaTeX-in-ICM-MCM](https://github.com/QTH1225/LaTeX-in-ICM-MCM) | 多文件拆分的美赛 LaTeX 论文模板库，适合学习规范的论文目录组织与自定义宏写法 |
-| [Yana's Lab（个人博客）](https://tianhao.blog/) | 持续更新的工具折腾记录、科研笔记与开源项目实践 |
 
 ## 经典延伸学习入口
 

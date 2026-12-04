@@ -121,7 +121,7 @@ Research-guide/
 
 - **内容纠错或主题建议**：欢迎直接提交 [Issue](https://github.com/QTH1225/Research-guide/issues/new/choose)，注明对应章节与具体现象。
 - **参与编写或修订**：欢迎 Fork 仓库并提交 Pull Request，写作风格与新增章节方式请先阅读 [WRITING.md](WRITING.md)，提交前确保本地 `npm run build` 无报错。
-- **联系作者**：[GitHub (@QTH1225)](https://github.com/QTH1225) · [哔哩哔哩（铜专浩浩）](https://space.bilibili.com/164624905) · [Yana's Lab 博客](https://tianhao.blog/)
+- **联系作者**：Yana · [GitHub (@QTH1225)](https://github.com/QTH1225) · [哔哩哔哩（铜专浩浩）](https://space.bilibili.com/164624905)
 
 ## 许可证
 
