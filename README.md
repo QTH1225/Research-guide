@@ -4,14 +4,14 @@
 </h1>
 
 <p align="center">
-  <a href="https://qth1225.github.io/Research-guide/"><img src="https://img.shields.io/badge/在线阅读-GitHub%20Pages-0f766e?style=flat" alt="在线阅读"></a>
-  <a href="https://github.com/QTH1225/Research-guide/actions/workflows/deploy.yml"><img src="https://github.com/QTH1225/Research-guide/actions/workflows/deploy.yml/badge.svg?branch=main" alt="部署状态"></a>
+  <a href="https://qth1225.github.io/Research-guide/"><img src="https://img.shields.io/badge/Docs-GitHub%20Pages-0f766e?style=flat" alt="Docs"></a>
+  <a href="https://github.com/QTH1225/Research-guide/actions/workflows/deploy.yml"><img src="https://github.com/QTH1225/Research-guide/actions/workflows/deploy.yml/badge.svg?branch=main" alt="Deploy"></a>
   <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans"><img src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue?style=flat" alt="CC BY-SA 4.0"></a>
-  <a href="https://vitepress.dev/"><img src="https://img.shields.io/badge/Built%20with-VitePress-0d9488?style=flat&amp;logo=vitepress&amp;logoColor=white" alt="VitePress"></a>
-  <a href="#内容目录"><img src="https://img.shields.io/badge/内容-6%20阶段%20·%2022%20节-16a34a?style=flat" alt="6 阶段 22 节"></a>
+  <a href="https://vitepress.dev/"><img src="https://img.shields.io/badge/Built%20with-VitePress-0d9488?style=flat" alt="VitePress"></a>
+  <a href="#内容目录"><img src="https://img.shields.io/badge/Guide-6%20Stages%2022%20Chapters-16a34a?style=flat" alt="6 Stages 22 Chapters"></a>
   <a href="https://github.com/QTH1225/Research-guide/stargazers"><img src="https://img.shields.io/github/stars/QTH1225/Research-guide?style=flat&amp;color=red" alt="GitHub Stars"></a>
-  <a href="https://github.com/QTH1225/Research-guide/commits/main"><img src="https://img.shields.io/github/last-commit/QTH1225/Research-guide/main?style=flat&amp;color=blue" alt="最近提交"></a>
-  <a href="https://space.bilibili.com/164624905"><img src="https://img.shields.io/badge/Bilibili-铜专浩浩-fb7299?style=flat&amp;logo=bilibili&amp;logoColor=white" alt="哔哩哔哩主页"></a>
+  <a href="https://github.com/QTH1225/Research-guide/commits/main"><img src="https://img.shields.io/github/last-commit/QTH1225/Research-guide/main?style=flat&amp;color=blue" alt="Last Commit"></a>
+  <a href="https://space.bilibili.com/164624905"><img src="https://img.shields.io/badge/Bilibili-164624905-fb7299?style=flat" alt="Bilibili"></a>
 </p>
 
 <p align="center">
