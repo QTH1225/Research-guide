@@ -74,7 +74,7 @@ const lessonDefs: LessonMeta[] = [
   // 阶段 1：本地环境与系统基础 (04-08)
   { key: 'hardware', title: '硬件认知与主机选配', summary: '本地与远程算力分工、验机与备份意识' },
   { key: 'operating-systems', title: '操作系统与基础环境配置', summary: 'WSL2 架构、效率工具、镜像源与双系统' },
-  { key: 'shell', title: '命令行：Shell、PS 与 CMD', summary: 'Bash、PowerShell 与 CMD 对照及脚本' },
+  { key: 'shell', title: 'Shell、PS 与 CMD', summary: 'Bash、PowerShell 与 CMD 对照及脚本' },
   { key: 'linux', title: 'Linux 日常使用与运维', summary: '权限体系、无 sudo 安装与磁盘进程排查' },
   { key: 'research-network', title: '科研网络与校内外访问', summary: '校园 VPN、CARSI、端口安全与多工具代理' },
   // 阶段 2：工程协作与远程算力 (09-14)

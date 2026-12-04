@@ -55,13 +55,9 @@ const next = computed(() => lessons.find(l => !isDone(l.key)))
           :class="{ done: mounted && isDone(l.key) }"
           :title="`${l.id} ${l.title} — ${l.summary}`"
         >
-          <div class="grid-item-head">
-            <span class="num">{{ l.id }}</span>
-            <span class="name">{{ l.title }}</span>
-            <span v-if="mounted && isDone(l.key)" class="check" :aria-label="t.done">✓</span>
-            <span v-else class="arrow" aria-hidden="true">→</span>
-          </div>
-          <p class="summary">{{ l.summary }}</p>
+          <span class="num">{{ l.id }}</span>
+          <span class="name">{{ l.title }}</span>
+          <span v-if="mounted && isDone(l.key)" class="check" :aria-label="t.done">✓</span>
         </a>
       </div>
     </section>
