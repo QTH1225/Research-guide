@@ -86,5 +86,5 @@ for step in range(200):
 
 ## 延伸资源
 
-- [文献管理与笔记工作流（下一节）](/guide/reference-management)
+- [Zotero 7 文献管理实战（下一节）](/guide/zotero)
 - [实用编程：调试与测试](/guide/debugging)

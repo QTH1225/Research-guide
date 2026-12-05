@@ -61,7 +61,7 @@ my-research-project/
 └─ README.md         # 环境安装与一键复现命令
 ```
 
-如果需要比较多个模型和随机种子，可按上面的 `outputs/runs/` 结构落盘，再用[第 21 节的汇总脚本](/guide/statistics)生成 `results/main_table.csv`。
+如果需要比较多个模型和随机种子，可按上面的 `outputs/runs/` 结构落盘，再用[第 27 节的汇总脚本](/guide/statistics)生成 `results/main_table.csv`。
 
 ## 4. 可复现性落地代码片段
 
@@ -137,7 +137,7 @@ for epoch in range(1, 51):
 writer.close()
 ```
 
-随后在服务器运行 `tensorboard --logdir outputs/ --port 6006 --bind_all`（或默认绑定 `127.0.0.1` 再配合[第 11 节](/guide/ssh)的 `ssh -L 6006:127.0.0.1:6006` 端口转发），在本地浏览器打开即可实时看全部对比曲线。
+随后在服务器运行 `tensorboard --logdir outputs/ --port 6006 --bind_all`（或默认绑定 `127.0.0.1` 再配合[第 13 节](/guide/ssh)的 `ssh -L 6006:127.0.0.1:6006` 端口转发），在本地浏览器打开即可实时看全部对比曲线。
 
 ::: details 自查清单
 - [ ] 项目目录中 `data/raw` 保持只读，所有清洗步骤由可重跑脚本生成到 `data/processed`

@@ -40,7 +40,7 @@ Secure Shell，用于加密连接远程服务器的网络协议。公钥认证�
 
 ### 虚拟环境（Conda / venv / uv） {#venv}
 
-在同一台机器上为不同科研项目隔离出独立的 Python 解释器和第三方依赖库目录。这样项目 A 升级某个库时，不会把项目 B 原本能跑的旧代码弄崩。见[编辑器与编程环境管理](/guide/editors)。
+在同一台机器上为不同科研项目隔离出独立的 Python 解释器和第三方依赖库目录。这样项目 A 升级某个库时，不会把项目 B 原本能跑的旧代码弄崩。见[Python：uv 与 Conda](/guide/python-env)。
 
 ### 容器与 Docker / Apptainer {#docker}
 
@@ -58,7 +58,7 @@ Secure Shell，用于加密连接远程服务器的网络协议。公钥认证�
 
 ### BibTeX {#bibtex}
 
-与 LaTeX 配套使用的纯文本参考文献格式（`.bib` 文件）。每条文献拥有唯一的引用键（Citekey），正文只需写 `\cite{key}`，排版引擎会自动按目标期刊的格式要求生成参考文献列表。见[文献管理与笔记工作流](/guide/reference-management)。
+与 LaTeX 配套使用的纯文本参考文献格式（`.bib` 文件）。每条文献拥有唯一的引用键（Citekey），正文只需写 `\cite{key}`，排版引擎会自动按目标期刊的格式要求生成参考文献列表。见[Zotero 7 文献管理实战](/guide/zotero)。
 
 ### DOI {#doi}
 
@@ -74,7 +74,7 @@ Open Researcher and Contributor ID，面向全球科研人员的 16 位永久唯
 
 ### 矢量图与位图 {#vector-graphics}
 
-位图（PNG、JPEG、TIFF）由像素点阵组成，放大后会模糊锯齿；矢量图（PDF、SVG、EPS）用数学路径描述图形，无限放大依然锐利清晰。科研折线图、框架图应优先导出为矢量图，实验显微照片等真实影像则使用高 DPI（通常 300+）位图。见[科研绘图与数据可视化](/guide/visualization)。
+位图（PNG、JPEG、TIFF）由像素点阵组成，放大后会模糊锯齿；矢量图（PDF、SVG、EPS）用数学路径描述图形，无限放大依然锐利清晰。科研折线图、框架图应优先导出为矢量图，实验显微照片等真实影像则使用高 DPI（通常 300+）位图。见[Python 科研绘图实战](/guide/visualization)与[draw.io 科研架构图绘制](/guide/drawio)。
 
 ### 同行评审与 Rebuttal {#rebuttal}
 

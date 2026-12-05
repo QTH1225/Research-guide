@@ -8,7 +8,7 @@
   <a href="https://github.com/QTH1225/Research-guide/actions/workflows/deploy.yml"><img src="https://github.com/QTH1225/Research-guide/actions/workflows/deploy.yml/badge.svg?branch=main" alt="Deploy"></a>
   <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans"><img src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue?style=flat" alt="CC BY-SA 4.0"></a>
   <a href="https://vitepress.dev/"><img src="https://img.shields.io/badge/Built%20with-VitePress-0d9488?style=flat" alt="VitePress"></a>
-  <a href="#内容目录"><img src="https://img.shields.io/badge/Guide-6%20Stages%2027%20Chapters-16a34a?style=flat" alt="6 Stages 27 Chapters"></a>
+  <a href="#内容目录"><img src="https://img.shields.io/badge/Guide-6%20Stages%2035%20Chapters-16a34a?style=flat" alt="6 Stages 35 Chapters"></a>
   <a href="https://github.com/QTH1225/Research-guide/stargazers"><img src="https://img.shields.io/github/stars/QTH1225/Research-guide?style=flat&amp;color=red" alt="GitHub Stars"></a>
   <a href="https://github.com/QTH1225/Research-guide/commits/main"><img src="https://img.shields.io/github/last-commit/QTH1225/Research-guide/main?style=flat&amp;color=blue" alt="Last Commit"></a>
   <a href="https://space.bilibili.com/164624905"><img src="https://img.shields.io/badge/Bilibili-164624905-fb7299?style=flat" alt="Bilibili"></a>
@@ -26,20 +26,20 @@
 
 **Research Guide** 是一份面向本科生与研究生新生的分阶段科研入门手册，旨在填平“会上课做题”到“能独立推进科研工作”之间的工具链与方法论断层。
 
-- **分阶段循序渐进**：按「启程心法 → 本地系统 → 工程与算力 → 文献调研 → 学术写作 → 底层常识与素养」六个阶段组织，共 27 节正文，既可顺读入门，也能按缺口速查。
-- **聚焦真实科研工作流**：覆盖 Windows + WSL2、Shell / PowerShell / CMD、Linux 与科研网络、VS Code 与 AI 编程协作、Git / GitHub / Gitee / WordGit、SSH 与 Docker / Apptainer、Zotero + Better BibTeX、Markdown / Typst / Word / LaTeX、统计检验、科研绘图与学术主页搭建。
+- **分阶段循序渐进**：按「启程心法 → 本地系统 → 工程与算力 → 文献调研 → 学术写作 → 底层常识与素养」六个阶段组织，共 35 节正文；涉及软件按“一节讲透一个工具”拆分，既可顺读入门，也能按缺口速查。
+- **聚焦真实科研工作流**：覆盖 Windows + WSL2、Shell / PowerShell / CMD、Linux 与科研网络、VS Code、uv / Conda、Git / GitHub / Gitee、SSH 与 Docker / Apptainer、Zotero 7、Obsidian、Markdown、Typst、Word、LaTeX、Overleaf、论文写作、统计检验、Matplotlib / Origin / draw.io 绘图与学术主页搭建。
 - **开箱即用的中文阅读体验**：深色模式采用纯黑 `#000000` 护眼底色，内置基于 `Intl.Segmenter('zh-CN')` 的本地中文分词搜索、MathJax 数学公式、自适应 Mermaid 流程图与浏览器本地进度打卡。
 
 ## 内容目录
 
 | 阶段 | 章节 | 涵盖主题 | 核心目标 |
 | --- | --- | --- | --- |
-| **阶段 0 · 启程与心法** | `01–03` | 导论与学习路线、信息检索与工具善用、高效提问与学术沟通 | 建立科研全局认知，养成独立检索、规范提问与靠谱答疑习惯 |
-| **阶段 1 · 本地环境与系统基础** | `04–08` | 硬件选配、系统与效率工具、Shell / PS / CMD、Linux 运维、科研网络 | 配顺主力机、终端命令行、WSL2 / Linux 与校内外科研网络 |
-| **阶段 2 · 工程协作与远程算力** | `09–14` | 编辑器与 AI 协作、Git / GitHub / Gitee、SSH、Docker / Apptainer、调试、复现与监控 | 跑通代码协作、容器环境、远程算力作业与可复现实验闭环 |
-| **阶段 3 · 文献调研与知识管理** | `15–17` | 学术检索与追踪、论文精读与基线复现、Zotero 7 插件与笔记工作流 | 搭建从前沿追踪、三遍精读到个人知识沉淀的完整闭环 |
-| **阶段 4 · 学术写作与成果呈现** | `18–23` | Markdown / Typst、Word 排版、LaTeX、实验统计检验、科研绘图、投稿与展示 | 规范完成论文撰写、统计检验、脚本化出图与学术汇报 |
-| **阶段 5 · 底层常识与科研素养** | `24–27` | 编码/内存与计算效率、课题拆解与科研日记、开源诚信、个人学术主页 | 补齐计算效率常识，规范推进课题并打造长期学术名片 |
+| **阶段 0 · 启程与心法** | `01–04` | 导论与学习路线、信息检索与工具善用、高效提问与沟通、选题与心态调节 | 建立科研全局认知，养成独立检索、靠谱沟通与抗压习惯 |
+| **阶段 1 · 本地环境与系统基础** | `05–09` | 硬件选配、系统与效率工具、Shell / PS / CMD、Linux 运维、科研网络 | 配顺主力机、终端命令行、WSL2 / Linux 与校内外科研网络 |
+| **阶段 2 · 工程协作与远程算力** | `10–16` | VS Code、Python (uv/Conda)、Git / Gitee、SSH、Docker、调试、实验复现 | 讲透核心开发工具、容器算力与可复现实验闭环 |
+| **阶段 3 · 文献调研与知识管理** | `17–20` | 学术检索与追踪、论文精读与基线复现、Zotero 7 实战、Obsidian 知识库 | 打通前沿追踪、三遍精读到个人双链知识库闭环 |
+| **阶段 4 · 学术写作与成果呈现** | `21–31` | Markdown、Typst、Word、LaTeX、Overleaf、论文写作、统计、Python/Origin/draw.io 绘图、投稿 | 分软件吃透学术写作、统计分析、图表绘制与投稿返修 |
+| **阶段 5 · 底层常识与科研素养** | `32–35` | 编码/内存与计算效率、课题拆解与科研日记、开源诚信、个人学术主页 | 补齐计算效率常识，规范推进课题并打造长期学术名片 |
 
 ### 配套页面
 
@@ -85,7 +85,7 @@ Research-guide/
 │  ├─ about.md                  关于作者
 │  ├─ guide/
 │  │  ├─ index.md               完整阶段目录与进度统计页
-│  │  ├─ <key>.md               6 个阶段共 27 节正文，文件名使用稳定主题标识
+│  │  ├─ <key>.md               6 个阶段共 35 节正文，文件名使用稳定主题标识
 │  │  └─ [number].md            数字编号到对应章节地址的自动跳转
 │  ├─ public/
 │  │  ├─ favicon.svg            站点图标与导航栏 Logo
@@ -107,7 +107,7 @@ Research-guide/
 
 | 文件 | 职责 |
 | --- | --- |
-| `docs/.vitepress/guide.ts` | 集中维护 6 个阶段与 27 节目录；侧边栏、首页路线图与上下节导航由此生成 |
+| `docs/.vitepress/guide.ts` | 集中维护 6 个阶段与 35 节目录；侧边栏、首页路线图与上下节导航由此生成 |
 | `docs/.vitepress/theme/index.ts` | 主题入口，挂载首页作者卡片、章节头尾进度条与页底许可声明 |
 | `docs/.vitepress/theme/style.css` | 暖白浅色模式、纯黑 `#000000` 深色模式及中文长文排版样式 |
 | `docs/.vitepress/theme/progress.ts` | 基于浏览器 `localStorage` 的本地打卡状态管理 |

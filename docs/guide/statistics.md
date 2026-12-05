@@ -47,7 +47,7 @@ flowchart LR
 
 ## 3. Pandas 批量汇总多随机种子实验日志
 
-把每次运行的日志保存到 `outputs/runs/<model>/seed_<k>/metrics.csv`，与[第 14 节的项目目录](/guide/reproducibility)配套。每行对应一个训练轮次，示例按验证集得分 `val_score` 选择轮次，再读取该轮次记录的测试集 F1。
+把每次运行的日志保存到 `outputs/runs/<model>/seed_<k>/metrics.csv`，与[第 16 节的项目目录](/guide/reproducibility)配套。每行对应一个训练轮次，示例按验证集得分 `val_score` 选择轮次，再读取该轮次记录的测试集 F1。
 
 初次试跑时，在一个空目录里将下列代码保存为 `make_demo_data.py`，运行 `python make_demo_data.py` 生成两份模拟日志。
 
@@ -184,7 +184,7 @@ print("校正后 p 值:", [round(p, 4) for p in holm_bonferroni(raw_p)])
 | **混淆“统计显著”与“实际有效”** | 样本量极大时，0.01% 的微弱变化也能算出 $p < 0.001$，但毫无工程价值 | 同时汇报 $p$ 值、绝对/相对提升幅度、95% 置信区间或效应量（Cohen's $d$） |
 | **事后悄悄剔除“不好看”的离群点** | 选择性删数据属于严重的学术不端倾向（p-hacking / cherry-picking） | 离群值判定标准必须事先确定（如传感器故障记录或 IQR 规则），并在正文/附录透明说明 |
 
-汇总好经得起推敲的统计指标后，下一节我们就可以在[第 22 节 科研绘图与数据可视化](/guide/visualization)里把分布特征、误差棒和显著性标注清晰地画出来。
+汇总好经得起推敲的统计指标后，下一节我们就可以在[第 28 节 Python 科研绘图实战](/guide/visualization)里把分布特征、误差棒和显著性标注清晰地画出来。
 
 ::: details 自查清单
 - [ ] 我的正式论文表格数字由脚本一键从原始实验日志汇总生成，不靠手工抄写

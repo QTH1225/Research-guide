@@ -2,11 +2,11 @@
 lesson: visualization
 ---
 
-# 科研绘图与数据可视化
+# Python 科研绘图实战
 
 <div class="goal">
 
-按数据关系选对图型，掌握“脚本化出图 + 数据与样式解耦”的实战模板，让实验图一眼可读、达到期刊会议发表级规范。
+按数据关系选对图型，把 Python（Matplotlib / Seaborn）的“脚本化出图 + 数据与样式解耦”讲透，让实验图一眼可读、达到期刊会议发表级规范。
 
 </div>
 
@@ -86,11 +86,11 @@ fig.savefig("figures/convergence.pdf", bbox_inches="tight")
 fig.savefig("figures/convergence.png", dpi=300, bbox_inches="tight")
 ```
 
-## 4. 方法架构图与矢量后处理工具
+## 4. 和其他科研绘图工具如何配合
 
-- **快速框图与流程图**：[draw.io](https://www.drawio.com/)（免费、原生支持 LaTeX 公式与 PDF/SVG 导出）或 PowerPoint（严格对齐网格与统一字号，另存为 PDF 后用命令行裁白边：`pdfcrop input.pdf output.pdf`）；
-- **精细矢量排版与多子图拼装**：Inkscape（免费开源）或 Adobe Illustrator；
-- **强数学对称性示意图**：LaTeX 原生 `TikZ`（与正文公式字体 100% 统一）。
+- **仪器数据交互绘图、多峰/非线性拟合**：见下一节 [Origin 科研绘图与拟合](/guide/origin)；
+- **方法架构图、系统流程图与矢量多子图拼装**：见 [第 30 节 draw.io 科研架构图绘制](/guide/drawio)（复杂拼版可配合免费开源的 Inkscape）；
+- **与正文公式字体 100% 统一的几何/代数示意图**：可使用 LaTeX 原生 `TikZ` 或 Typst 的 `cetz`。
 
 ::: details 自查清单
 - [ ] 实验数据图全部由独立脚本读取汇总数据生成，导出为矢量 PDF 并保留了绘图源码

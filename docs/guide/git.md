@@ -172,7 +172,7 @@ git rm --cached path/to/big.pt     # 仅从 Git 跟踪移除，不删本地文�
 echo "big.pt" >> .gitignore
 git add .gitignore && git commit -m "chore: ignore checkpoint weights"
 
-# 场景 2：HTTPS 推送老是卡住或要输密码 → 改用 SSH 协议（见第 11 节）
+# 场景 2：HTTPS 推送老是卡住或要输密码 → 改用 SSH 协议（见第 13 节）
 git remote set-url origin git@github.com:用户名/仓库名.git
 ```
 

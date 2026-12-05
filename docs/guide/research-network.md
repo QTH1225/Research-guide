@@ -62,7 +62,7 @@ flowchart TD
 # 1. 服务器端：只监听本机回环地址，绝不暴露给外部网卡
 jupyter lab --no-browser --ip=127.0.0.1 --port=8888
 
-# 2. 本地电脑端：建立加密隧道（详见第 11 节 SSH 密钥与远程服务器）
+# 2. 本地电脑端：建立加密隧道（详见第 13 节 SSH 密钥与远程服务器）
 ssh -N -L 8888:127.0.0.1:8888 gpu-node
 # 3. 本地浏览器直接打开 http://127.0.0.1:8888
 ```
@@ -114,7 +114,7 @@ Get-NetTCPConnection -LocalPort 8888 | Select-Object LocalAddress, LocalPort, St
 
 ### 5.1 优先配国内镜像源（最稳、免折腾）
 
-下载 Python 包、Conda 环境、Linux 软件包与 Hugging Face 开源模型，优先使用高校镜像源（具体配置见[第 05 节](/guide/operating-systems)和[第 09 节](/guide/editors)），速度和稳定性通常远胜代理链路：
+下载 Python 包、Conda 环境、Linux 软件包与 Hugging Face 开源模型，优先使用高校镜像源（具体配置见[第 06 节](/guide/operating-systems)和[第 11 节](/guide/python-env)），速度和稳定性通常远胜代理链路：
 
 ```bash
 # uv / pip 国内镜像（清华源）
