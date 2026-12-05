@@ -70,11 +70,36 @@
   max-width: 980px !important;
 }
 
-/* 桌面端表格铺满正文栏宽，消除窄表右侧留白 */
+/* 桌面端表格采用动态列宽，按内容自然伸缩并避免表头与首列出现单字换行 */
 @media (min-width: 768px) {
   .vp-doc table {
     display: table;
     width: 100%;
+    table-layout: auto;
+  }
+  .vp-doc th,
+  .vp-doc td {
+    padding: 9px 13px;
+    font-size: 13.5px;
+    line-height: 1.65;
+    vertical-align: top;
+  }
+  .vp-doc th,
+  .vp-doc td:first-child {
+    word-break: keep-all;
+  }
+  .vp-doc th:first-child,
+  .vp-doc td:first-child {
+    min-width: 96px;
+  }
+  .VPDoc:not(.has-aside) .vp-doc td:first-child {
+    white-space: nowrap;
+  }
+  .vp-doc td {
+    overflow-wrap: break-word;
+  }
+  .vp-doc td code {
+    overflow-wrap: anywhere;
   }
 }
 

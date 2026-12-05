@@ -64,5 +64,7 @@ https://rss.arxiv.org/rss/cond-mat.mtrl-sci  # 材料科学
 
 ## 延伸资源
 
-- [DBLP（计算机领域最规范的会议期刊 BibTeX 来源）](https://dblp.org/)
-- [工具与资源导航 · 文献检索](/resources#文献检索与知识沉淀)
+- [Google Scholar](https://scholar.google.com/) / [Semantic Scholar](https://www.semanticscholar.org/)：综合查引用链、综述与学者主页的首选入口。
+- [Connected Papers](https://www.connectedpapers.com/)：可视化查看相关论文脉络与奠基文献。
+- [DBLP](https://dblp.org/)：计算机领域最规范的正式会议期刊 BibTeX 来源。
+- [arXiv](https://arxiv.org/) / [Hugging Face Papers](https://huggingface.co/papers)：每日前沿预印本追踪入口。

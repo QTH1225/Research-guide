@@ -132,6 +132,6 @@ flowchart TD
 
 ## 延伸资源
 
-- [Typst 现代排版上手（上一节）](/guide/typst)
-- [LaTeX 学术论文写作（下一节）](/guide/latex)
-- [WordGit（Word / WPS 的 Git 版本与返稿合并插件）](https://github.com/QTH1225/WordGit)
+- [Word 官方样式、分节与题注帮助](https://support.microsoft.com/zh-cn/word)：长文档多级编号、页眉页脚与交叉引用官方指南。
+- [WordGit](https://github.com/QTH1225/WordGit)：Word / WPS 的 Git 版本历史、分支对比与返稿修订合并插件。
+- [Word UnicodeMath 公式语法规范](https://support.microsoft.com/zh-cn/office/word-%E4%B8%AD%E4%BD%BF%E7%94%A8-unicodemath-%E5%92%8C-latex-%E7%9A%84%E7%BA%BF%E6%80%A7%E6%A0%BC%E5%BC%8F%E5%85%AC%E5%BC%8F-2e00618d-b1fd-49d8-8cb4-8d17f25754f8)：`Alt + =` 键盘速打类 LaTeX 数学公式手册。

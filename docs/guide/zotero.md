@@ -123,6 +123,7 @@ Zotero 官方账号免费提供**不限量的文献元数据与笔记同步**，
 
 ## 延伸资源
 
-- [Zotero 官方使用文档](https://www.zotero.org/support/)
-- [Better BibTeX 官方文档](https://retorque.re/zotero-better-bibtex/)
-- [Zotero 中文社区插件商店与教程](https://zotero-chinese.com/)
+- [Zotero 官方使用文档](https://www.zotero.org/support/)：安装、WebDAV 同步与插件排错的一手帮助。
+- [Zotero 中文社区插件商店](https://zotero-chinese.com/)：Zotero 7 常用中文插件下载与百科。
+- [Better BibTeX 文档](https://retorque.re/zotero-better-bibtex/)：Citekey 命名公式与 `.bib` 自动同步指南。
+- [Zotero Style Repository](https://www.zotero.org/styles)：检索全球期刊与国标 `GB/T 7714` 引用样式。

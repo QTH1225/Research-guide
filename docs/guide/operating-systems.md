@@ -165,5 +165,7 @@ flowchart TD
 
 ## 延伸资源
 
-- [微软官方 WSL2 安装文档](https://learn.microsoft.com/zh-cn/windows/wsl/install)
-- [清华大学开源软件镜像站（TUNA）使用帮助](https://mirrors.tuna.tsinghua.edu.cn/help/)
+- [微软官方 WSL2 安装文档](https://learn.microsoft.com/zh-cn/windows/wsl/install)：Windows 启用 Linux 子系统与 `.wslconfig` 配置指南。
+- [清华大学开源软件镜像站（TUNA）使用帮助](https://mirrors.tuna.tsinghua.edu.cn/help/)：国内配置各类软件与编程语言镜像源的权威手册。
+- [Windows Terminal 官方文档](https://learn.microsoft.com/zh-cn/windows/terminal/)：多标签集成 PowerShell、WSL2 与 SSH 的官方说明。
+- [Homebrew](https://brew.sh/) / [winget](https://learn.microsoft.com/zh-cn/windows/package-manager/winget/)：macOS 与 Windows 命令行包管理器。

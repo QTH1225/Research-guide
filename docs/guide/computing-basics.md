@@ -112,5 +112,7 @@ if __name__ == "__main__":
 
 ## 延伸资源
 
-- [What Every Programmer Should Know About Floating-Point Arithmetic](https://floating-point-gui.de/)
-- [数据存储与实验可复现性](/guide/reproducibility)
+- [What Every Programmer Should Know About Floating-Point Arithmetic](https://floating-point-gui.de/)：通俗理解浮点数精度误差与科学计算陷阱。
+- [The Absolute Minimum About Unicode（Joel Spolsky）](https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/)：彻底搞懂 UTF-8 与跨平台乱码根因。
+- [PyTorch Performance Tuning Guide](https://pytorch.org/tutorials/recipes/recipes/tuning_guide.html)：混合精度、数据加载与训练加速官方指南。
+- [NumPy Broadcasting 指南](https://numpy.org/doc/stable/user/basics.broadcasting.html)：用向量化替代低效 Python 循环。

@@ -172,3 +172,10 @@ autoProxy=true
 - [ ] 我会用 `nslookup` / `nc`（或 `Test-NetConnection`）和 `curl -Iv` 区分 DNS、端口与防火墙故障
 - [ ] 我的终端代理配置中包含了内网与本机 `NO_PROXY` 白名单，不会误伤校内服务
 :::
+
+## 延伸资源
+
+- [CARSI 资源共享平台](https://www.carsi.edu.cn/)：查询高校 CARSI 联邦认证及覆盖的中外文数据库。
+- [Unpaywall](https://unpaywall.org/)：自动查找付费论文合法开放获取 PDF 的浏览器插件。
+- [WSL2 网络配置官方文档](https://learn.microsoft.com/zh-cn/windows/wsl/networking)：镜像网络与共享宿主机代理的配置说明。
+- [Everything curl](https://everything.curl.dev/)：用 `curl` 排查 HTTP、代理与证书问题的完整手册。

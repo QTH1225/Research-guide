@@ -148,5 +148,7 @@ writer.close()
 
 ## 延伸资源
 
-- [Cookiecutter Data Science 项目目录理念](https://cookiecutter-data-science.drivendata.org/)
-- [编码、内存与计算效率](/guide/computing-basics)
+- [PyTorch Reproducibility 官方说明](https://pytorch.org/docs/stable/notes/randomness.html)：随机种子与确定性算子的边界说明。
+- [Cookiecutter Data Science](https://cookiecutter-data-science.drivendata.org/)：经典的可复现科研工程目录规范。
+- [TensorBoard 指南](https://www.tensorflow.org/tensorboard/get_started) / [SwanLab 文档](https://docs.swanlab.cn/)：训练曲线与超参数实验追踪面板。
+- [Hydra](https://hydra.cc/docs/intro/)：多组消融实验 YAML 配置管理框架。

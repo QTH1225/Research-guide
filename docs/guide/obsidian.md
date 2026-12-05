@@ -105,5 +105,7 @@ flowchart LR
 
 ## 延伸资源
 
-- [Obsidian 官方中文帮助文档](https://help.obsidian.md/zh)
-- [Obsidian 插件与社区生态说明](https://obsidian.md/plugins)
+- [Obsidian 官方中文帮助文档](https://help.obsidian.md/zh)：双链、属性、模板与 Canvas 白板官方说明。
+- [Obsidian 插件目录](https://obsidian.md/plugins)：社区插件官方检索入口。
+- [Obsidian Dataview 文档](https://blacksmithgu.github.io/obsidian-dataview/)：按笔记属性自动汇总论文综述跟踪表。
+- [ZotLit 文档](https://zotlit.aidenlx.top/)：Zotero 与 Obsidian 批注双向联动工具。

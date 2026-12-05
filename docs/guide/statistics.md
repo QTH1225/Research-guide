@@ -192,3 +192,10 @@ print("校正后 p 值:", [round(p, 4) for p in holm_bonferroni(raw_p)])
 - [ ] 我在报告显著性时不仅写 $p$ 值，还会附带标准差/置信区间或效应量
 - [ ] 当一次对比超过两组结果时，我会做多重比较校正（如 Holm-Bonferroni 或 FDR）
 :::
+
+## 延伸资源
+
+- [SciPy `scipy.stats` 官方文档](https://docs.scipy.org/doc/scipy/reference/stats.html)：各类参数/非参数假设检验与置信区间参考手册。
+- [Pandas 用户指南](https://pandas.pydata.org/docs/user_guide/index.html)：实验日志分组聚合与表格导出官方教程。
+- [ASA Statement on P-Values](https://www.tandfonline.com/doi/full/10.1080/00031305.2016.1154108)：美国统计学会关于 $p$ 值与统计显著性的权威声明。
+- [Nature: Points of Significance](https://www.nature.com/collections/qghhqm)：短小精悍的科研统计概念与避坑专栏合集。

@@ -144,5 +144,7 @@ pause
 
 ## 延伸资源
 
-- [高频命令速查](/cheatsheet)
-- [MIT Missing Semester: Course Overview + the Shell](https://missing.csail.mit.edu/2020/course-shell/)
+- [MIT Missing Semester: The Shell & Scripting](https://missing.csail.mit.edu/2020/course-shell/)：命令行思维与 Shell 脚本最佳入门课程。
+- [ShellCheck](https://www.shellcheck.net/)：Bash 脚本语法与潜在坑在线检测工具。
+- [ExplainShell](https://explainshell.com/)：逐段解析陌生 Linux 命令与参数含义。
+- [PowerShell 官方文档](https://learn.microsoft.com/zh-cn/powershell/scripting/overview) / [CMD 命令参考](https://learn.microsoft.com/zh-cn/windows-server/administration/windows-commands/windows-commands)：Windows 命令行一手手册。

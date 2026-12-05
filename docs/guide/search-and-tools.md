@@ -95,5 +95,6 @@ RuntimeError: one of the variables needed for gradient computation has been modi
 
 ## 延伸资源
 
-- [Google Search Operators 官方说明](https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site)
-- [常用术语表](/glossary)
+- [Google Search Operators](https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site)：官方文档，系统查阅高级检索运算符。
+- [GitHub Code Search 语法文档](https://docs.github.com/en/search-github/github-code-search/understanding-github-code-search-syntax)：在海量开源代码中精准定位报错与实现。
+- [DevDocs](https://devdocs.io/)：主流编程与工具一手官方文档的一站式聚合检索站。

@@ -96,5 +96,7 @@ flowchart TD
 
 ## 延伸资源
 
-- [Manchester Academic Phrasebank（曼彻斯特大学学术英语高频句式库）](https://www.phrasebank.manchester.ac.uk/)
-- [Writing Science（经典科研写作逻辑书目参考）](https://academic.oup.com/book/36264)
+- [Manchester Academic Phrasebank](https://www.phrasebank.manchester.ac.uk/)：按论文各章节分类的地道学术英语高频句式库。
+- [How to Write a Great Research Paper（Simon Peyton Jones）](https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/)：系统讲透论文叙事结构的经典讲座。
+- [Nature: English Communication for Scientists](https://www.nature.com/scitable/ebooks/english-communication-for-scientists-14053993/)：Nature 出品的免费科技英语写作教材。
+- [Ludwig.guru](https://ludwig.guru/)：基于权威期刊语料的英文地道表达例句检索。

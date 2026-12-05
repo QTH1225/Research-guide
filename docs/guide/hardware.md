@@ -82,5 +82,7 @@ system_profiler SPHardwareDataType SPDisplaysDataType SPPowerDataType | head -n 
 
 ## 延伸资源
 
-- [操作系统与基础环境配置（下一节）](/guide/operating-systems)
-- [SSH 密钥与远程服务器](/guide/ssh)
+- [Which GPU(s) to Get for Deep Learning](https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/)：深度学习显卡显存与性价比权威选型参考。
+- [CrystalDiskInfo](https://crystalmark.info/en/software/crystaldiskinfo/)：免费的硬盘健康度与通电时间检测工具。
+- [HWiNFO](https://www.hwinfo.com/)：硬件型号、双通道内存与满载温度监测工具。
+- [The 3-2-1 Backup Strategy](https://www.backblaze.com/blog/the-3-2-1-backup-strategy/)：科研数据防丢失的经典备份策略说明。

@@ -126,5 +126,7 @@ pandoc draft.md -o draft.docx --reference-doc=lab_template.docx
 
 ## 延伸资源
 
-- [CommonMark 官方交互式语法教程](https://commonmark.org/help/tutorial/)
-- [Pandoc 官方使用指南](https://pandoc.org/MANUAL.html)
+- [CommonMark 交互式教程](https://commonmark.org/help/tutorial/)：10 分钟边练边掌握全部标准语法。
+- [Pandoc 官方手册](https://pandoc.org/MANUAL.html)：Markdown 转 Word/PDF 与 `--citeproc` 参考文献转换权威文档。
+- [GitHub Flavored Markdown 规范](https://docs.github.com/zh/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)：表格、任务列表与开源文档常用扩展写法。
+- [Mermaid Live Editor](https://mermaid.live/)：在线实时编辑并导出矢量流程图。

@@ -140,6 +140,7 @@ Typst 官方包市场 [Typst Universe](https://typst.app/universe/) 提供了丰
 
 ## 延伸资源
 
-- [Typst 官方互动入门教程](https://typst.app/docs/tutorial/)
-- [Typst Universe 官方模板与包市场](https://typst.app/universe/)
-- [Typst 中文社区教程（小蓝书）](https://typst-doc-cn.github.io/tutorial/)
+- [Typst 官方互动教程](https://typst.app/docs/tutorial/)：从基础语法到自定义模板的官方入门指南。
+- [Typst 中文社区教程（小蓝书）](https://typst-doc-cn.github.io/tutorial/)：中文排版、字体设置与学位论文实战百科。
+- [Typst Universe](https://typst.app/universe/)：官方包与模板市场（简历、幻灯片、高校模板）。
+- [Typst LaTeX 迁移对照表](https://typst.app/docs/guides/guide-for-latex-users/)：LaTeX 用户快速上手的语法速查。

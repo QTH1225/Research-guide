@@ -201,3 +201,10 @@ apptainer exec --nv \
 - [ ] 我的 `Dockerfile` 把依赖清单安装放在拷贝项目源码之前，并配置了 `.dockerignore`
 - [ ] 我知道在没有 root 权限的超算集群上可以用 `apptainer pull docker://...` 直接复用 Docker 镜像
 :::
+
+## 延伸资源
+
+- [Docker 官方入门文档](https://docs.docker.com/get-started/)：镜像分层缓存、数据卷与 Compose 编排教程。
+- [Apptainer 官方文档](https://apptainer.org/docs/user/latest/)：无 root 权限超算集群运行 Docker 镜像的权威手册。
+- [NVIDIA Container Toolkit 安装指南](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)：Linux 工作站配置 `--gpus all` 显卡透传步骤。
+- [PyTorch 官方 Docker 镜像库](https://hub.docker.com/r/pytorch/pytorch/tags)：按 CUDA 版本挑选现成基础镜像。

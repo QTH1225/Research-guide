@@ -127,5 +127,7 @@ scancel <JOB_ID>         # 取消误提交的作业
 
 ## 延伸资源
 
-- [高频命令速查 · SSH 与 tmux](/cheatsheet#ssh-tmux)
-- [VS Code Remote-SSH 官方指南](https://code.visualstudio.com/docs/remote/ssh)
+- [VS Code Remote-SSH 官方指南](https://code.visualstudio.com/docs/remote/ssh)：跳板机、免密登录与连接排错说明。
+- [tmux 官方快速入门](https://github.com/tmux/tmux/wiki/Getting-Started)：会话、分屏与滚屏查看日志常用操作。
+- [Slurm 官方快速上手](https://slurm.schedmd.com/quickstart.html)：高校超算中心 `sbatch` / `squeue` 队列作业参考。
+- [OpenSSH `ssh_config` 手册](https://man.openbsd.org/ssh_config)：连接复用与心跳保活完整参数文档。

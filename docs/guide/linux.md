@@ -100,5 +100,7 @@ ls -la ./data/imagenet    # 验证链接指向是否正确（删除软链接用 
 
 ## 延伸资源
 
-- [Ubuntu 官方命令行教程](https://ubuntu.com/tutorials/command-line-for-beginners)
-- [高频命令速查](/cheatsheet)
+- [The Linux Command Line（TLCL）](https://linuxcommand.org/tlcl.php)：免费经典的 Linux 命令行与系统运维教材。
+- [Ubuntu 官方命令行教程](https://ubuntu.com/tutorials/command-line-for-beginners)：零基础建立 Linux 文件与权限直觉。
+- [tldr pages](https://tldr.sh/)：比 `man` 更简洁的常用命令高频示例速查。
+- [Linux Journey](https://linuxjourney.com/)：交互式补齐权限、进程与磁盘挂载常识。

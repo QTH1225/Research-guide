@@ -100,5 +100,7 @@ fig.savefig("figures/convergence.png", dpi=300, bbox_inches="tight")
 
 ## 延伸资源
 
-- [SciencePlots（学术期刊风格 Matplotlib 预设主题）](https://github.com/garrettj403/SciencePlots)
-- [ColorBrewer（面向科研与地图的配色工具）](https://colorbrewer2.org/)
+- [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/)：免费开源的学术数据可视化原则经典教材。
+- [SciencePlots](https://github.com/garrettj403/SciencePlots)：IEEE / Nature 期刊风格的 Matplotlib 预设主题库。
+- [Matplotlib Gallery](https://matplotlib.org/stable/gallery/index.html) / [Seaborn Examples](https://seaborn.pydata.org/examples/index.html)：按图型查找官方可运行绘图源码。
+- [ColorBrewer 2.0](https://colorbrewer2.org/)：面向科研与色盲友好性的经典配色工具。

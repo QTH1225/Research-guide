@@ -157,6 +157,7 @@ paper/
 
 ## 延伸资源
 
-- [一份（不太）简短的 LaTeX2e 介绍（lshort-zh-cn）](https://github.com/CTeX-org/lshort-zh-cn)
-- [Detexify（手绘数学符号反查 LaTeX 命令）](https://detexify.kirelabs.org/classify.html)
-- [LaTeX-in-ICM-MCM（作者维护的多文件 LaTeX 论文模板工程示例）](https://github.com/QTH1225/LaTeX-in-ICM-MCM)
+- [一份（不太）简短的 LaTeX2e 介绍（lshort-zh-cn）](https://github.com/CTeX-org/lshort-zh-cn)：最权威扎实的中文 LaTeX 系统教材。
+- [Detexify](https://detexify.kirelabs.org/classify.html)：手绘数学符号反查 LaTeX 命令与宏包。
+- [Tables Generator](https://www.tablesgenerator.com/)：可视化生成规范的 LaTeX 三线表代码。
+- [LaTeX-in-ICM-MCM](https://github.com/QTH1225/LaTeX-in-ICM-MCM)：多文件拆分与自定义宏的论文模板工程示例。

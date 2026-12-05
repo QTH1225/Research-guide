@@ -86,5 +86,6 @@ tree -L 2 ~/research
 
 ## 延伸资源
 
-- [手册使用指南](/start)
-- [关于作者与反馈渠道](/about)
+- [Missing Semester of Your CS Education（MIT 计算机教育中缺失的一课）](https://missing.csail.mit.edu/)：经典的命令行、Git、调试与工程工具公开课。
+- [LAMDA Research-Starter-Kit](https://github.com/LAMDA-NeSy/Research-Starter-Kit)：面向研究生的科研入门与论文流程开源指南。
+- [手册使用指南](/start)：按自身背景选择优先阅读路线。

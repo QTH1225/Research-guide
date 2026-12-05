@@ -98,5 +98,7 @@ flowchart TD
 
 ## 延伸资源
 
-- [OriginLab 官方教程与视频库](https://www.originlab.com/index.aspx?go=Support/VideoTutorials)
-- [Origin 官方内置科研图表案例库（Learning Center）](https://www.originlab.com/doc/Origin-Help/Learning-Center)
+- [OriginLab 官方教学视频库](https://www.originlab.com/index.aspx?go=Support/VideoTutorials)：绘图、拟合与批量导出的官方精简教程。
+- [Origin Learning Center](https://www.originlab.com/doc/Origin-Help/Learning-Center)：内置期刊图表示例库，可直接改数据套用。
+- [Origin 图表导出文档](https://www.originlab.com/doc/Origin-Help/Export-Graph)：PDF / EPS / TIFF 尺寸与 DPI 导出参考。
+- [Origin 非线性拟合文档（NLFit）](https://www.originlab.com/doc/Origin-Help/NLFit-Dialog)：自定义拟合函数与全局拟合说明。

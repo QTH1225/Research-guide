@@ -86,5 +86,6 @@ latexmk -xelatex main.tex
 
 ## 延伸资源
 
-- [Research-Diary-Template（作者维护的中文 LaTeX 科研日记模板）](https://github.com/QTH1225/Research-Diary-Template)
-- [高效提问与学术沟通](/guide/academic-communication)
+- [Research-Diary-Template](https://github.com/QTH1225/Research-Diary-Template)：按「年 / 月 / 周」分级整理的中文 LaTeX 科研日记模板。
+- [Ten Simple Rules for a Computational Lab Notebook](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004385)：计算类课题长期实验记录的十条实用建议。
+- [Diátaxis 文档框架](https://diataxis.fr/)：理清教程、指南、参考与说明四类工程文档结构。

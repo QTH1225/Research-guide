@@ -120,3 +120,10 @@ projects:
 - [ ] 我搭建了托管在 GitHub Pages 的个人学术主页或在线简历，所有外链均已点开验证有效
 - [ ] 我的 PDF 学术简历采用矢量排版导出、文件命名规范，且每一条论文/项目状态都真实准确
 :::
+
+## 延伸资源
+
+- [ORCID](https://orcid.org/) / [Google Scholar 主页帮助](https://scholar.google.com/intl/zh-CN/scholar/citations.html)：统一全球学术身份与论文引用索引。
+- [GitHub Pages 快速入门](https://docs.github.com/zh/pages/quickstart)：免费托管个人学术主页与简历站点。
+- [CVBlog](https://github.com/QTH1225/CVBlog) / [al-folio](https://github.com/alshedivat/al-folio)：零后端维护的开源个人学术主页模板。
+- [Nerfies 项目页模板](https://github.com/nerfies/nerfies.github.io)：单篇论文交互展示页经典模板。

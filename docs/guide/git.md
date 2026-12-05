@@ -185,6 +185,7 @@ git remote set-url origin git@github.com:用户名/仓库名.git
 
 ## 延伸资源
 
-- [Pro Git 第二版（中文免费电子书）](https://git-scm.com/book/zh/v2)
-- [Learn Git Branching（交互式分支练习）](https://learngitbranching.js.org/?locale=zh_CN)
-- [GitHub Education 学生开发者包](https://education.github.com/pack)
+- [Learn Git Branching](https://learngitbranching.js.org/?locale=zh_CN)：可视化交互式练习 Git 分支、合并与变基。
+- [Pro Git（中文版）](https://git-scm.com/book/zh/v2)：最权威的 Git 系统学习免费电子书。
+- [GitHub Education 学生包](https://education.github.com/pack)：高校邮箱免费领取 GitHub Pro 与开发者工具。
+- [Oh Shit, Git!?!（中文版）](https://ohshitgit.com/zh)：常见误提交与分支事故急救速查。

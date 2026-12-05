@@ -95,5 +95,7 @@ bash scripts/eval_main.sh --ckpt checkpoints/best.pt
 
 ## 延伸资源
 
-- [Choose a License（快速挑选合适的开源协议）](https://choosealicense.com/)
-- [COPE（国际出版伦理委员会指南）](https://publicationethics.org/)
+- [Choose a License](https://choosealicense.com/)：GitHub 官方开源代码协议快速选择器。
+- [COPE 国际出版伦理指南](https://publicationethics.org/)：学术署名、数据规范与出版伦理权威标准。
+- [Creative Commons 协议选型器](https://creativecommons.org/chooser/)：文档、数据集与插图许可协议参考。
+- [Zenodo](https://zenodo.org/)：免费为开源代码与数据集颁发永久学术 DOI。

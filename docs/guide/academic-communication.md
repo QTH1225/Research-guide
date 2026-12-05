@@ -91,5 +91,7 @@ X 老师您好：
 
 ## 延伸资源
 
-- [提问的智慧（How To Ask Questions The Smart Way）中文译本](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way)
-- [No Hello（为什么不要只发“在吗”）](https://nohello.net/zh-cn/)
+- [提问的智慧（中文译本）](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way)：技术求助与独立排错的经典指南。
+- [No Hello](https://nohello.net/zh-cn/)：为什么聊天不要只发“在吗”。
+- [XY Problem](https://xyproblem.info/)：避免只问猜想方案而隐瞒真实目标。
+- [Minimal Reproducible Example](https://stackoverflow.com/help/minimal-reproducible-example)：构造最小可复现示例的实用规范。

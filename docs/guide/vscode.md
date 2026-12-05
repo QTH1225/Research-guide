@@ -143,5 +143,7 @@ flowchart TD
 
 ## 延伸资源
 
-- [VS Code 官方文档与快捷键速查卡](https://code.visualstudio.com/docs)
-- [VS Code Remote Development 官方教程](https://code.visualstudio.com/docs/remote/remote-overview)
+- [VS Code 官方文档与快捷键速查卡](https://code.visualstudio.com/docs)：含全平台快捷键单页 PDF 与基础教程。
+- [VS Code Remote Development](https://code.visualstudio.com/docs/remote/remote-overview)：Remote-SSH、WSL 与 Dev Containers 官方指南。
+- [VS Code Python 教程](https://code.visualstudio.com/docs/python/python-tutorial)：解释器切换、断点调试与 Jupyter 协同说明。
+- [Ruff VS Code 插件文档](https://docs.astral.sh/ruff/editors/setup/)：保存自动格式化与静态检查配置参考。

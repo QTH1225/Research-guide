@@ -171,5 +171,7 @@ custom_channels:
 
 ## 延伸资源
 
-- [uv 官方文档](https://docs.astral.sh/uv/)
-- [Miniforge 官方仓库](https://github.com/conda-forge/miniforge)
+- [uv 官方文档](https://docs.astral.sh/uv/)：现代 Python 环境、锁文件与 PyTorch 源配置手册。
+- [Miniforge 官方仓库](https://github.com/conda-forge/miniforge)：轻量开源的 `conda-forge` 发行版安装与说明。
+- [PyTorch 本地安装配置器](https://pytorch.org/get-started/locally/)：按系统与 CUDA 版本生成精确安装命令。
+- [Python Packaging User Guide](https://packaging.python.org/)：`pyproject.toml` 与依赖管理官方规范。

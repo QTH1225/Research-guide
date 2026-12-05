@@ -94,5 +94,7 @@ flowchart LR
 
 ## 延伸资源
 
-- [draw.io 官方在线版与桌面版入口](https://www.drawio.com/)
-- [Inkscape（免费开源矢量精修与多子图拼版工具）](https://inkscape.org/)
+- [draw.io（diagrams.net）](https://www.drawio.com/)：免费开源的在线版与桌面版矢量架构图工具。
+- [Inkscape](https://inkscape.org/)：免费开源矢量图形精修与论文多子图拼版软件。
+- [VS Code Draw.io Integration](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio)：在编辑器内直接绘制 `.drawio.svg` 并纳入 Git。
+- [Excalidraw](https://excalidraw.com/)：轻量手绘风概念草图白板工具。

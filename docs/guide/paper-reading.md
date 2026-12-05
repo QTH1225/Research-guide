@@ -86,5 +86,6 @@ for step in range(200):
 
 ## 延伸资源
 
-- [Zotero 7 文献管理实战（下一节）](/guide/zotero)
-- [实用编程：调试与测试](/guide/debugging)
+- [How to Read a Paper（S. Keshav 原文）](https://blizzard.cs.uwaterloo.ca/keshav/home/Papers/data/07/paper-reading.pdf)：经典的三遍读论文法两页短文。
+- [A Recipe for Training Neural Networks（Andrej Karpathy）](https://karpathy.github.io/2019/04/25/recipe/)：基线复现、单 Batch 过拟合与系统调参经典指南。
+- [Papers With Code](https://paperswithcode.com/)：按任务和数据集快速定位开源基线代码与基准指标。

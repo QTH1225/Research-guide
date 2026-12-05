@@ -86,5 +86,7 @@ latexmk -pdf diff.tex
 
 ## 延伸资源
 
-- [latexdiff 官方说明（自动对比两个 `.tex` 版本差异）](https://ctan.org/pkg/latexdiff)
-- [开源发布与学术诚信规范](/guide/open-research)
+- [latexdiff 官方文档](https://ctan.org/pkg/latexdiff)：自动对比两个 `.tex` 版本并生成高亮修订稿。
+- [Ten Simple Rules for Writing a Response to Reviewers](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005730)：撰写专业克制 Rebuttal 的经典十条法则。
+- [How to Give a Great Research Talk](https://www.microsoft.com/en-us/research/academic-program/give-great-research-talk/)：学术会议口头报告与演讲准备指南。
+- [Better Scientific Poster](https://osf.io/ef53g/)：现代高可读性学术海报排版思路参考。

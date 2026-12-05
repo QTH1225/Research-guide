@@ -75,5 +75,7 @@ flowchart LR
 
 ## 延伸资源
 
-- [Overleaf 官方 30 分钟 LaTeX 入门教程](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
-- [Overleaf 官方编译超时排查指南](https://www.overleaf.com/learn/how-to/Why_do_I_keep_getting_the_compile_timeout_error_message%3F)
+- [Overleaf 30 分钟 LaTeX 入门](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)：官方图文入门，快速走通写作与编译全流程。
+- [Overleaf 中文配置指南（XeLaTeX）](https://www.overleaf.com/learn/latex/Chinese)：中文文档编译器切换与字体设置官方说明。
+- [Overleaf 编译超时排查指南](https://www.overleaf.com/learn/how-to/Why_do_I_keep_getting_the_compile_timeout_error_message%3F)：大论文与多插图提速瘦身清单。
+- [Overleaf 学术期刊模板库](https://www.overleaf.com/latex/templates/tagged/academic-journal)：检索国际期刊与顶会现成模板。

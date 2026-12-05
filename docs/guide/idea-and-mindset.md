@@ -79,5 +79,7 @@ flowchart TD
 
 ## 延伸资源
 
-- [You and Your Research（理查德·汉明经典演讲）](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html)
-- [高校课题组常见科研入门与避坑指南（LAMDA Research-Starter-Kit）](https://github.com/LAMDA-NeSy/Research-Starter-Kit)
+- [You and Your Research（理查德·汉明）](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html)：关于如何挑选重要问题、做出扎实研究的经典演讲。
+- [LAMDA Research-Starter-Kit](https://github.com/LAMDA-NeSy/Research-Starter-Kit)：中文科研入门、找 Idea 与组会实践指南。
+- [Principles of Effective Research](https://michaelnielsen.org/blog/principles-of-effective-research/)：独立研究者的探索节奏与长期动力思考。
+- [Ten Simple Rules for Managing Your Advisor](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003534)：与导师高效合作与向上沟通的十条法则。

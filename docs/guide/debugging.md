@@ -112,5 +112,7 @@ ruff check src/ && ruff format src/ && pytest -q
 
 ## 延伸资源
 
-- [pytest 官方快速入门](https://docs.pytest.org/en/stable/getting-started.html)
-- [Ruff 官方文档](https://docs.astral.sh/ruff/)
+- [pytest 官方快速入门](https://docs.pytest.org/en/stable/getting-started.html)：Python 单元测试与回归验证标准框架。
+- [Ruff 官方文档](https://docs.astral.sh/ruff/)：极速 Python 代码检查与自动格式化工具。
+- [MIT Missing Semester: Debugging and Profiling](https://missing.csail.mit.edu/2020/debugging-profiling/)：调试与性能剖析系统方法课。
+- [Python `pdb` 官方文档](https://docs.python.org/zh-cn/3/library/pdb.html)：纯终端交互式断点调试参考。
