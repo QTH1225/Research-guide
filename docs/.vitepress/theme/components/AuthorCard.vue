@@ -1,17 +1,40 @@
 <script setup lang="ts">
-// 首页右侧维护者卡片：内置本地头像首屏秒开，单头像去重 + 实时目录体量 + 并排平台入口
-import { onMounted, ref } from 'vue'
+// 首页右侧维护者卡片：单头像去重 + 实时目录体量 + 并排平台入口 + 紧凑贡献者头像叠放
+import { onMounted, reactive, ref } from 'vue'
 import { withBase } from 'vitepress'
 import { lessons, stages } from '../../guide'
+import {
+  REPO_NAME,
+  REPO_OWNER,
+  contributors,
+  getContributorAvatar,
+  type Contributor,
+} from '../../contributors'
 
 const AUTHOR_NAME = 'Yana'
-const GITHUB = 'QTH1225'
-const REPO = 'Research-guide'
+const GITHUB = REPO_OWNER
+const REPO = REPO_NAME
 const BILI_MID = '164624905'
 const BILI_NAME = '铜专浩浩'
+const MAX_STACK_AVATARS = 5
 
 const avatarSrc = ref(withBase('/avatar-github.jpg'))
 const avatarOk = ref(true)
+const stackFailed = reactive<Record<string, boolean>>({})
+
+const visibleContributors = contributors.slice(0, MAX_STACK_AVATARS)
+const extraCount = Math.max(0, contributors.length - MAX_STACK_AVATARS)
+
+function resolveAvatar(item: Contributor): string | undefined {
+  if (item.github === GITHUB && avatarOk.value) return avatarSrc.value
+  const src = getContributorAvatar(item)
+  if (!src) return undefined
+  return src.startsWith('/') ? withBase(src) : src
+}
+
+function initialOf(name: string): string {
+  return name.trim().slice(0, 1).toUpperCase() || '?'
+}
 
 function preloadImage(src: string): Promise<string> {
   return new Promise((resolve, reject) => {
@@ -72,6 +95,45 @@ onMounted(async () => {
           <strong>{{ BILI_NAME }}</strong>
           <small>哔哩哔哩</small>
         </span>
+      </a>
+    </div>
+
+    <div class="author-contrib-row">
+      <div class="contrib-stack-wrap">
+        <span class="contrib-label">贡献者</span>
+        <div class="contrib-stack">
+          <a
+            v-for="item in visibleContributors"
+            :key="item.name"
+            href="#contributors"
+            class="contrib-dot"
+            :data-tip="`${item.name} · ${item.role}`"
+            :aria-label="`${item.name}（${item.role}）`"
+          >
+            <img
+              v-if="resolveAvatar(item) && !stackFailed[item.name]"
+              :src="resolveAvatar(item)"
+              :alt="item.name"
+              referrerpolicy="no-referrer"
+              @error="stackFailed[item.name] = true"
+            >
+            <span v-else>{{ initialOf(item.name) }}</span>
+          </a>
+          <span v-if="extraCount > 0" class="contrib-dot contrib-dot--more" :data-tip="`另有 ${extraCount} 位贡献者`">
+            +{{ extraCount }}
+          </span>
+          <a
+            :href="`https://github.com/${GITHUB}/${REPO}/pulls`"
+            target="_blank"
+            rel="noopener"
+            class="contrib-dot contrib-dot--join"
+            data-tip="提交 PR 加入贡献者"
+            aria-label="提交 PR 加入贡献者"
+          >+</a>
+        </div>
+      </div>
+      <a href="#contributors" class="contrib-more-link">
+        {{ contributors.length }} 位共建者 →
       </a>
     </div>
 

@@ -12,6 +12,12 @@ aside: false
 - 本书仓库：[QTH1225/Research-guide](https://github.com/QTH1225/Research-guide)
 - 哔哩哔哩：[铜专浩浩（UID 164624905）](https://space.bilibili.com/164624905)
 
+## 贡献者 {#contributors}
+
+感谢所有参与手册编写、勘误与经验分享的共建者。如需登记或更新你的展示信息，可在仓库的 `docs/.vitepress/contributors.ts` 中提交 PR。
+
+<ContributorsWall />
+
 ## 参与改进与内容许可
 
 如果你发现文档中有疏漏、过时的命令，或者希望补充不同学科方向的实用经验，欢迎：
