@@ -31,6 +31,23 @@ features:
     linkText: 浏览完整阶段目录
 ---
 
+## 使用这本手册
+
+<div class="home-steps">
+  <div>
+    <strong>对照路线选起点</strong>
+    <p>先看<a href="./start">使用指南</a>里的分人群路线表，有 Linux/Git 基础的同学可以直接跳到薄弱模块。</p>
+  </div>
+  <div>
+    <strong>边读边在终端实操</strong>
+    <p>系统配置、命令行、版本控制与远程服务器章节务必动手跑通；常用命令可随时翻阅<a href="./cheatsheet">命令速查</a>。</p>
+  </div>
+  <div>
+    <strong>改造成你的课题组规范</strong>
+    <p>手册提供的是通用工程起点，随着课题深入，建议把组内服务器规则与学科模板沉淀成个人工作流。</p>
+  </div>
+</div>
+
 ## 阶段路线图 {#roadmap}
 
 点击任意章节即可开始阅读；在章节页底部标记完成后，这里会同步更新你的本地进度。

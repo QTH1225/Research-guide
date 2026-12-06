@@ -492,8 +492,8 @@ html {
 }
 @media (min-width: 960px) {
   .VPHome .VPHero {
-    padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 72px);
-    padding-bottom: 52px;
+    padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + 52px);
+    padding-bottom: 40px;
   }
   .VPHome .VPHero .container {
     align-items: center;
@@ -553,12 +553,16 @@ html {
   text-wrap: pretty;
   line-height: 1.7;
 }
+.VPHome .vp-doc h2:first-of-type {
+  margin-top: 24px;
+  padding-top: 24px;
+}
 .VPHome .vp-doc h2#roadmap,
 .VPHome .vp-doc h2#contributors {
   scroll-margin-top: calc(var(--vp-nav-height) + 18px);
 }
 .VPHome .vp-doc h2#roadmap {
-  margin-top: 24px;
+  margin-top: 48px;
   padding-top: 28px;
 }
 .VPHome .vp-doc h2#contributors {
@@ -566,54 +570,65 @@ html {
   padding-top: 28px;
 }
 
-/* ---------- 首屏底部轻量引导，避免路线图被视口底边截断 ---------- */
-.home-scroll-cue {
-  display: flex;
-  justify-content: center;
-  padding: 0 24px;
-  margin: 28px auto 32px;
+/* ---------- 首页三步卡片（使用这本手册，三列与上方 VPFeatures 严格对齐） ---------- */
+.home-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0 8px;
+  counter-reset: step;
 }
-@media (min-width: 960px) {
-  .home-scroll-cue {
-    margin-top: clamp(32px, calc(100svh - 740px), 120px);
-    margin-bottom: clamp(56px, 11svh, 118px);
-  }
-}
-.scroll-cue-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 18px;
-  border-radius: 99px;
+.home-steps > div {
   border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  padding: 18px 20px;
   background: var(--vp-c-bg-elv);
-  color: var(--vp-c-text-2);
-  font-size: 13px;
-  font-weight: 500;
-  text-decoration: none;
-  transition: border-color .18s, color .18s, transform .18s, background .18s;
+  transition: border-color .18s, transform .18s, background .18s, box-shadow .18s;
 }
-.dark .scroll-cue-link {
+.dark .home-steps > div {
   background: #0a0a0a;
-  border-color: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.09);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045);
 }
-.scroll-cue-link:hover {
+.home-steps > div:hover {
   border-color: var(--vp-c-brand-2);
-  color: var(--vp-c-brand-1);
-  transform: translateY(2px);
+  transform: translateY(-2px);
 }
-.dark .scroll-cue-link:hover {
-  border-color: rgba(45, 212, 191, 0.45);
-  background: #101010;
+.dark .home-steps > div:hover {
+  border-color: rgba(45, 212, 191, 0.42);
+  background: #0f0f0f;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.07);
 }
-.scroll-cue-link svg {
-  width: 15px;
-  height: 15px;
-  flex: none;
-  transition: transform .18s;
+.home-steps > div::before {
+  counter-increment: step;
+  content: counter(step);
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--vp-c-brand-1);
+  color: var(--vp-c-bg);
+  font-weight: 700;
+  font-size: 13.5px;
+  margin-bottom: 8px;
 }
-.scroll-cue-link:hover svg {
-  transform: translateY(2px);
+.dark .home-steps > div::before {
+  background: #2dd4bf;
+  color: #041f1c;
+}
+.home-steps strong {
+  display: block;
+  font-size: 15.5px;
+  margin-bottom: 5px;
+  color: var(--vp-c-text-1);
+}
+.home-steps p {
+  margin: 0 !important;
+  font-size: 13.5px;
+  line-height: 1.72 !important;
+  color: var(--vp-c-text-2);
+  text-wrap: pretty;
 }
 
 /* ---------- 首页维护者卡片（Hero 右侧贴齐栅格） ---------- */
@@ -990,6 +1005,7 @@ html {
 }
 
 @media (max-width: 640px) {
+  .home-steps { grid-template-columns: 1fr; }
   .grid-items { grid-template-columns: 1fr; }
   .contributors-wall { grid-template-columns: 1fr; }
 }

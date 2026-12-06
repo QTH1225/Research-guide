@@ -109,12 +109,11 @@ Research-guide/
 | --- | --- |
 | `docs/.vitepress/guide.ts` | 集中维护 6 个阶段与 35 节目录；侧边栏、首页路线图与上下节导航由此生成 |
 | `docs/.vitepress/contributors.ts` | 手册贡献者名单唯一数据源（维护者卡片头像叠放、首页底部与关于页贡献者墙共用） |
-| `docs/.vitepress/theme/index.ts` | 主题入口，挂载首页作者卡片、首屏引导、阅读进度条、章节头尾进度与页底许可声明 |
+| `docs/.vitepress/theme/index.ts` | 主题入口，挂载首页作者卡片、阅读进度条、章节头尾进度与页底许可声明 |
 | `docs/.vitepress/theme/style.css` | 暖白浅色模式、纯黑 `#000000` 深色模式及中文长文排版样式 |
 | `docs/.vitepress/theme/progress.ts` | 基于浏览器 `localStorage` 的本地打卡状态管理 |
 | `docs/.vitepress/theme/components/AuthorCard.vue` | 首页维护者信息卡片（内置本地头像 + 紧凑贡献者头像叠放行） |
 | `docs/.vitepress/theme/components/ContributorsWall.vue` | 首页底部与关于页共用的完整贡献者墙（含 PR 共建邀请卡片） |
-| `docs/.vitepress/theme/components/HomeScrollCue.vue` | 首页首屏底部的轻量锚点引导，避免路线图被视口底边拦腰截断 |
 | `docs/.vitepress/theme/components/GuideGrid.vue` | 分阶段目录卡片、实时关键词筛选与本地完成进度条 |
 | `docs/.vitepress/theme/components/GuideMeta.vue` | 章节页顶部阶段面包屑与底部「标记为已完成」按钮 |
 | `docs/.vitepress/theme/components/DocLicense.vue` | 所有文档页底部的 CC BY-SA 4.0 许可协议声明栏 |

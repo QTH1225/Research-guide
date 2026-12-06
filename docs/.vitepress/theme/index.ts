@@ -6,7 +6,6 @@ import ContributorsWall from './components/ContributorsWall.vue'
 import DocLicense from './components/DocLicense.vue'
 import GuideGrid from './components/GuideGrid.vue'
 import GuideMeta from './components/GuideMeta.vue'
-import HomeScrollCue from './components/HomeScrollCue.vue'
 import Mermaid from './components/Mermaid.vue'
 import ReadingProgress from './components/ReadingProgress.vue'
 import SiteStats from './components/SiteStats.vue'
@@ -18,7 +17,6 @@ export default {
   Layout: () => h(DefaultTheme.Layout, null, {
     'layout-top': () => h(ReadingProgress),
     'home-hero-image': () => h(AuthorCard),
-    'home-features-after': () => h(HomeScrollCue),
     'doc-before': () => h(GuideMeta, { position: 'top' }),
     'doc-footer-before': () => h(GuideMeta, { position: 'bottom' }),
     'doc-after': () => h(DocLicense),
