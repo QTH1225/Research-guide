@@ -4,7 +4,7 @@
 </h1>
 
 <p align="center">
-  <a href="https://qth1225.github.io/Research-guide/"><img src="https://img.shields.io/badge/Docs-GitHub%20Pages-0f766e?style=flat" alt="Docs"></a>
+  <a href="https://research-guide.cn/"><img src="https://img.shields.io/badge/Docs-GitHub%20Pages-0f766e?style=flat" alt="Docs"></a>
   <a href="https://github.com/QTH1225/Research-guide/actions/workflows/deploy.yml"><img src="https://github.com/QTH1225/Research-guide/actions/workflows/deploy.yml/badge.svg?branch=main" alt="Deploy"></a>
   <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans"><img src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue?style=flat" alt="CC BY-SA 4.0"></a>
   <a href="https://vitepress.dev/"><img src="https://img.shields.io/badge/Built%20with-VitePress-0d9488?style=flat" alt="VitePress"></a>
@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://qth1225.github.io/Research-guide/">在线阅读</a> ·
-  <a href="https://qth1225.github.io/Research-guide/start">使用指南</a> ·
-  <a href="https://qth1225.github.io/Research-guide/cheatsheet">高频命令速查</a> ·
+  <a href="https://research-guide.cn/">在线阅读</a> ·
+  <a href="https://research-guide.cn/start">使用指南</a> ·
+  <a href="https://research-guide.cn/cheatsheet">高频命令速查</a> ·
   <a href="#内容目录">内容目录</a> ·
   <a href="#本地运行与部署">本地运行</a> ·
   <a href="#项目结构">项目结构</a> ·
